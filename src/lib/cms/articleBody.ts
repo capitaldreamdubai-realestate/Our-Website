@@ -28,6 +28,8 @@ export function sectionsToBodyHtml(sections: ArticleBodySection[]): string {
   }
 
   return sections
+    // FAQ blocks are structured data, kept apart from the editable body (see keepFaqSections).
+    .filter((section) => !section.faqs?.length)
     .map((section) => {
       const heading = section.heading.trim()
       const headingHtml = heading ? `<h2>${escapeHtml(heading)}</h2>` : ''
@@ -58,4 +60,9 @@ export function bodyHtmlToSections(html: string): ArticleBodySection[] {
 export function defaultArticleToc(title: string): ArticleTocEntry[] {
   const label = title.trim() || 'Article'
   return [{ id: BODY_SECTION_ID, label }]
+}
+
+/** FAQ sections survive a WYSIWYG save unchanged, after the body. */
+export function keepFaqSections(sections: ArticleBodySection[]): ArticleBodySection[] {
+  return sections.filter((section) => section.faqs?.length)
 }

@@ -1,0 +1,23 @@
+{
+  "_note": "Competitor and publisher sitemaps watched by the content engine. 'pathInclude' keeps only editorial URLs (blogs, guides, news). Add or remove sources here; harvest.mjs and watch.mjs both read this file.",
+  "sources": [
+    { "name": "Bayut (MyBayut blog)", "type": "portal", "sitemap": "https://www.bayut.com/mybayut/sitemap_index.xml", "pathInclude": ["/mybayut/"] },
+    { "name": "Property Finder blog", "type": "portal", "sitemap": "https://www.propertyfinder.ae/blog/sitemap_index.xml", "pathInclude": ["/blog/"] },
+    { "name": "dubizzle blog", "type": "portal", "sitemap": "https://www.dubizzle.com/blog/sitemap_index.xml", "pathInclude": ["/blog/"] },
+    { "name": "Allsopp & Allsopp", "type": "brokerage", "sitemap": "https://www.allsoppandallsopp.com/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/insight"] },
+    { "name": "fäm Properties", "type": "brokerage", "sitemap": "https://famproperties.com/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/insight", "/report"] },
+    { "name": "haus & haus", "type": "brokerage", "sitemap": "https://www.hausandhaus.com/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/insight"] },
+    { "name": "Engel & Völkers Dubai", "type": "brokerage", "sitemap": "https://www.engelvoelkers.com/ae/sitemap.xml", "pathInclude": ["/resources/", "/blog", "/news", "/magazine", "/market-report", "/insight"] },
+    { "name": "Offplan-Properties.ae", "type": "offplan-specialist", "sitemap": "https://offplan-properties.ae/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/article"] },
+    { "name": "Espace Real Estate", "type": "brokerage", "sitemap": "https://www.espace.ae/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/insight"] },
+    { "name": "Exclusive Links", "type": "brokerage", "sitemap": "https://exclusive-links.com/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/insight"] },
+    { "name": "Savills UAE", "type": "research", "sitemap": "https://www.savills.ae/sitemap.xml", "pathInclude": ["/blog", "/research", "/insight", "/news"] },
+    { "name": "AX Capital", "type": "offplan-specialist", "sitemap": "https://www.axcapital.ae/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/article"] },
+    { "name": "Binayah", "type": "brokerage", "sitemap": "https://www.binayah.com/sitemap_index.xml", "pathInclude": ["/blog", "/news", "/guide", "/article", "/post"] },
+    { "name": "Springfield Properties", "type": "brokerage", "sitemap": "https://www.springfieldproperties.ae/sitemap.xml", "pathInclude": ["/blog", "/news", "/guide", "/article"] },
+    { "name": "Khaleej Times (property)", "type": "news", "sitemap": "https://www.khaleejtimes.com/sitemap.xml", "pathInclude": ["/business/property", "/property", "/real-estate"] },
+    { "name": "Gulf News (property)", "type": "news", "sitemap": "https://gulfnews.com/sitemap.xml", "pathInclude": ["/business/property", "/property", "/real-estate"] },
+    { "name": "The National (property)", "type": "news", "sitemap": "https://www.thenationalnews.com/sitemap.xml", "pathInclude": ["/property", "/real-estate"] }
+  ],
+  "topicKeywords": ["off-plan", "offplan", "off plan", "payment-plan", "handover", "escrow", "oqood", "launch", "new-project", "new-launch", "investment", "invest", "roi", "yield", "golden-visa", "dld", "land-department", "mortgage", "developer", "emaar", "damac", "sobha", "nakheel", "meraas", "aldar", "binghatti", "danube", "ellington", "azizi", "omniyat", "select-group", "samana", "deyaar", "meydan", "dubai-south", "jvc", "dubai-hills", "creek", "marina", "palm", "downtown", "business-bay", "damac-lagoons", "dubai-islands", "jebel-ali", "market", "prices", "price-index", "forecast", "2026", "2027", "trends", "buy", "buying", "property", "real-estate", "villa", "apartment", "townhouse", "freehold", "service-charge", "rental", "rent"]
+}

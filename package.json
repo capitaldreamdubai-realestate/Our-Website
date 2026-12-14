@@ -5,14 +5,15 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && tsx scripts/generate-sitemap.ts && vite build && tsx scripts/prerender.ts",
+    "build": "tsc -b && tsx scripts/generate-sitemap.ts && vite build && tsx scripts/prerender.ts && node scripts/use-snapshot.mjs",
     "sitemap": "tsx scripts/generate-sitemap.ts",
     "prerender": "tsx scripts/prerender.ts",
     "lint": "eslint .",
     "preview": "vite preview",
     "seed": "tsx --tsconfig tsconfig.seed.json scripts/seed-cms.ts",
     "import-villa": "tsx --tsconfig tsconfig.seed.json scripts/import-villa-tour.ts",
-    "generate-faq-seed": "node scripts/generate-faq-seed-sql.mjs"
+    "generate-faq-seed": "node scripts/generate-faq-seed-sql.mjs",
+    "snapshot": "npm run build && node scripts/save-snapshot.mjs"
   },
   "dependencies": {
     "@react-pdf/renderer": "^4.9.0",

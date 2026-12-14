@@ -429,7 +429,7 @@ export const en: Record<string, string> = {
   'developers.countsBoth': '{listings} listings · {projects} projects',
   'developers.cardAria': 'View {name}',
 
-  'developerDetail.seo.title': '{name} Properties | Capital Dreams Dubai',
+  'developerDetail.seo.title': '{name}: new projects and homes for sale | Capital Dreams',
   'developerDetail.seo.titleMissing': 'Developer | Capital Dreams Dubai',
   'developerDetail.seo.description':
     'Browse {name} property listings in Dubai and the UAE with Capital Dreams.',

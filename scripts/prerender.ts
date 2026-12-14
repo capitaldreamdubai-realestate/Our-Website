@@ -96,6 +96,21 @@ function dropShellDuplicates(source: string): string {
   return html
 }
 
+/**
+ * Keep the untouched Vite shell as dist/spa.html before '/' is snapshotted over
+ * dist/index.html. .htaccess serves it for paths with no snapshot (new listings,
+ * unknown URLs), so those never inherit the home page's title, canonical and H1.
+ * The shell's home canonical and og:url are removed: the app sets the right ones.
+ */
+async function writeSpaFallback() {
+  const shell = await readFile(resolve(DIST, 'index.html'), 'utf8')
+  if (shell.includes('data-prerender-ready')) return // already a snapshot
+  const html = shell
+    .replace(/\s*<link rel="canonical" href="[^"]*"\s*\/?>/g, '')
+    .replace(/\s*<meta property="og:url" content="[^"]*"\s*\/?>/g, '')
+  await writeFile(resolve(DIST, 'spa.html'), html)
+}
+
 async function launchBrowser(): Promise<Browser | null> {
   try {
     return await chromium.launch({ channel: 'chrome', headless: true })
@@ -189,6 +204,8 @@ async function main() {
   const xml = await readFile(resolve(DIST, 'sitemap.xml'), 'utf8')
   const routes = pathsFromSitemap(xml)
   if (routes.length === 0) throw new Error('Sitemap has no URLs to prerender.')
+
+  await writeSpaFallback()
 
   const browser = await launchBrowser()
   if (!browser) return

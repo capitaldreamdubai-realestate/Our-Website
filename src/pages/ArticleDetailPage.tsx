@@ -3,7 +3,7 @@ import { Link, useParams } from 'react-router-dom'
 import { useCms } from '../contexts/CmsContext'
 import { useLocalePreferences } from '../contexts/LocalePreferencesContext'
 import { Seo } from '../components/Seo'
-import { articleJsonLd, breadcrumbJsonLd } from '../lib/seo/site'
+import { articleJsonLd, breadcrumbJsonLd, faqPageJsonLd, plainText } from '../lib/seo/site'
 import type { ArticleTocEntry } from '../data/articleDetails'
 import { resolveArticleDetail } from '../lib/cms/resolveArticleDetail'
 
@@ -12,7 +12,7 @@ const panelInk = '#6B3B34'
 const rule = 'rgba(107, 59, 52, 0.18)'
 
 const articleBodyClass =
-  'font-sans text-[length:var(--brand-font-body-lg)] font-normal leading-[1.65] text-[#6B3B34]/95 [&_a]:font-medium [&_a]:text-[#6B3B34] [&_a]:underline [&_a]:decoration-[#6B3B34]/35 [&_a]:underline-offset-[0.2em] [&_h2]:type-card-title [&_h2]:font-display [&_h2]:mt-8 [&_h2]:text-left [&_h2]:font-medium [&_h2]:leading-snug [&_h2]:tracking-[0.02em] [&_h2]:first:mt-0 [&_h3]:mt-6 [&_h3]:font-display [&_h3]:text-lg [&_h3]:font-medium [&_li]:my-1 [&_ol]:list-decimal [&_ol]:pl-5 [&_p+_p]:mt-4 [&_p]:text-pretty [&_ul]:list-disc [&_ul]:pl-5'
+  'font-sans text-[length:var(--brand-font-body-lg)] font-normal leading-[1.65] text-[#6B3B34]/95 [&_a]:font-medium [&_a]:text-[#6B3B34] [&_a]:underline [&_a]:decoration-[#6B3B34]/35 [&_a]:underline-offset-[0.2em] [&_h2]:type-card-title [&_h2]:font-display [&_h2]:mt-8 [&_h2]:text-left [&_h2]:font-medium [&_h2]:leading-snug [&_h2]:tracking-[0.02em] [&_h2]:first:mt-0 [&_h3]:mt-6 [&_h3]:font-display [&_h3]:text-lg [&_h3]:font-medium [&_li]:my-1 [&_ol]:list-decimal [&_ol]:pl-5 [&_p+_p]:mt-4 [&_p]:text-pretty [&_ul]:list-disc [&_ul]:pl-5 [&_table]:block [&_table]:w-full [&_table]:overflow-x-auto [&_table]:border-collapse [&_table]:text-left [&_table]:text-[0.9em] md:[&_table]:table [&_th]:border-b [&_th]:border-[#6B3B34]/35 [&_th]:py-2.5 [&_th]:pr-4 [&_th]:align-bottom [&_th]:font-semibold [&_td]:border-b [&_td]:border-[#6B3B34]/15 [&_td]:py-2.5 [&_td]:pr-4 [&_td]:align-top [&_figure]:my-6'
 
 function looksLikeHtml(value: string): boolean {
   return /<[a-z][\s\S]*>/i.test(value.trim())
@@ -78,6 +78,7 @@ export function ArticleDetailPage() {
     ? `${article.title}${t('article.titleSuffix')}`
     : t('seo.articleMissing.title')
   const description = article ? article.excerpt : t('seo.articleMissing.description')
+  const faqs = article ? article.sections.flatMap((s) => s.faqs ?? []) : []
   const jsonLd = article
     ? [
         articleJsonLd(article),
@@ -86,6 +87,16 @@ export function ArticleDetailPage() {
           { name: t('nav.articles'), path: '/articles' },
           { name: article.title, path: `/articles/${article.slug}` },
         ]),
+        ...(faqs.length
+          ? [
+              faqPageJsonLd(
+                faqs.map((f) => ({
+                  question: f.question,
+                  answer: plainText(f.answer, 1000) ?? f.answer,
+                })),
+              ),
+            ]
+          : []),
       ]
     : null
 
@@ -96,7 +107,7 @@ export function ArticleDetailPage() {
         style={{ backgroundColor: panelBg, color: panelInk }}
         aria-label={t('article.notFound.aria')}
       >
-        <Seo title={title} description={description} />
+        <Seo title={title} description={description} noIndex />
         <div className="flex w-full min-w-0 flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
           <h1 className="type-heading-founders font-display font-medium leading-tight tracking-[0.02em]">
             {t('article.notFound.title')}
@@ -188,6 +199,28 @@ export function ArticleDetailPage() {
                       </p>
                     ),
                   )}
+                  {section.faqs?.length ? (
+                    <div className="divide-y divide-[#6B3B34]/15 border-y border-[#6B3B34]/15">
+                      {section.faqs.map((faq) => (
+                        <details key={faq.question} className="group py-4">
+                          <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-display text-lg font-medium leading-snug text-[#6B3B34] [&::-webkit-details-marker]:hidden">
+                            <h3 className="min-w-0">{faq.question}</h3>
+                            <ChevronDown
+                              className="mt-1 size-4 shrink-0 opacity-70 transition-transform duration-200 group-open:rotate-180"
+                              strokeWidth={1.75}
+                              aria-hidden
+                            />
+                          </summary>
+                          <div
+                            className={`mt-3 ${articleBodyClass}`}
+                            dangerouslySetInnerHTML={{
+                              __html: looksLikeHtml(faq.answer) ? faq.answer : `<p>${faq.answer}</p>`,
+                            }}
+                          />
+                        </details>
+                      ))}
+                    </div>
+                  ) : null}
                 </div>
               </section>
             ))}

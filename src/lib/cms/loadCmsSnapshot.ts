@@ -1,5 +1,5 @@
 import type { Property } from '@/components/PropertyCard'
-import type { Article } from '@/data/articles'
+import { articles as staticArticles, type Article } from '@/data/articles'
 import { CAPITAL_DREAM_SALESPEOPLE } from '@/data/capitalDreamSalespeople'
 import type { ConciergeService } from '@/data/conciergeServices'
 import type { SupabaseClient } from '@supabase/supabase-js'
@@ -402,7 +402,12 @@ export async function loadCmsSnapshot(
     .map(mapPropertyRow)
 
   const artRows = artRes.error ? [] : (artRes.data ?? [])
-  const articles = artRows.map(mapArticleListRow)
+  const dbArticles = artRows.map(mapArticleListRow)
+  // src/data/articles.ts is the journal's source of truth (synced to the table by
+  // scripts/articles-to-sql.ts). Show file articles that have not been synced yet,
+  // newest first, so a published article never depends on the sync having run.
+  const dbSlugs = new Set(dbArticles.map((a) => a.slug))
+  const articles = [...staticArticles.filter((a) => !dbSlugs.has(a.slug)), ...dbArticles]
   const articleDetailsBySlug: Record<string, ReturnType<typeof mapArticleDetailRow>> =
     {}
   for (const row of artRows) {

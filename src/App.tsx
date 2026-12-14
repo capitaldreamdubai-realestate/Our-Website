@@ -42,6 +42,7 @@ import { TeamPage } from './pages/TeamPage'
 import { PrivacyPolicyPage } from './pages/PrivacyPolicyPage'
 import { TermsOfServicePage } from './pages/TermsOfServicePage'
 import { CookiesPolicyPage } from './pages/CookiesPolicyPage'
+import { NotFoundPage } from './pages/NotFoundPage'
 import { FaqPage } from './pages/FaqPage'
 import { TestimonialsPage } from './pages/TestimonialsPage'
 import { DevelopersPage } from './pages/DevelopersPage'
@@ -116,6 +117,7 @@ function App() {
         <Route path="privacy-policy" element={<PrivacyPolicyPage />} />
         <Route path="terms" element={<TermsOfServicePage />} />
         <Route path="cookies" element={<CookiesPolicyPage />} />
+        <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>
   )

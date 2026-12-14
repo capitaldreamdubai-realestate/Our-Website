@@ -18,6 +18,7 @@ import { AdminRichTextField } from './components/AdminRichTextField'
 import { getSupabase } from '@/integrations/supabase/client'
 import {
   bodyHtmlToSections,
+  keepFaqSections,
   defaultArticleToc,
   sectionsToBodyHtml,
 } from '@/lib/cms/articleBody'
@@ -141,8 +142,11 @@ export function AdminArticles() {
     }
     const merged: ArticleDetailFromDb = {
       ...draft,
-      toc: defaultArticleToc(draft.title),
-      sections: bodyHtmlToSections(bodyHtml),
+      toc: [
+        ...defaultArticleToc(draft.title),
+        ...keepFaqSections(draft.sections).map((s) => ({ id: s.id, label: s.heading || 'FAQs' })),
+      ],
+      sections: [...bodyHtmlToSections(bodyHtml), ...keepFaqSections(draft.sections)],
     }
     const payload = articleDetailToUpsert(merged, sortOrder)
     const { error } = await sb.from('articles').upsert(payload, { onConflict: 'slug' })

@@ -1,0 +1,40 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  Options -Indexes -MultiViews
+  DirectorySlash Off
+
+  # Single host: www → apex.
+  RewriteCond %{HTTP_HOST} ^www\.capitaldreamdubai\.com$ [NC]
+  RewriteRule ^(.*)$ https://capitaldreamdubai.com/$1 [R=301,L]
+
+  # Retired starter-template articles (Ibiza / Balearic copy).
+  RewriteRule ^articles/ibiza-price-index-q1/?$ /articles/dubai-property-buying-costs [R=301,L]
+  RewriteRule ^articles/rental-law-updates-2026/?$ /articles/renting-in-dubai-guide [R=301,L]
+  RewriteRule ^articles/santa-eulalia-neighbourhood-notes/?$ /articles/living-in-meydan-guide [R=301,L]
+  RewriteRule ^articles/formentera-day-routes/?$ /articles [R=301,L]
+  RewriteRule ^articles/restoration-vs-new-build/?$ /articles/dubai-off-plan-buying-guide [R=301,L]
+
+  # Old routes that the app only redirected in JavaScript.
+  RewriteRule ^new-developments/?$ /offplan [R=301,L]
+  RewriteRule ^off-market/?$ /for-rent [R=301,L]
+
+  # Home page: let DirectoryIndex serve the prerendered index.html.
+  RewriteRule ^$ - [L]
+
+  # Keep existing files accessible (assets, robots.txt, sitemap.xml, llms.txt).
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  # One URL per page: strip a trailing slash (canonical URLs have none).
+  RewriteCond %{REQUEST_URI} ^/(.+)/$
+  RewriteRule ^(.+)/$ /$1 [R=301,L]
+
+  # Prerendered route HTML.
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.+)$ /$1/index.html [L]
+
+  # No snapshot for this path (new listing since the last snapshot, or an unknown URL):
+  # serve the neutral SPA shell. The app renders the page, or a noindex not-found page.
+  RewriteRule ^ spa.html [L]
+</IfModule>

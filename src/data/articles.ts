@@ -19,6 +19,28 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: 'dubai-off-plan-payment-plans-explained',
+    slug: 'dubai-off-plan-payment-plans-explained',
+    title: 'Dubai off-plan payment plans explained: 60/40, monthly and post-handover',
+    dateLabel: '14 Dec 2026',
+    author: 'Capital Dreams',
+    image: '/images/articles/off-plan-payment-plans-hero.jpg',
+    alt: 'Residential tower under construction in Dubai with cranes and the Burj Khalifa on the skyline',
+    excerpt:
+      'How Dubai developers structure off-plan payment plans, what you pay at booking, a worked AED example, where your instalments go and how to compare two plans.',
+  },
+  {
+    id: 'selling-off-plan-property-before-handover-dubai',
+    slug: 'selling-off-plan-property-before-handover-dubai',
+    title: 'Selling off-plan property in Dubai before handover: rules, costs and timing',
+    dateLabel: '14 Dec 2026',
+    author: 'Capital Dreams',
+    image: '/images/articles/off-plan-resale-handover-hero.jpg',
+    alt: 'A completed Dubai apartment building lit at dusk beside a construction site with a crane',
+    excerpt:
+      'When a developer lets you resell an off-plan unit, how the NOC and Oqood transfer work, who pays which fees, and a worked example of your real return.',
+  },
+  {
     id: 'dubai-property-buying-costs',
     slug: 'dubai-property-buying-costs',
     title: 'Buying property in Dubai: what it really costs beyond the price',

@@ -8,10 +8,14 @@ export type ArticleTocEntry =
       subItems: { id: string; label: string }[]
     }
 
+export type ArticleFaq = { question: string; answer: string }
+
 export type ArticleBodySection = {
   id: string
   heading: string
   paragraphs: string[]
+  /** Visible Q&A block for this section; also emitted as FAQPage JSON-LD. */
+  faqs?: ArticleFaq[]
 }
 
 export type ArticleDetailModel = Article & {
@@ -137,6 +141,7 @@ const detailsBySlug: Record<
         heading: 'Reading a payment plan',
         paragraphs: [
           'Plans are usually described as a split, such as 60/40 (60% during construction, 40% at handover) or 50/50 with a post-handover period. Compare plans on total price and on when the large payments fall, not on the headline down payment. A low entry deposit with a large handover payment needs either cash or a mortgage ready on that date.',
+          '<p>For a worked AED example and a checklist for comparing two plans, read <a href="/articles/dubai-off-plan-payment-plans-explained">Dubai off-plan payment plans explained</a>. If you may want to exit before completion, see <a href="/articles/selling-off-plan-property-before-handover-dubai">selling off-plan before handover</a>.</p>',
         ],
       },
       {
@@ -319,6 +324,231 @@ const detailsBySlug: Record<
         heading: 'Who Meydan suits',
         paragraphs: [
           '<p>Meydan works well for families who want space within a short drive of Downtown, and for investors looking at newer buildings and off-plan launches in a central location. Browse <a href="/all-properties">all our Dubai listings</a>, compare <a href="/offplan">off-plan projects</a>, or <a href="/contact-us">visit us at Rosebay Living</a> for a walk around the area.</p>',
+        ],
+      },
+    ],
+  },
+  'dubai-off-plan-payment-plans-explained': {
+    dateLong: '14 December 2026',
+    lastUpdated: '14 December 2026',
+    toc: [
+      { id: 'short-answer', label: 'The short answer' },
+      { id: 'structures', label: 'The four plan structures you will see' },
+      { id: 'upfront', label: 'What you pay on day one' },
+      { id: 'example', label: 'Worked example: AED 1.8 million apartment' },
+      { id: 'escrow', label: 'Where your instalments go' },
+      { id: 'finance', label: 'Can a mortgage cover the instalments?' },
+      { id: 'missed', label: 'If you miss an instalment' },
+      { id: 'compare', label: 'How to compare two payment plans' },
+      { id: 'faqs', label: 'Payment plan questions' },
+      { id: 'next', label: 'Before you reserve' },
+    ],
+    sections: [
+      {
+        id: 'short-answer',
+        heading: 'The short answer',
+        paragraphs: [
+          'A Dubai off-plan payment plan splits the price into a down payment at booking, instalments during construction and a final balance at handover. Some plans also spread part of the price over the years after handover. The split is set by the developer for each project and written into your Sale and Purchase Agreement (SPA). Budget separately for the 4% Dubai Land Department registration fee, which is usually due at booking and does not count towards the price.',
+        ],
+      },
+      {
+        id: 'structures',
+        heading: 'The four plan structures you will see',
+        paragraphs: [
+          'Developers describe plans by how much of the price you pay before the keys and how much after. The same project can offer more than one option, sometimes with a different price for each.',
+          '<table><thead><tr><th>Plan</th><th>How it works</th><th>Who it suits</th></tr></thead><tbody><tr><td>Construction-linked (e.g. 60/40, 70/30)</td><td>Instalments are triggered by construction milestones. The balance is due at handover, in cash or with a mortgage.</td><td>Buyers who plan to finance the handover payment or hold cash for it.</td></tr><tr><td>Time-based monthly (e.g. "1% a month")</td><td>Fixed monthly or quarterly instalments by date, regardless of progress.</td><td>Salaried buyers who prefer a predictable outgoing.</td></tr><tr><td>Post-handover (e.g. 50/50 over 3–5 years)</td><td>Part of the price is paid after you receive the keys, often while you rent the unit out.</td><td>Investors who want rental income to help fund the balance.</td></tr><tr><td>Front-loaded or cash-discount</td><td>A larger share paid early in exchange for a lower price.</td><td>Cash buyers who would rather reduce the price than spread it.</td></tr></tbody></table>',
+          'A plan described as "1% a month" still has a down payment, and usually a lump sum at handover. Read the full schedule, not the headline.',
+          '<figure><img src="/images/articles/off-plan-payment-schedule-desk.jpg" alt="A blank property payment schedule on a desk beside a calculator, a pen and a model apartment building" loading="lazy" width="1344" height="752" style="border-radius:1rem;width:100%;height:auto" /><figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem">Ask for the full schedule, with every date or milestone, before you reserve.</figcaption></figure>',
+        ],
+      },
+      {
+        id: 'upfront',
+        heading: 'What you pay on day one',
+        paragraphs: [
+          'Most launches ask for a down payment of around 10–20% of the price when you sign the reservation form or SPA. On top of that comes the Oqood registration: the Dubai Land Department (DLD) charges 4% of the price to record your purchase on the interim property register, plus a small admin fee. Some developers pay part or all of it as a launch incentive, so check who pays in the SPA rather than assuming.',
+          '<p>Oqood is your proof of ownership until the title deed is issued at handover. Ask for the Oqood certificate after registration and check it on the <a href="https://dubailand.gov.ae/en/" target="_blank" rel="noopener noreferrer">Dubai Land Department</a> channels. Our <a href="/articles/dubai-off-plan-buying-guide">off-plan buying guide</a> walks through the full purchase process.</p>',
+        ],
+      },
+      {
+        id: 'example',
+        heading: 'Worked example: AED 1.8 million apartment',
+        paragraphs: [
+          '<p>An illustrative 60/40 construction-linked plan on a price of AED 1,800,000:</p><ul><li>Down payment (20%): AED 360,000</li><li>DLD Oqood registration (4%, if the buyer pays): AED 72,000</li><li>Construction instalments (40%, in four milestones of 10%): AED 720,000 over roughly two to three years</li><li>Balance at handover (40%): AED 720,000</li></ul><p>Cash needed before handover: about AED 1,152,000 including the DLD fee. The same apartment on a 40/60 post-handover plan would need about AED 792,000 before the keys, with the rest spread over the following years. Plans and milestones vary by project; this is not an offer.</p>',
+        ],
+      },
+      {
+        id: 'escrow',
+        heading: 'Where your instalments go',
+        paragraphs: [
+          '<p>Under <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html" target="_blank" rel="noopener noreferrer">Dubai Law No. 8 of 2007</a>, payments for off-plan units must go into an escrow account opened for that specific project with an approved bank. The developer can only draw on it as construction progresses. Your SPA names the account. Only pay into that account, never into a personal or general company account, and keep every receipt.</p>',
+        ],
+      },
+      {
+        id: 'finance',
+        heading: 'Can a mortgage cover the instalments?',
+        paragraphs: [
+          '<p>Usually not during construction. <a href="https://rulebook.centralbank.ae/en/rulebook/regulations-regarding-mortgage-loans" target="_blank" rel="noopener noreferrer">UAE Central Bank mortgage rules</a> cap lending on off-plan property at 50% of value, and few banks lend before completion. Most buyers pay the construction instalments in cash and take a mortgage for the handover balance, when the home is valued as a ready property. That is why a 60/40 plan is common: the 40% at handover lines up with what a bank will typically lend.</p>',
+          'Ask a lender for an in-principle approval before you commit to a plan with a large handover payment. Rates and your eligibility at handover may differ from today.',
+        ],
+      },
+      {
+        id: 'missed',
+        heading: 'If you miss an instalment',
+        paragraphs: [
+          '<p>The developer must give formal notice through the DLD before it can cancel the contract. How much of what you have paid the developer may keep depends on how far construction has progressed. The rules are set out in <a href="https://dlp.dubai.gov.ae/Legislation%20Reference/2017/Law%20No.%20(19)%20of%202017%20Amending%20Law%20No.%20(13)%20of%202008%20Regulating%20the%20Interim%20Real%20Property%20Register%20in%20the%20Emirate%20of%20Dubai.html" target="_blank" rel="noopener noreferrer">Law No. 19 of 2017</a>. If your circumstances change, speak to the developer early: many will reschedule rather than terminate.</p>',
+        ],
+      },
+      {
+        id: 'compare',
+        heading: 'How to compare two payment plans',
+        paragraphs: [
+          '<ul><li><strong>Cash before keys:</strong> add the down payment, every pre-handover instalment and the DLD fee.</li><li><strong>Price differences:</strong> post-handover plans are sometimes priced higher. Compare the total you pay, not the monthly figure.</li><li><strong>Milestone or date:</strong> construction-linked instalments slip if the project slips; date-based ones do not.</li><li><strong>Resale threshold:</strong> most developers only allow resale once a set share of the price is paid. A slow plan delays when you can sell. See <a href="/articles/selling-off-plan-property-before-handover-dubai">selling off-plan before handover</a>.</li><li><strong>Golden Visa:</strong> qualifying off-plan purchases can count towards the AED 2 million property route. See <a href="/articles/uae-golden-visa-through-property">the Golden Visa through property</a>.</li></ul>',
+        ],
+      },
+      {
+        id: 'faqs',
+        heading: 'Payment plan questions',
+        paragraphs: [],
+        faqs: [
+          {
+            question: 'What does a 60/40 payment plan mean in Dubai?',
+            answer: 'You pay 60% of the price before handover (the down payment plus construction instalments) and the remaining 40% when the property is completed and handed over. The 40% can be paid in cash or with a mortgage.',
+          },
+          {
+            question: 'Is the 4% DLD fee part of the payment plan?',
+            answer: 'No. The 4% Oqood registration fee is charged by the Dubai Land Department on top of the price, usually at booking. Some developers cover part or all of it as an incentive, so check the SPA.',
+          },
+          {
+            question: 'Can I get a mortgage on an off-plan property in Dubai?',
+            answer: 'Lending before completion is limited and capped at 50% of value under UAE Central Bank rules. Most buyers pay construction instalments in cash and use a mortgage for the handover payment.',
+          },
+          {
+            question: 'Are post-handover payment plans more expensive?',
+            answer: 'Sometimes. A developer may price units on a long post-handover plan higher than on a standard plan. Compare the total amount payable under each option.',
+          },
+          {
+            question: 'Who holds my instalments while the building is under construction?',
+            answer: 'They are paid into a project-specific escrow account under Dubai Law No. 8 of 2007. The developer can only withdraw funds against construction progress.',
+          },
+          {
+            question: 'Can I pay off an off-plan unit early?',
+            answer: 'Usually yes, and some developers offer a discount for early settlement. Confirm the terms in writing before you pay ahead of the schedule.',
+          },
+        ],
+      },
+      {
+        id: 'next',
+        heading: 'Before you reserve',
+        paragraphs: [
+          '<p>Ask for the full payment schedule with dates or milestones, the escrow account details, who pays the DLD fee, the resale threshold and the expected handover date. Then check the developer\'s track record on completed projects. Compare current <a href="/offplan">off-plan projects in Dubai</a>, browse projects by <a href="/developers/emaar">Emaar</a>, <a href="/developers/sobha-realty">Sobha Realty</a> and <a href="/developers/damac">DAMAC</a>, or <a href="/contact-us">ask our team</a> to lay two plans side by side for you.</p>',
+        ],
+      },
+    ],
+  },
+  'selling-off-plan-property-before-handover-dubai': {
+    dateLong: '14 December 2026',
+    lastUpdated: '14 December 2026',
+    toc: [
+      { id: 'short-answer', label: 'The short answer' },
+      { id: 'when', label: 'When you are allowed to sell' },
+      { id: 'steps', label: 'How an off-plan resale works' },
+      { id: 'costs', label: 'Costs on both sides' },
+      { id: 'example', label: 'Worked example: what you actually make' },
+      { id: 'pricing', label: 'Pricing an off-plan resale' },
+      { id: 'risks', label: 'What can go wrong' },
+      { id: 'faqs', label: 'Resale questions' },
+      { id: 'next', label: 'Before you list' },
+    ],
+    sections: [
+      {
+        id: 'short-answer',
+        heading: 'The short answer',
+        paragraphs: [
+          'Yes, you can sell an off-plan property in Dubai before handover. You need the developer\'s No Objection Certificate (NOC), and most developers only issue one once you have paid a set share of the price, commonly 30–40%. The buyer takes over your Oqood registration and the remaining payment plan, and the transfer is recorded by the Dubai Land Department.',
+        ],
+      },
+      {
+        id: 'when',
+        heading: 'When you are allowed to sell',
+        paragraphs: [
+          'There is no single Dubai-wide percentage. Each developer sets its own resale threshold, and it is written into your Sale and Purchase Agreement (SPA). Thresholds of 30% to 40% paid are common. Some developers set it higher, or require construction to reach a certain stage. Read the assignment or resale clause in your SPA before you talk to buyers.',
+          'You also need to be up to date on your instalments. A developer will not issue an NOC on a unit with overdue payments.',
+        ],
+      },
+      {
+        id: 'steps',
+        heading: 'How an off-plan resale works',
+        paragraphs: [
+          '<figure><img src="/images/articles/off-plan-resale-keys.jpg" alt="Apartment keys handed across a stone table in a bright Dubai sales lounge" loading="lazy" width="1344" height="752" style="border-radius:1rem;width:100%;height:auto" /><figcaption style="font-size:0.85em;opacity:0.75;margin-top:0.5rem">The buyer takes over your Oqood and the remaining plan; the keys follow at handover.</figcaption></figure>',
+          '<ol><li><strong>Confirm eligibility</strong> with the developer: amount paid, any arrears, the NOC fee and processing time.</li><li><strong>Agree terms</strong> with a buyer and sign a Form F (the standard DLD sale contract) through a registered broker.</li><li><strong>Apply for the NOC.</strong> The developer confirms the payment status and approves the assignment.</li><li><strong>Transfer at a Registration Trustee office.</strong> The buyer pays you the agreed amount (normally what you have paid the developer plus any premium), and the DLD updates the Oqood into the buyer\'s name.</li><li><strong>The buyer takes over the plan.</strong> Remaining instalments are now the buyer\'s, paid into the same project escrow account.</li></ol>',
+        ],
+      },
+      {
+        id: 'costs',
+        heading: 'Costs on both sides',
+        paragraphs: [
+          '<table><thead><tr><th>Cost</th><th>Usually paid by</th><th>Notes</th></tr></thead><tbody><tr><td>DLD transfer fee (4% of the resale price)</td><td>Buyer</td><td>Can be negotiated in the Form F.</td></tr><tr><td>Developer NOC / transfer fee</td><td>Seller</td><td>Set by each developer; ask before you price.</td></tr><tr><td>Agency commission (typically 2% + VAT)</td><td>Agreed in the listing</td><td>Often paid by the buyer in Dubai resale; agree it in writing.</td></tr><tr><td>Registration Trustee fee</td><td>Agreed</td><td>Fixed service fee plus VAT.</td></tr></tbody></table>',
+          '<p>Check the current fee schedule on the <a href="https://dubailand.gov.ae/en/" target="_blank" rel="noopener noreferrer">Dubai Land Department website</a>. Our <a href="/articles/dubai-property-buying-costs">guide to buying costs</a> explains each fee in detail.</p>',
+        ],
+      },
+      {
+        id: 'example',
+        heading: 'Worked example: what you actually make',
+        paragraphs: [
+          '<p>An illustrative unit bought at AED 1,500,000 on a 60/40 plan. You have paid 40% (AED 600,000) plus the 4% DLD fee (AED 60,000). A buyer agrees a resale price of AED 1,650,000.</p><ul><li>The buyer pays you AED 600,000 (refunding what you have paid the developer) plus the AED 150,000 premium.</li><li>The buyer pays the 4% DLD fee on AED 1,650,000 and takes over the remaining AED 900,000 of the plan.</li><li>You pay the developer NOC fee and any agreed commission.</li></ul><p>Your gross gain is AED 150,000 against AED 660,000 of cash put in. Your own original 4% DLD fee is not refunded, so it reduces your net return. Figures are illustrative only.</p>',
+        ],
+      },
+      {
+        id: 'pricing',
+        heading: 'Pricing an off-plan resale',
+        paragraphs: [
+          'Buyers compare your price with what the developer is selling remaining units for today, and with the payment plan they would get buying direct. If the developer still has stock on a generous plan, a resale buyer needs a reason to pay a premium: a better floor, view or layout, or a unit in a phase that has sold out.',
+          '<p>Look at recent DLD transactions for the project, the developer\'s current price list and comparable launches nearby. We can pull these for you: <a href="/contact-us">request a resale valuation</a>.</p>',
+        ],
+      },
+      {
+        id: 'risks',
+        heading: 'What can go wrong',
+        paragraphs: [
+          '<ul><li><strong>A long wait to reach the threshold</strong> on slow payment plans, which delays when you can sell.</li><li><strong>New supply</strong> launched nearby on better terms, which caps the premium you can ask.</li><li><strong>Handover delays</strong> that make buyers more cautious about mid-construction units.</li><li><strong>Taking a payment outside the transfer.</strong> Only exchange funds through the Registration Trustee process, with manager\'s cheques or traceable transfers.</li></ul>',
+        ],
+      },
+      {
+        id: 'faqs',
+        heading: 'Resale questions',
+        paragraphs: [],
+        faqs: [
+          {
+            question: 'How much do I need to pay before I can sell an off-plan property in Dubai?',
+            answer: 'It depends on the developer and is set out in your SPA. Thresholds of 30–40% of the price are common, and some developers require more.',
+          },
+          {
+            question: 'Who pays the DLD fee on an off-plan resale?',
+            answer: 'By convention the buyer pays the 4% DLD transfer fee on the resale price, but it can be negotiated and is recorded in the Form F.',
+          },
+          {
+            question: 'Do I get my original 4% Oqood fee back when I sell?',
+            answer: 'No. The DLD fee you paid at purchase is not refunded, so factor it into your return when you set a price.',
+          },
+          {
+            question: 'What is a developer NOC for an off-plan resale?',
+            answer: 'It is the developer\'s written consent to the assignment, confirming your payments are up to date. The DLD will not process the transfer without it.',
+          },
+          {
+            question: 'Can I sell an off-plan unit at a loss?',
+            answer: 'Yes. The buyer can pay you less than you have paid the developer, but you remain responsible for the difference and your fees. Get a valuation before you accept an offer.',
+          },
+          {
+            question: 'Does the buyer have to keep the same payment plan?',
+            answer: 'Yes. The buyer takes over the remaining instalments on the original schedule, paid into the project escrow account.',
+          },
+        ],
+      },
+      {
+        id: 'next',
+        heading: 'Before you list',
+        paragraphs: [
+          '<p>Gather your SPA, Oqood certificate, payment receipts and the developer\'s resale terms. If you are still choosing a project, read <a href="/articles/dubai-off-plan-payment-plans-explained">how off-plan payment plans work</a> first, because the plan decides when you can sell. Browse <a href="/offplan">current off-plan projects</a>, or <a href="/contact-us">talk to our team in Meydan</a> about listing your unit.</p>',
         ],
       },
     ],

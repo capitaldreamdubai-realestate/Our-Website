@@ -7,6 +7,7 @@ import { config } from 'dotenv'
 import { writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
+import { articles as staticArticles } from '../src/data/articles'
 
 config({ path: resolve(process.cwd(), '.env') })
 
@@ -52,91 +53,99 @@ function locFor(path: string): string {
   return `${SITE_URL}${encoded}`
 }
 
-async function publishedValues(
+type Entry = { path: string; lastmod?: string }
+
+const day = (value: unknown): string | undefined =>
+  typeof value === 'string' && value.length >= 10 ? value.slice(0, 10) : undefined
+
+async function publishedRows(
   supabase: SupabaseClient,
   table: string,
-  column: string,
-): Promise<string[]> {
+  columns: string,
+): Promise<Record<string, unknown>[]> {
   const pageSize = 1000
-  const values: string[] = []
+  const rows: Record<string, unknown>[] = []
   for (let from = 0; ; from += pageSize) {
     const { data, error } = await supabase
       .from(table)
-      .select(column)
+      .select(columns)
       .eq('published', true)
       .range(from, from + pageSize - 1)
     if (error) throw new Error(`${table}: ${error.message}`)
-    const rows = data ?? []
-    for (const row of rows) {
-      const value = (row as unknown as Record<string, unknown>)[column]
-      if (typeof value === 'string' && value.trim()) values.push(value.trim())
-    }
-    if (rows.length < pageSize) break
+    const page = (data ?? []) as unknown as Record<string, unknown>[]
+    rows.push(...page)
+    if (page.length < pageSize) break
   }
-  return values
+  return rows
 }
 
-async function publishedPropertyIds(supabase: SupabaseClient): Promise<string[]> {
-  const pageSize = 1000
-  const values: string[] = []
-  for (let from = 0; ; from += pageSize) {
-    const { data, error } = await supabase
-      .from('properties')
-      .select('id, availability_status')
-      .eq('published', true)
-      .range(from, from + pageSize - 1)
-    if (error) {
-      if (/availability_status/i.test(error.message)) {
-        return publishedValues(supabase, 'properties', 'id')
-      }
-      throw new Error(`properties: ${error.message}`)
-    }
-    const rows = data ?? []
-    for (const row of rows) {
-      if (row.availability_status === 'withdrawn') continue
-      if (row.id.trim()) values.push(row.id.trim())
-    }
-    if (rows.length < pageSize) break
-  }
-  return values
-}
+const str = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
 
-async function publishedTourSlugs(supabase: SupabaseClient): Promise<string[]> {
+async function propertyEntries(supabase: SupabaseClient) {
+  let rows: Record<string, unknown>[]
   try {
-    return await publishedValues(supabase, 'virtual_tours', 'slug')
+    rows = await publishedRows(supabase, 'properties', 'id, developer_id, availability_status, updated_at')
   } catch (error) {
-    const message = error instanceof Error ? error.message : String(error)
-    console.warn(`360 tours omitted from sitemap (${message}).`)
+    if (!/availability_status/i.test(String(error))) throw error
+    rows = await publishedRows(supabase, 'properties', 'id, developer_id, updated_at')
+  }
+  return rows.filter((r) => r.availability_status !== 'withdrawn' && str(r.id))
+}
+
+async function optional<T>(label: string, run: () => Promise<T[]>): Promise<T[]> {
+  try {
+    return await run()
+  } catch (error) {
+    console.warn(`${label} omitted from sitemap (${error instanceof Error ? error.message : String(error)}).`)
     return []
   }
 }
 
-async function dynamicPaths(supabase: SupabaseClient): Promise<string[]> {
+async function dynamicEntries(supabase: SupabaseClient): Promise<Entry[]> {
   const [properties, articles, developers, projects, team, tours] = await Promise.all([
-    publishedPropertyIds(supabase),
-    publishedValues(supabase, 'articles', 'slug'),
-    publishedValues(supabase, 'property_developers', 'slug'),
-    publishedValues(supabase, 'offplan_projects', 'slug'),
-    publishedValues(supabase, 'salespeople', 'slug'),
-    publishedTourSlugs(supabase),
+    propertyEntries(supabase),
+    publishedRows(supabase, 'articles', 'slug, updated_at'),
+    publishedRows(supabase, 'property_developers', 'id, slug, description_html, updated_at'),
+    publishedRows(supabase, 'offplan_projects', 'slug, developer_id, updated_at'),
+    publishedRows(supabase, 'salespeople', 'slug, updated_at'),
+    optional('360 tours', () => publishedRows(supabase, 'virtual_tours', 'slug, updated_at')),
   ])
+
+  // Developers with no stock and no written profile redirect to /developers in the app,
+  // so they must not be submitted as indexable pages.
+  const stocked = new Set([...properties, ...projects].map((r) => str(r.developer_id)).filter(Boolean))
+  const liveDevelopers = developers.filter(
+    (d) => stocked.has(str(d.id)) || str(d.description_html).replace(/<[^>]+>/g, '').trim().length > 0,
+  )
+
+  // Articles in src/data/articles.ts are live before the table sync runs.
+  const dbArticleSlugs = new Set(articles.map((a) => str(a.slug)))
+  const fileArticles: Entry[] = staticArticles
+    .filter((a) => !dbArticleSlugs.has(a.slug))
+    .map((a) => ({ path: `/articles/${a.slug}`, lastmod: day(new Date(`${a.dateLabel} 12:00 UTC`).toISOString()) }))
+
+  const map = (rows: Record<string, unknown>[], key: string, prefix: string): Entry[] =>
+    rows.filter((r) => str(r[key])).map((r) => ({ path: `${prefix}${str(r[key])}`, lastmod: day(r.updated_at) }))
+
+  console.log(`Developers: ${liveDevelopers.length} of ${developers.length} have stock or a profile.`)
   return [
-    ...properties.map((id) => `/properties/${id}`),
-    ...articles.map((slug) => `/articles/${slug}`),
-    ...developers.map((slug) => `/developers/${slug}`),
-    ...projects.map((slug) => `/offplan/${slug}`),
-    ...team.map((slug) => `/team/${slug}`),
-    ...tours.map((slug) => `/tours/${slug}`),
+    ...map(properties, 'id', '/properties/'),
+    ...map(articles, 'slug', '/articles/'),
+    ...fileArticles,
+    ...map(liveDevelopers, 'slug', '/developers/'),
+    ...map(projects, 'slug', '/offplan/'),
+    ...map(team, 'slug', '/team/'),
+    ...map(tours, 'slug', '/tours/'),
   ]
 }
 
-function writeSitemap(paths: string[]) {
-  const lastmod = new Date().toISOString().slice(0, 10)
-  const unique = [...new Set(paths)]
+function writeSitemap(entries: Entry[]) {
+  const today = new Date().toISOString().slice(0, 10)
+  const unique = [...new Map(entries.map((e) => [e.path, e])).values()]
   const body = unique
     .map(
-      (path) =>
-        `  <url><loc>${xmlEscape(locFor(path))}</loc><lastmod>${lastmod}</lastmod></url>`,
+      (e) =>
+        `  <url><loc>${xmlEscape(locFor(e.path))}</loc><lastmod>${e.lastmod ?? today}</lastmod></url>`,
     )
     .join('\n')
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
@@ -156,7 +165,7 @@ async function main() {
 
   if (!url || !url.startsWith('http') || !key) {
     console.warn('Supabase env missing. Sitemap will list static routes only.')
-    writeSitemap(STATIC_PATHS)
+    writeSitemap(STATIC_PATHS.map((path) => ({ path })))
     return
   }
 
@@ -165,12 +174,12 @@ async function main() {
   })
 
   try {
-    const extra = await dynamicPaths(supabase)
-    writeSitemap([...STATIC_PATHS, ...extra])
+    const extra = await dynamicEntries(supabase)
+    writeSitemap([...STATIC_PATHS.map((path) => ({ path })), ...extra])
   } catch (error) {
     const message = error instanceof Error ? error.message : String(error)
     console.warn(`Could not read published URLs (${message}). Sitemap will list static routes only.`)
-    writeSitemap(STATIC_PATHS)
+    writeSitemap(STATIC_PATHS.map((path) => ({ path })))
   }
 }
 

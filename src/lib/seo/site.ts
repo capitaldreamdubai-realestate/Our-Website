@@ -103,6 +103,9 @@ export function articleJsonLd(article: {
   slug: string
   image?: string | null
   author?: string | null
+  /** Human dates such as "2 November 2026"; emitted as ISO when parseable. */
+  dateLong?: string | null
+  lastUpdated?: string | null
 }) {
   const url = absoluteUrl(`/articles/${article.slug}`)
   const image = absoluteAsset(article.image)
@@ -127,7 +130,20 @@ export function articleJsonLd(article: {
   const description = plainText(article.excerpt)
   if (description) data.description = description
   if (image) data.image = image
+  const published = isoDate(article.dateLong)
+  const modified = isoDate(article.lastUpdated)
+  if (published) data.datePublished = published
+  if (modified || published) data.dateModified = modified ?? published
   return data
+}
+
+/** "2 November 2026" → "2026-11-02"; undefined if the text is not a date. */
+function isoDate(value: string | null | undefined): string | undefined {
+  const text = value?.trim()
+  if (!text) return undefined
+  const ms = Date.parse(`${text} 12:00 UTC`)
+  if (Number.isNaN(ms)) return undefined
+  return new Date(ms).toISOString().slice(0, 10)
 }
 
 export function realEstateListingJsonLd(input: {
