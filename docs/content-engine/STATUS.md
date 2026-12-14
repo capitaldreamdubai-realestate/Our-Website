@@ -41,7 +41,7 @@ Resale was picked because competitors are weakest there: 0% of 23 resale article
 ## Still open
 
 1. Ahrefs and Search Console aren't authorised, so ranking data is a proxy.
-2. The Supabase CLI is logged into a different account. Pilot articles go live from `src/data/articles.ts`. The `articles` table sync (`scripts/articles-to-sql.ts`) waits for `supabase login` with the Capital Dreams account.
+2. Done 14 Dec 2026: `articles` table synced (7 articles). Supabase CLI for this project: `sh scripts/supabase-cd.sh <args>` (token in Keychain `supabase-capital-dreams`).
 3. CMS data: Sobha One is assigned to the developer Emaar (title shows "Sobha One by Emaar Properties").
 
 ## Review queue
