@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '2 November 2026',
+    lastUpdated: '24 December 2026',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -112,6 +112,7 @@ const detailsBySlug: Record<
       { id: 'mortgage', label: 'Financing off-plan' },
       { id: 'checks', label: 'Checks before you sign the SPA' },
       { id: 'handover', label: 'Handover and snagging' },
+      { id: 'more-guides', label: 'More off-plan guides' },
     ],
     sections: [
       {
@@ -163,6 +164,13 @@ const detailsBySlug: Record<
         heading: 'Handover and snagging',
         paragraphs: [
           '<p>Before handover, inspect the unit and list defects (snagging) for the developer to fix. Once the final payment is made, the Oqood registration is converted into a title deed. To compare current launches and their payment plans, browse <a href="/offplan">off-plan projects in Dubai</a> or <a href="/contact-us">ask our team</a> for the SPA and payment schedule of a specific project.</p>',
+        ],
+      },
+      {
+        id: 'more-guides',
+        heading: 'More off-plan guides',
+        paragraphs: [
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li></ul>',
         ],
       },
     ],
@@ -552,6 +560,1048 @@ const detailsBySlug: Record<
         ],
       },
     ],
+  },
+  'off-plan-vs-ready-property-dubai': {
+    dateLong: "24 December 2026",
+    lastUpdated: "24 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "compared",
+        label: "Off-plan and ready, side by side"
+      },
+      {
+        id: "example",
+        label: "Worked example: AED 1.5 million, two ways"
+      },
+      {
+        id: "finance",
+        label: "Why the mortgage rules change the maths"
+      },
+      {
+        id: "income",
+        label: "Rental income and timing"
+      },
+      {
+        id: "risk",
+        label: "What can go wrong with each"
+      },
+      {
+        id: "visa",
+        label: "The Golden Visa: both routes count"
+      },
+      {
+        id: "choose",
+        label: "Which suits you"
+      },
+      {
+        id: "faqs",
+        label: "Off-plan vs ready: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you choose"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Buy ready if you want rental income or a home to live in now, and you can fund a deposit of at least 20% plus fees in one go (the <a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">Central Bank</a> caps an expatriate’s first-home loan at 80%). Buy off-plan if you can spread a larger total amount of cash over two to four years, you do not need income from the property until handover, and you are comfortable judging a developer rather than a finished building. Neither is the better investment in itself. The right choice depends on when you need the money to work and how much of it you have today."
+        ]
+      },
+      {
+        id: "compared",
+        heading: "Off-plan and ready, side by side",
+        paragraphs: [
+          "The two routes differ less on price than on timing: when you pay, when you can borrow, and when the property starts paying you back.",
+          "<table><thead><tr><th></th><th>Off-plan</th><th>Ready (completed)</th></tr></thead><tbody><tr><td>What you buy</td><td>A unit to be built, recorded on the interim register (Oqood)</td><td>A finished home with a title deed</td></tr><tr><td>How you pay</td><td>Developer payment plan: deposit, instalments, balance at handover</td><td>Deposit and balance at transfer, in cash or with a mortgage</td></tr><tr><td>Bank lending</td><td>Capped at 50% of value during construction (<a href=\"https://rulebook.centralbank.ae/en/rulebook/regulations-regarding-mortgage-loans\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE</a>), and few banks lend</td><td>Up to 80% for an expatriate's first home under AED 5 million (<a href=\"https://rulebook.centralbank.ae/en/rulebook/regulations-regarding-mortgage-loans\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE</a>)</td></tr><tr><td>DLD fee</td><td>4% of the price at Oqood registration (<a href=\"https://dubailand.gov.ae/en/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>)</td><td>4% of the price at transfer (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>)</td></tr><tr><td>Rental income</td><td>None until handover</td><td>From the first tenancy</td></tr><tr><td>Where your money sits</td><td>Project escrow account (<a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 8 of 2007</a>)</td><td>Paid to the seller (and any bank) at transfer</td></tr><tr><td>What you can inspect</td><td>Plans, brochure, show unit, developer track record</td><td>The actual home, building and service charge history</td></tr><tr><td>Main risk</td><td>Delay, specification changes, value at handover</td><td>Condition, overpaying, an existing tenancy</td></tr></tbody></table>"
+        ]
+      },
+      {
+        id: "example",
+        heading: "Worked example: AED 1.5 million, two ways",
+        paragraphs: [
+          "Take the same AED 1,500,000 apartment bought by an expatriate first-time buyer. These are illustrative figures, not an offer. Payment plans vary by project, and agency commission, trustee and valuation fees vary by transaction, so they are left out of the totals.",
+          "<p><strong>Ready, with a mortgage at the 80% limit:</strong></p><ul><li>Deposit (20%): AED 300,000</li><li>DLD transfer fee (4%): AED 60,000 (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>)</li><li>Mortgage registration (0.25% of a AED 1,200,000 loan): AED 3,000 (<a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>)</li></ul><p>Cash needed at the start: about AED 363,000. From the first month you pay the mortgage, and you can let the home straight away.</p>",
+          "<p><strong>Off-plan, on an illustrative 60/40 plan:</strong></p><ul><li>Deposit (20%): AED 300,000</li><li>DLD Oqood fee (4%, if the buyer pays it): AED 60,000</li><li>Construction instalments (40%): AED 600,000 over roughly two to three years</li><li>Balance at handover (40%): AED 600,000, in cash or with a mortgage on the completed home</li></ul><p>Cash needed before the keys: about AED 960,000, spread over the build. You pay no interest during construction, but the property earns nothing until it is handed over.</p>",
+          "So the ready purchase needs far less cash on day one and starts earning at once, while the off-plan purchase needs more of your own money in total before handover but spreads it out and carries no loan costs while the building goes up. The right comparison is the full cost of each route over the same period: mortgage interest and the rent you would collect on the ready home, against the instalment schedule and the months with no income on the off-plan one."
+        ]
+      },
+      {
+        id: "finance",
+        heading: "Why the mortgage rules change the maths",
+        paragraphs: [
+          "<p>The <a href=\"https://rulebook.centralbank.ae/en/rulebook/regulations-regarding-mortgage-loans\" target=\"_blank\" rel=\"noopener noreferrer\">UAE Central Bank mortgage regulations</a> set the maximum loan-to-value. For an expatriate buying a first home, that is 80% of value up to AED 5 million and 70% above it. For property bought off-plan it is 50%, whatever the buyer's category or the price. In practice, most off-plan buyers fund the construction instalments themselves and borrow only for the handover balance, once the home is complete and can be valued as a ready property.</p>",
+          "That is the hidden test of an off-plan plan: can you pay every instalment before handover from savings, and will a bank lend you the balance when the keys are ready? Rates, your income and the valuation may all be different by then. Get an in-principle approval early and plan for a lower valuation than the price you paid.",
+          "<p>Our guide to <a href=\"/articles/dubai-off-plan-payment-plans-explained\">off-plan payment plans</a> shows how different schedules change the cash you need before handover.</p>"
+        ]
+      },
+      {
+        id: "income",
+        heading: "Rental income and timing",
+        paragraphs: [
+          "<p>A ready apartment can be let as soon as the transfer completes. Tenancies are registered through Ejari, and rent increases at renewal are measured against the <a href=\"https://dubailand.gov.ae/en/eservices/rental-index/rental-index/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD rental index</a>. Check the index for the building before you buy, because it tells you what a realistic rent is, not what the listing says. If the home comes with a tenant, the existing lease usually transfers with it. Read it before you agree a price.</p>",
+          "Off-plan property produces no income until handover, and the first tenant may take a few weeks to find after snagging and fit-out. Post-handover payment plans let the rent help pay the remaining instalments, but the plan usually ties you to that developer's schedule for several years after the keys.",
+          "<figure><img src=\"/images/articles/off-plan-vs-ready-keys-and-plans.jpg\" alt=\"A set of apartment keys beside a rolled floor plan, a calculator and a coffee cup on a light wooden table\" loading=\"lazy\" width=\"1344\" height=\"752\" style=\"border-radius:1rem;width:100%;height:auto\" /><figcaption style=\"font-size:0.85em;opacity:0.75;margin-top:0.5rem\">Ready means keys and income now. Off-plan means a floor plan and a schedule of payments.</figcaption></figure>"
+        ]
+      },
+      {
+        id: "risk",
+        heading: "What can go wrong with each",
+        paragraphs: [
+          "<p><strong>Off-plan.</strong> Your payments go into an escrow account opened for that project, and the developer can draw on it only as construction progresses (<a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai Law No. 8 of 2007</a>). That protects the money, not the timetable. Projects can finish late, and the finished unit can differ from the brochure within limits set in the SPA. If you stop paying, the developer must follow the notice and termination steps in <a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2017/Law%20No.%20(19)%20of%202017%20Amending%20Law%20No.%20(13)%20of%202008%20Regulating%20the%20Interim%20Real%20Property%20Register%20in%20the%20Emirate%20of%20Dubai.html\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 19 of 2017</a>, and how much it may keep depends on how far construction has progressed. You also take the risk that the market at handover is lower than at launch.</p>",
+          "<p><strong>Ready.</strong> You can see exactly what you are buying, which removes most completion risk, but adds others: hidden defects, overpaying against recent sales in the same building, service charges higher than expected, and an existing tenancy that limits when you can move in or reset the rent. Commission a snagging or condition survey on older homes and ask the seller for the service charge statements.</p>",
+          "<p>The <a href=\"/articles/dubai-off-plan-buying-guide\">off-plan buying guide</a> covers escrow, Oqood and the checks to make on a developer in more detail.</p>"
+        ]
+      },
+      {
+        id: "visa",
+        heading: "The Golden Visa: both routes count",
+        paragraphs: [
+          "<p>Property can qualify you for <a href=\"https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa\" target=\"_blank\" rel=\"noopener noreferrer\">UAE golden residency</a> whether it is ready or off-plan. The <a href=\"https://icp.gov.ae/en/services/uae-golden-residency/\" target=\"_blank\" rel=\"noopener noreferrer\">ICP Golden Residency guide</a> lists owning one or more completed properties worth at least AED 2,000,000, and separately, buying one or more off-plan units worth at least AED 2,000,000 from an approved local developer. Mortgaged ready property can count if the loan is from an approved local bank. Dubai applies its own documentation rules on top, so check current criteria before you buy with residency in mind. Our <a href=\"/articles/uae-golden-visa-through-property\">Golden Visa through property</a> guide covers the process.</p>"
+        ]
+      },
+      {
+        id: "choose",
+        heading: "Which suits you",
+        paragraphs: [
+          "<ul><li><strong>You want income or a home this year:</strong> ready. Off-plan cannot pay rent or house you until handover.</li><li><strong>You have savings that will arrive in stages:</strong> off-plan. A construction-linked plan matches cash that builds up over time, such as bonuses or another sale.</li><li><strong>You want to borrow most of the price:</strong> ready. Lending is capped at 50% during construction, against up to 80% on a completed first home (<a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE</a>).</li><li><strong>You want a newer building, layout or community:</strong> off-plan often gives you a choice of unit and floor at launch prices.</li><li><strong>You may need to sell within two years:</strong> be careful with off-plan. Most developers allow resale only once a set share of the price is paid. See <a href=\"/articles/selling-off-plan-property-before-handover-dubai\">selling off-plan before handover</a>.</li></ul>"
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Off-plan vs ready: common questions",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "Is off-plan cheaper than ready property in Dubai?",
+            answer: "Not always. Off-plan prices are set by the developer at launch, while ready prices follow recent sales in the same building. Compare the off-plan price per square foot with completed homes nearby, and add the cost of waiting with no income until handover before deciding which is better value."
+          },
+          {
+            question: "Can I get a mortgage on an off-plan property?",
+            answer: "Some banks lend on off-plan property, but <a href=\"https://rulebook.centralbank.ae/en/rulebook/regulations-regarding-mortgage-loans\" target=\"_blank\" rel=\"noopener noreferrer\">UAE Central Bank rules</a> cap the loan at 50% of value. Most buyers fund the construction instalments in cash and borrow for the handover balance, when the completed home can be financed at ready-property limits."
+          },
+          {
+            question: "Do I pay the 4% DLD fee on both off-plan and ready property?",
+            answer: "Yes. On a ready home the 4% is paid at transfer (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>). On off-plan it is paid when the sale is registered on the interim register (Oqood), usually at booking. Some developers cover part or all of it as an incentive, so check the SPA."
+          },
+          {
+            question: "Which is safer, off-plan or ready?",
+            answer: "They carry different risks. Off-plan payments are protected in a project escrow account under <a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 8 of 2007</a>, but completion can be late. Ready property removes completion risk but leaves condition, price and tenancy risk, which you reduce with a survey and recent sales evidence."
+          },
+          {
+            question: "Does off-plan property qualify for the Golden Visa?",
+            answer: "It can. The <a href=\"https://icp.gov.ae/en/services/uae-golden-residency/\" target=\"_blank\" rel=\"noopener noreferrer\">ICP Golden Residency guide</a> lists off-plan units worth at least AED 2,000,000 in total, bought from an approved local developer, as a qualifying route. Completed property of the same value also qualifies. Check current Dubai requirements before you buy."
+          },
+          {
+            question: "When does an off-plan property start earning rent?",
+            answer: "Only after handover, once the title deed is issued, snagging is done and a tenant moves in. Until then there is no income, so budget for every instalment from your own funds. A ready home can earn rent from the first tenancy after transfer."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you choose",
+        paragraphs: [
+          "<ul><li>Write down how much cash you have today and how much will come in over the next three years.</li><li>Get a mortgage in-principle approval and check which limit applies to you.</li><li>For ready homes, compare the price with recent sales in the same building and check the DLD rental index.</li><li>For off-plan, read the payment schedule, the escrow account details in the SPA and the developer's delivery record.</li><li>Check the resale terms if you might sell before handover.</li></ul>",
+          "<p>Browse current <a href=\"/offplan\">off-plan projects</a> or <a href=\"/for-sale\">ready homes for sale</a>, compare a launch such as <a href=\"/offplan/emaar-rosehill\">Rosehill by Emaar</a> with completed stock nearby, or read about <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a>. For a side-by-side on specific units, <a href=\"/contact-us\">talk to our team</a>.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-mortgage-dubai': {
+    dateLong: "24 December 2026",
+    lastUpdated: "24 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "rules",
+        label: "The lending limits that apply to you"
+      },
+      {
+        id: "when",
+        label: "During construction or at handover: when banks actually lend"
+      },
+      {
+        id: "example",
+        label: "Worked example: AED 1.6 million apartment, three payment plans"
+      },
+      {
+        id: "affordability",
+        label: "Will your income pass the affordability test?"
+      },
+      {
+        id: "costs",
+        label: "What a handover mortgage costs on top of the price"
+      },
+      {
+        id: "risks",
+        label: "Where handover finance goes wrong"
+      },
+      {
+        id: "faqs",
+        label: "Off-plan mortgages: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you rely on a handover mortgage"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Yes, you can use a mortgage to buy off-plan in Dubai, but not in the way most first-time buyers expect. UAE Central Bank rules cap any loan on a property bought off-plan at 50% of its value, whoever you are and whatever the price (<a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE mortgage regulations, Article 3</a>). In practice most buyers pay the construction instalments from their own cash and use a mortgage to cover the balance due at handover. Whether that works for you depends on how much of the price falls due at handover, what the bank values the finished unit at, and whether your income passes the bank’s affordability test."
+        ]
+      },
+      {
+        id: "rules",
+        heading: "1. The lending limits that apply to you",
+        paragraphs: [
+          "The Central Bank sets maximum loan-to-value (LTV) ratios, which every UAE bank must stay within. A bank can be stricter than these limits, but it cannot lend more.",
+          "<table><thead><tr><th>Buyer and property</th><th>Maximum loan</th></tr></thead><tbody><tr><td>Any buyer, property purchased off-plan</td><td>50% of value</td></tr><tr><td>Expatriate, first home, value up to AED 5 million</td><td>80% of value</td></tr><tr><td>Expatriate, first home, value above AED 5 million</td><td>70% of value</td></tr><tr><td>Expatriate, second home or investment property</td><td>60% of value</td></tr><tr><td>UAE national, first home, up to AED 5 million</td><td>85% of value</td></tr><tr><td>UAE national, second home or investment property</td><td>65% of value</td></tr></tbody></table><p style=\"font-size:0.85em;opacity:0.75\">Source: <a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE Regulations Regarding Mortgage Loans, Article 3</a>, checked 18 December 2026.</p>",
+          "The same article caps the loan term at 25 years and limits an expatriate’s total borrowing to seven times annual income (<a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE</a>). Interest-only periods are allowed only on investment loans, and for no more than five years from the first drawdown."
+        ]
+      },
+      {
+        id: "when",
+        heading: "2. During construction or at handover: when banks actually lend",
+        paragraphs: [
+          "The Dubai Land Department registers mortgages on off-plan units as a provisional mortgage against the Oqood (interim register) record. The DLD lists a developer no-objection certificate, issued through the Dubai REST app, among the documents it needs (<a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD mortgage registration service</a>). So a mortgage before completion needs three parties to agree: you, the bank and the developer.",
+          "Bank appetite for lending during construction varies a great deal. Some banks only finance projects from developers on their approved list, some wait until construction reaches a stage they set, and some will not lend until the building is finished. There is no single rule for this, so ask each bank directly which projects it will finance and at what stage.",
+          "At handover the unit becomes a completed property with a title deed, and the bank applies its own policy to the loan from that point. Some banks then treat the unit like any ready home, but confirm in writing which limit your bank will use before you rely on it."
+        ]
+      },
+      {
+        id: "example",
+        heading: "3. Worked example: AED 1.6 million apartment, three payment plans",
+        paragraphs: [
+          "Take a one-bedroom apartment priced at AED 1,600,000, bought by an expatriate as an investment. The payment plan decides how much you would need to borrow at handover.",
+          "<table><thead><tr><th>Payment plan</th><th>Paid in cash before handover</th><th>Due at handover</th><th>Handover balance as % of price</th></tr></thead><tbody><tr><td>60/40</td><td>AED 960,000</td><td>AED 640,000</td><td>40%</td></tr><tr><td>50/50</td><td>AED 800,000</td><td>AED 800,000</td><td>50%</td></tr><tr><td>30/70</td><td>AED 480,000</td><td>AED 1,120,000</td><td>70%</td></tr></tbody></table>",
+          "With the 60/40 and 50/50 plans, the handover balance is within both the 50% off-plan cap and the 60% cap for an expatriate’s investment property (<a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE</a>). With the 30/70 plan, the bank could lend at most 60% of value on a completed investment unit, which is AED 960,000. That leaves AED 160,000 to find in cash on top of the AED 480,000 already paid, plus fees. Low deposits can look easy at launch and still leave you with a large cash bill at handover.",
+          "The figures also assume the bank values the finished unit at the purchase price. If the valuation comes in lower, the loan is worked out on the lower figure and the gap is yours to fund."
+        ]
+      },
+      {
+        id: "affordability",
+        heading: "4. Will your income pass the affordability test?",
+        paragraphs: [
+          "Banks must keep your total monthly debt repayments, including the new mortgage, at or below 50% of your gross income. They must also stress-test the loan at 2 to 4 percentage points above the current rate (<a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE, Article 3</a>). For an investment property they must also deduct at least two months’ rent from the rental income they count, to allow for empty periods.",
+          "Using the 60/40 example, a loan of AED 640,000 over 25 years at an illustrative rate of 4.5% costs about AED 3,557 a month. Stressed 2 points higher, at 6.5%, the repayment is about AED 4,321. Under the 50% limit, that would need a gross monthly income of at least about AED 8,650 before counting any car loan, card limit or other debt. These are illustrations only, not a rate quote: ask banks for current offers."
+        ]
+      },
+      {
+        id: "costs",
+        heading: "5. What a handover mortgage costs on top of the price",
+        paragraphs: [
+          "<ul><li><strong>Mortgage registration:</strong> 0.25% of the loan amount, paid to the DLD (<a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>). On AED 640,000 that is AED 1,600.</li><li><strong>Trustee service fee:</strong> AED 4,000 plus VAT for an ordinary mortgage, or AED 5,000 plus VAT for a provisional (Oqood) mortgage (<a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>).</li><li><strong>Title deed issuance:</strong> AED 250 per deed (<a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>).</li><li><strong>Bank charges:</strong> arrangement and valuation fees vary by lender. Ask for them in writing with the offer.</li></ul>",
+          "Plan to pay registration fees, agency commission and these mortgage costs from your own funds. Banks generally will not add them to the loan. Our <a href=\"/articles/dubai-property-buying-costs\">guide to Dubai buying costs</a> sets out the full list.",
+          "<figure><img src=\"/images/articles/off-plan-mortgage-handover-desk.jpg\" alt=\"Loan papers, a calculator, a set of new apartment keys and a pen laid out on a pale stone desk beside a window\" loading=\"lazy\" width=\"1344\" height=\"756\" style=\"border-radius:1rem;width:100%;height:auto\" /><figcaption style=\"font-size:0.85em;opacity:0.75;margin-top:0.5rem\">Line up the bank offer before the developer’s completion notice, not after it.</figcaption></figure>"
+        ]
+      },
+      {
+        id: "risks",
+        heading: "6. Where handover finance goes wrong",
+        paragraphs: [
+          "<ul><li><strong>Approval expires.</strong> An in-principle approval is usually valid for a few months, and construction takes years. Apply again when the completion date is confirmed, not at reservation.</li><li><strong>Your circumstances change.</strong> A new job, a lower salary or a new car loan between purchase and handover can cut the amount the bank will lend.</li><li><strong>Valuation shortfall.</strong> If prices in the area fall, the bank’s valuation can come in below the price you agreed.</li><li><strong>Delays.</strong> A later handover pushes back your loan but not always your other plans. Read the completion and delay terms in the SPA.</li><li><strong>Late payment.</strong> If the bank is not ready when the developer’s final call falls due, check the SPA for late-payment penalties and termination rights.</li></ul>",
+          "Instalments you pay during construction go into the project’s escrow account under Dubai Law No. 8 of 2007 (<a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai Legislation Portal</a>). That protects your cash before completion, but it does not guarantee that a bank will lend at handover."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Off-plan mortgages: common questions",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "Can a non-resident get a mortgage on an off-plan property in Dubai?",
+            answer: "Some UAE banks lend to non-residents, usually with a larger deposit, proof of income from abroad and stricter checks. Fewer will lend before completion. The Central Bank LTV caps apply to every borrower, and each bank sets its own non-resident policy, so compare several lenders."
+          },
+          {
+            question: "Does the 50% off-plan limit mean I need half the price in cash?",
+            answer: "Only if you borrow before completion. The <a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">CBUAE</a> caps lending on property bought off-plan at 50% of value. Most buyers fund the construction instalments themselves and borrow for the handover balance, when the bank applies its own policy for completed homes."
+          },
+          {
+            question: "When should I apply for a handover mortgage?",
+            answer: "Start talking to banks around six months before the expected completion date, and apply properly when the developer confirms it. An in-principle approval obtained at reservation will usually have expired by handover, and your income and debts will be checked again anyway."
+          },
+          {
+            question: "What if the bank values the finished unit below my purchase price?",
+            answer: "The bank lends a percentage of its own valuation, not of the price you agreed. If the valuation comes in low, you pay the difference in cash. Keep a cash buffer on top of your fees in case this happens."
+          },
+          {
+            question: "Can I use a mortgage to pay construction instalments to the developer?",
+            answer: "Only if the bank finances that project before completion and the developer issues a no-objection certificate. The <a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a> registers it as a provisional mortgage against the Oqood. Many buyers find it simpler to pay instalments in cash and borrow at handover."
+          },
+          {
+            question: "Is the mortgage registration fee the same for off-plan and ready property?",
+            answer: "The DLD fee is 0.25% of the loan amount in both cases. The trustee service fee differs: AED 5,000 plus VAT for a provisional (Oqood) mortgage and AED 4,000 plus VAT for an ordinary one, according to the <a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD service page</a>."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you rely on a handover mortgage",
+        paragraphs: [
+          "<ul><li>Work out the handover balance as a percentage of the price, and check it against the LTV that will apply to you.</li><li>Ask at least two banks whether they finance this project and developer, and at what stage.</li><li>Run the affordability test at a rate 2 to 4 points above today’s offer.</li><li>Keep cash for fees, commission and a valuation shortfall.</li><li>Read the SPA for the completion notice period and late-payment terms.</li></ul>",
+          "<p>Compare payment plans across current <a href=\"/offplan\">off-plan projects</a>, such as <a href=\"/offplan/emaar-rosehill\">Rosehill by Emaar</a> or <a href=\"/offplan/sobha-hartland-ii\">Sobha Hartland II</a>, or browse <a href=\"/developers/emaar\">Emaar’s projects</a>. Read how <a href=\"/articles/dubai-off-plan-payment-plans-explained\">payment plans work</a> and our <a href=\"/articles/dubai-off-plan-buying-guide\">full off-plan buying guide</a>. To check how a specific plan fits a handover mortgage, <a href=\"/contact-us\">talk to our team</a>.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-rental-yield-dubai': {
+    dateLong: "24 December 2026",
+    lastUpdated: "24 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "gross-vs-net",
+        label: "Gross yield and net yield: the two formulas"
+      },
+      {
+        id: "purchase-costs",
+        label: "What goes on the cost side"
+      },
+      {
+        id: "running-costs",
+        label: "What comes off the rent"
+      },
+      {
+        id: "example",
+        label: "Worked example: AED 1.5 million one-bedroom, let long-term"
+      },
+      {
+        id: "off-plan-timing",
+        label: "Why off-plan yields need a time line"
+      },
+      {
+        id: "check-rents",
+        label: "How to sanity-check the rent you are using"
+      },
+      {
+        id: "faqs",
+        label: "Rental yield on off-plan: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you buy off-plan for rental income"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Rental yield is a year’s rent divided by what the property cost you, shown as a percentage. Gross yield uses the full rent and the price alone. Net yield takes off service charges, management, empty months and upkeep, and divides by the price plus your purchase costs. Net is the number to judge an off-plan unit on.",
+          "Off-plan adds a timing problem. You earn no rent until handover, so the yield you are quoted only starts once the building is finished and let. We show how to work out both figures below, using sources you can check yourself, with a worked example on an AED 1.5 million apartment."
+        ]
+      },
+      {
+        id: "gross-vs-net",
+        heading: "Gross yield and net yield: the two formulas",
+        paragraphs: [
+          "<strong>Gross yield</strong> = annual rent ÷ purchase price × 100. It is quick, and it is the figure most listings and launch brochures use. It ignores every cost of owning and letting the home, so it always flatters.",
+          "<strong>Net yield</strong> = (annual rent − annual running costs − an allowance for empty months) ÷ (purchase price + purchase costs) × 100. It tells you what the property actually earns on the money you put in.",
+          "Keep the two apart when you compare projects. A brochure’s gross figure set against a resale unit’s net figure is not a fair comparison. Ask which one you are being shown, and whether the rent behind it is an achieved rent or an estimate.",
+          "<table><thead><tr><th></th><th>Gross yield</th><th>Net yield</th></tr></thead><tbody><tr><td>Rent used</td><td>Full annual rent</td><td>Rent less running costs and empty months</td></tr><tr><td>Cost used</td><td>Purchase price</td><td>Price plus DLD and other purchase costs</td></tr><tr><td>Where you see it</td><td>Listings, launch material</td><td>Your own spreadsheet</td></tr><tr><td>Use it for</td><td>A first filter</td><td>The decision to buy</td></tr></tbody></table>"
+        ]
+      },
+      {
+        id: "purchase-costs",
+        heading: "What goes on the cost side",
+        paragraphs: [
+          "The bottom of the net yield sum is everything it took to own the unit, not the price alone.",
+          "<strong>DLD registration fee.</strong> The Dubai Land Department charges 4% of the sale value to register a sale (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD fee schedule</a>). Off-plan contracts are registered on the interim register (Oqood). Ask the developer when the fee is collected and whether any of it is waived as a launch incentive, and check that against your SPA.",
+          "<strong>Registration and admin fees.</strong> On a resale, the registration trustee charges AED 4,200 where the price is AED 500,000 or more, and the title deed costs AED 250 (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>). On off-plan, the developer’s Oqood admin charge replaces the trustee fee and varies by developer. Ask for it in writing before you reserve.",
+          "<strong>Mortgage costs, if you borrow.</strong> Registering a mortgage costs 0.25% of the loan (<a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD mortgage registration</a>), and banks add their own arrangement and valuation fees. Lending on property bought off-plan is capped at 50% of value under <a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">Central Bank rules</a>, so most buyers borrow at handover instead.",
+          "<strong>Fit-out and furnishing.</strong> A new unit is handed over empty. Curtains, white goods (if not included), and furniture for a furnished let all count as part of what you paid."
+        ]
+      },
+      {
+        id: "running-costs",
+        heading: "What comes off the rent",
+        paragraphs: [
+          "<strong>Service charges.</strong> These are usually the biggest running cost. They are set per square foot and approved by RERA. Once a building has an approved budget, you can look up the rate for a specific unit in the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Service Charge Index</a>. For an off-plan building there is no approved budget yet, so ask the developer for its estimate. Then compare it with completed buildings of a similar type in the same community.",
+          "<strong>Property management.</strong> If you live abroad, a manager will find tenants, collect cheques and handle repairs for a percentage of the rent. Fees vary by firm and by service level, so get two quotes before you model them.",
+          "<strong>Empty months.</strong> Allow for at least one month between tenants, and for the first letting after handover. Many units in a new building reach the market at the same time, and that first let can take longer and close lower than you hoped.",
+          "<strong>Maintenance and insurance.</strong> The developer must fix defects for a period after completion, as your SPA sets out. Air-conditioning servicing, small repairs and contents or landlord insurance are yours."
+        ]
+      },
+      {
+        id: "example",
+        heading: "Worked example: AED 1.5 million one-bedroom, let long-term",
+        paragraphs: [
+          "The figures below are <strong>assumptions for illustration only</strong>, except the DLD fee. They are not a forecast for any project or area. Replace each one with the developer’s figures, the service charge index for comparable buildings and achieved rents before you rely on the result.",
+          "<table><thead><tr><th>Line</th><th>Assumption</th><th>AED</th></tr></thead><tbody>\n<tr><td>Purchase price</td><td>800 sq ft one-bedroom, off-plan</td><td>1,500,000</td></tr>\n<tr><td>DLD fee</td><td>4% of price (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>)</td><td>60,000</td></tr>\n<tr><td>Admin, Oqood and furnishing allowance</td><td>Illustrative; check your SPA and quotes</td><td>30,000</td></tr>\n<tr><td><strong>Total cost</strong></td><td></td><td><strong>1,590,000</strong></td></tr>\n<tr><td>Annual rent</td><td>Illustrative; check achieved rents nearby</td><td>100,000</td></tr>\n<tr><td>Service charges</td><td>Illustrative AED 18 per sq ft × 800</td><td>−14,400</td></tr>\n<tr><td>Management</td><td>Illustrative 5% of rent</td><td>−5,000</td></tr>\n<tr><td>Empty months</td><td>One month a year</td><td>−8,333</td></tr>\n<tr><td>Maintenance and insurance</td><td>Illustrative allowance</td><td>−4,000</td></tr>\n<tr><td><strong>Net annual income</strong></td><td></td><td><strong>68,267</strong></td></tr>\n</tbody></table>",
+          "<strong>Gross yield:</strong> 100,000 ÷ 1,500,000 = <strong>6.7%</strong>. <strong>Net yield:</strong> 68,267 ÷ 1,590,000 = <strong>4.3%</strong>. Running costs, empty months and purchase costs take more than a third off the headline figure. That gap is normal, and it is why a brochure’s gross yield should never be the number you buy on.",
+          "Now test it. If the first tenant pays AED 90,000 instead of AED 100,000, net yield falls to about 3.75%. If service charges come in at AED 22 per sq ft rather than AED 18, it falls by another 0.2 points. Run your own sum with a pessimistic rent and the highest service charge you can find for similar buildings, and only buy if you are comfortable with that answer.",
+          "<figure><img src=\"/images/articles/off-plan-rental-yield-calculation.jpg\" alt=\"An investor working through figures on a calculator beside a notebook and printed papers on a wooden desk, with a window behind\" loading=\"lazy\" width=\"1920\" height=\"1080\" style=\"border-radius:1rem;width:100%;height:auto\" /><figcaption style=\"font-size:0.85em;opacity:0.75;margin-top:0.5rem\">Run the sum twice: once with the brochure’s numbers and once with a cautious rent and the highest service charge you can find.</figcaption></figure>"
+        ]
+      },
+      {
+        id: "off-plan-timing",
+        heading: "Why off-plan yields need a time line",
+        paragraphs: [
+          "A ready unit can earn rent within weeks of transfer. On off-plan, your instalments go into the project’s escrow account during construction (<a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 8 of 2007</a>) and earn you nothing until handover. A 4.3% net yield from year four looks different once you count the three years before it.",
+          "<strong>Look at what you will have paid by handover.</strong> On a plan where 60% is paid during construction, most of your cash is invested for years before the first rent cheque. Set that against the lower entry price and easier payment terms that often come with buying off-plan.",
+          "<strong>Post-handover plans change the sum.</strong> If part of the price is paid after completion, rent can help cover those instalments. Your yield on cash invested looks higher early on, but the rent first goes to the developer. Our guide to <a href=\"/articles/dubai-off-plan-payment-plans-explained\">off-plan payment plans</a> sets out how each structure works.",
+          "<strong>Handover dates move.</strong> Model a six- to twelve-month delay. Every extra month before completion is a month without rent."
+        ]
+      },
+      {
+        id: "check-rents",
+        heading: "How to sanity-check the rent you are using",
+        paragraphs: [
+          "The rent assumption drives the whole sum, so check it against more than one source. The <a href=\"https://dubailand.gov.ae/en/eservices/rental-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Rental Index</a> gives the average rent for a given area, property type and size. It is also the benchmark for how far a landlord can raise rent when a tenancy is renewed, so a rent far above it is hard to sustain over time.",
+          "Compare like with like: the same community, a similar building age, size and view, and long lets rather than holiday lets. Rents in a brand-new building often start lower while the community is still being finished and many units are being let at once.",
+          "Then look at the price side. Compare the per-square-foot price with recent transactions for similar completed units in the same area, so you know whether the yield is low because rents are soft or because the launch price is high."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Rental yield on off-plan: common questions",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "What is a good rental yield in Dubai?",
+            answer: "There is no single good number, because yields vary by area, building and unit type, and they change with the market. Compare net yields, not gross, against the cost of your money, whether that is a mortgage rate or what your cash would earn elsewhere, and against the capital growth you expect."
+          },
+          {
+            question: "Should I use gross or net yield to compare off-plan projects?",
+            answer: "Use gross yield only as a first filter. Decide on net yield, using the same assumptions for every project: the same months empty, the same management fee and each building’s own service charge estimate. Otherwise a project with high service charges can look better than it is."
+          },
+          {
+            question: "Do I include the DLD fee in my yield calculation?",
+            answer: "Yes, for net yield. The <a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD registration fee</a> is 4% of the price and is part of what the property cost you, along with admin fees and furnishing. Leaving it out raises your yield on paper but not in your bank account."
+          },
+          {
+            question: "How do I find service charges for a building that is not built yet?",
+            answer: "Ask the developer for its estimated service charge per square foot and get it in writing. Then look up completed buildings of a similar type and finish in the same community on the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Service Charge Index</a>. Use the higher figure in your sum."
+          },
+          {
+            question: "Does a post-handover payment plan improve my yield?",
+            answer: "It improves your yield on cash invested in the early years, because you have paid less of the price when the rent starts. The total you pay does not fall, and the rent often goes towards the developer’s instalments. Work out what is left each month after the instalment, not just the yield."
+          },
+          {
+            question: "Is short-term letting worth modelling for an off-plan unit?",
+            answer: "Model it separately if the building allows it. Holiday homes need a permit and carry extra costs for furnishing, cleaning, platform fees and utilities, and occupancy varies by season. Compare its net result with a long let using cautious occupancy, not the best month of the year."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you buy off-plan for rental income",
+        paragraphs: [
+          "<ul><li>Ask whether the yield you are shown is gross or net, and whether the rent behind it is achieved or estimated.</li><li>Get the developer’s service charge estimate in writing and check similar completed buildings on the DLD index.</li><li>Add the 4% DLD fee (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>), admin fees and furnishing to the cost side.</li><li>Allow for empty months, management and a six- to twelve-month handover delay.</li><li>Run a cautious case with a lower rent and higher costs. Only buy if you are comfortable with that result.</li></ul>",
+          "Browse current <a href=\"/offplan\">off-plan projects in Dubai</a>, including <a href=\"/offplan/sobha-hartland-ii\">Sobha Hartland II</a> and launches from <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a>. For the full buying process, read our <a href=\"/articles/dubai-off-plan-buying-guide\">guide to buying off-plan in Dubai</a>, and see every fee in <a href=\"/articles/dubai-property-buying-costs\">the costs of buying property in Dubai</a>. If you would like us to run the numbers on a specific unit, <a href=\"/contact-us\">get in touch</a>."
+        ]
+      }
+    ]
+  },
+  'check-off-plan-project-dubai': {
+    dateLong: "24 December 2026",
+    lastUpdated: "24 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "why-it-matters",
+        label: "Why these checks protect you"
+      },
+      {
+        id: "project-status",
+        label: "Check 1: Is the project registered, and how far along is it?"
+      },
+      {
+        id: "escrow",
+        label: "Check 2: Does the escrow account belong to this project?"
+      },
+      {
+        id: "developer",
+        label: "Check 3: What has this developer already delivered?"
+      },
+      {
+        id: "broker-advert",
+        label: "Check 4: Is the broker licensed and the advert permitted?"
+      },
+      {
+        id: "paid-vs-built",
+        label: "Check 5: How much will you have paid against how much is built?"
+      },
+      {
+        id: "table",
+        label: "The five checks at a glance"
+      },
+      {
+        id: "if-wrong",
+        label: "If the project stalls or is cancelled"
+      },
+      {
+        id: "faqs",
+        label: "Checking an off-plan project: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you pay a deposit"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Look the project up on the Dubai Land Department’s free <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> by project name, project number or land number. It shows whether the project is registered, its status and its completion percentage. Then confirm that the escrow account named in your Sale and Purchase Agreement (SPA) belongs to that project, check the broker and the advert, and compare what you will have paid with how much has been built.",
+          "All five checks are free. They take less than an hour and should be done before you pay a booking deposit, not after. Each one is set out below, with the official place to run it and what a warning sign looks like."
+        ]
+      },
+      {
+        id: "why-it-matters",
+        heading: "Why these checks protect you",
+        paragraphs: [
+          "Off-plan money in Dubai is protected by the escrow system, not by the developer’s promise. The DLD explains in its <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">escrow FAQs</a> that every developer selling off-plan must pay buyers’ money into a bank account opened in the project’s name. The account is run by a bank approved by the Real Estate Regulatory Agency (RERA). The bank releases money only when its engineer has confirmed on site that a construction stage is finished, and, as a general rule, only to pay the project’s contractors, consultants and marketing. The same FAQs say the money in that account cannot be held for the developer’s creditors.",
+          "That protection only works if three things are true: the project is registered, your money goes into its escrow account, and you are dealing with licensed people. The checks below confirm each one."
+        ]
+      },
+      {
+        id: "project-status",
+        heading: "Check 1: Is the project registered, and how far along is it?",
+        paragraphs: [
+          "The DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> costs nothing and gives an immediate result. You can run it on the DLD website, in the <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a>, or on WhatsApp by messaging the DLD on 8004488. Search by project name, project number or land number. The project number is usually on the reservation form or in the SPA, so ask for it.",
+          "<ul><li><strong>No result:</strong> try the land number. If nothing appears under any search, ask the developer for the project’s registration details before you pay anything.</li><li><strong>Developer name:</strong> it should match the seller named in the SPA. A different company name needs a written explanation, such as a group company or joint venture.</li><li><strong>Status and completion percentage:</strong> the DLD bases completion figures on inspections. Compare them with the brochure’s handover date. A project still at a low percentage with an early handover date is likely to slip.</li></ul>"
+        ]
+      },
+      {
+        id: "escrow",
+        heading: "Check 2: Does the escrow account belong to this project?",
+        paragraphs: [
+          "The <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a> shows registered owners their project’s escrow account number, completion percentage, site photos and payments due. Before you own anything there, ask the developer for the escrow bank and account number in writing. Check that the SPA and every payment request carry the same details.",
+          "<ul><li>Pay only into the project escrow account named in the SPA, never into a broker’s, a personal or an unrelated company account.</li><li>Keep every receipt. They are your record if a payment is ever disputed.</li><li>If someone asks you to pay a “reservation fee” into any other account to hold a unit, treat it as a warning sign.</li></ul>",
+          "The escrow law also builds in a defects guarantee. The DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">escrow FAQs</a> say 5% of the amount paid into escrow is held for one year after completion, to cover defects found at completion or in the first year after handover."
+        ]
+      },
+      {
+        id: "developer",
+        heading: "Check 3: What has this developer already delivered?",
+        paragraphs: [
+          "Registration tells you the project exists. It does not tell you how the developer builds. For that, look at projects the developer has already finished.",
+          "<ul><li>Search two or three of their earlier projects on the Project Status Enquiry and note which are complete.</li><li>Compare the handover dates first advertised with the actual completion. Owners’ forums and older launch adverts help here.</li><li>Visit a finished building if you can: look at common areas, lifts and finishes after a few years of use.</li><li>Read the delay clause in the SPA: what counts as a delay, what grace period the developer has, and what you are entitled to if it is missed.</li></ul>",
+          "<p>Our <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a> profiles list the projects we currently have stock for, so you can compare current launches with earlier work.</p>"
+        ]
+      },
+      {
+        id: "broker-advert",
+        heading: "Check 4: Is the broker licensed and the advert permitted?",
+        paragraphs: [
+          "Property adverts in Dubai need a permit from the DLD’s Trakheesi system, and the <a href=\"https://dubailand.gov.ae/en/eservices/request-a-real-estate-permit\" target=\"_blank\" rel=\"noopener noreferrer\">DLD permit rules</a> cover online, print, outdoor and social adverts, open houses and launch events. The same rules bar exhibitions from showing Dubai off-plan projects that are not registered with the DLD’s Escrow Account Department. A launch event held without that registration is a warning sign in itself.",
+          "Check that the broker and the brokerage appear on the DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/\" target=\"_blank\" rel=\"noopener noreferrer\">list of licensed real estate brokers</a> and that the name on the broker card matches the company on your paperwork."
+        ]
+      },
+      {
+        id: "paid-vs-built",
+        heading: "Check 5: How much will you have paid against how much is built?",
+        paragraphs: [
+          "This is the check most buyers skip. Escrow limits what the developer can draw from the account, but your own exposure depends on the payment plan. If the plan asks for most of the price early, a delay leaves more of your money tied up in an unfinished building.",
+          "<p><strong>Worked example (illustrative figures only, not a real project):</strong> a one-bedroom apartment at AED 1,600,000 on a 60/40 plan.</p>",
+          "<table><thead><tr><th>Stage</th><th>Plan asks for</th><th>Paid to date</th><th>Share of price paid</th></tr></thead><tbody><tr><td>Booking</td><td>20% (AED 320,000)</td><td>AED 320,000</td><td>20%</td></tr><tr><td>30% built</td><td>10% (AED 160,000)</td><td>AED 480,000</td><td>30%</td></tr><tr><td>60% built</td><td>20% (AED 320,000)</td><td>AED 800,000</td><td>50%</td></tr><tr><td>Handover</td><td>40% (AED 640,000)</td><td>AED 1,600,000</td><td>100%</td></tr></tbody></table>",
+          "After the booking deposit, this plan never asks for more than has been built, which is what you want to see. Now compare a plan that asks for 50% within the first year while the DLD shows the project at 10%. That leaves AED 800,000 paid against a building that has barely started. If the plan runs well ahead of the completion figure, ask why before you sign. The DLD fee and other purchase costs come on top: see our <a href=\"/articles/dubai-property-buying-costs\">Dubai property buying costs guide</a>.",
+          "<figure><img src=\"/images/articles/off-plan-project-checks-desk.jpg\" alt=\"A property contract with a pen and reading glasses on a desk beside a phone and a small architectural model of an apartment block, in soft window light\" loading=\"lazy\" width=\"1920\" height=\"1080\" style=\"width:100%;height:auto;border-radius:12px\" /></figure>"
+        ]
+      },
+      {
+        id: "table",
+        heading: "The five checks at a glance",
+        paragraphs: [
+          "<table><thead><tr><th>Check</th><th>Where to run it</th><th>Warning sign</th></tr></thead><tbody><tr><td>Project registered and progressing</td><td><a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Project Status Enquiry</a>, Dubai REST or WhatsApp 8004488</td><td>No result under name, project number or land number</td></tr><tr><td>Escrow account</td><td>SPA and payment requests; Dubai REST once you own the unit</td><td>Request to pay into any account other than the project escrow account</td></tr><tr><td>Developer record</td><td>Status of earlier projects; SPA delay clause</td><td>Repeated late handovers; vague delay clause</td></tr><tr><td>Broker and advert</td><td><a href=\"https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD licensed brokers list</a>; Trakheesi permit on the advert</td><td>No permit, or a name that does not match your paperwork</td></tr><tr><td>Paid vs built</td><td>Payment plan against the DLD completion percentage</td><td>Plan runs well ahead of construction</td></tr></tbody></table>"
+        ]
+      },
+      {
+        id: "if-wrong",
+        heading: "If the project stalls or is cancelled",
+        paragraphs: [
+          "The DLD says in its <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQs</a> that it cannot end a contract between a buyer and a developer at the buyer’s request. A buyer who wants out of a project that is late but not cancelled has to go to court, although the DLD can try to settle the dispute amicably. If RERA cancels a project, its escrow account passes to the DLD’s project liquidation section, which asks the developer to return buyers’ money within 60 days of the cancellation decision. RERA can extend that period, and if the developer does not comply the matter goes to court.",
+          "In practice the escrow account is why money can be returned at all, which is why Check 2 matters most. For a decision on a specific contract, take advice from a lawyer licensed in Dubai."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Checking an off-plan project: common questions",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "How do I check the status of an off-plan project in Dubai?",
+            answer: "Use the Dubai Land Department’s Project Status Enquiry on its website, in the Dubai REST app or on WhatsApp at 8004488. Search by project name, project number or land number. It is free, and the result shows the project’s details, status and completion percentage."
+          },
+          {
+            question: "Is the DLD project status check free?",
+            answer: "Yes. The DLD lists no fee and no documents for the Project Status Enquiry, and the result is immediate. You do not need to own a unit in the project to run it."
+          },
+          {
+            question: "How do I know my payment is going into escrow?",
+            answer: "Ask the developer for the escrow bank and account number in writing and check that it matches the SPA and every payment request. Pay only into that account. Once you are a registered owner, the Dubai REST app shows the project’s escrow account number and the payments due."
+          },
+          {
+            question: "Can a developer use my deposit for another project?",
+            answer: "It should not. Under the escrow system, buyers’ money is paid into an account opened in the project’s name, and the trustee bank releases it, as a general rule, only to pay that project’s contractors, consultants and marketing, after its engineer confirms progress on site."
+          },
+          {
+            question: "What happens to my money if an off-plan project is cancelled?",
+            answer: "The escrow account passes to the DLD’s project liquidation section, which asks the developer to repay buyers within 60 days of the cancellation decision. RERA can extend that period, and unresolved cases go to court. If the project is late but not cancelled, the DLD cannot end your contract for you."
+          },
+          {
+            question: "Does a high completion percentage mean handover is close?",
+            answer: "Not always. The last stages, such as finishes, building services, inspections and the completion certificate, can take months even after the structure looks finished. Use the completion percentage to judge progress, and the SPA’s delay terms to judge what you are owed if the date slips."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you pay a deposit",
+        paragraphs: [
+          "<ul><li>Run the project through the DLD Project Status Enquiry and screenshot the result with the date.</li><li>Get the escrow bank and account number in writing and match them to the SPA.</li><li>Check the broker on the DLD licensed brokers list and look for a Trakheesi permit on the advert.</li><li>Look at two or three of the developer’s finished projects.</li><li>Map the payment plan against the completion percentage, and read the delay clause.</li></ul>",
+          "<p>For the full purchase process, from reservation to title deed, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. To compare how plans spread your payments, see <a href=\"/articles/dubai-off-plan-payment-plans-explained\">Dubai off-plan payment plans explained</a>. You can browse registered launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/sobha-hartland-ii\">Sobha Hartland II</a>. If you would like us to run these checks on a project you are considering, <a href=\"/contact-us\">contact our team</a>.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-handover-snagging-dubai': {
+    dateLong: "24 December 2026",
+    lastUpdated: "24 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "order",
+        label: "From completion notice to title deed: the order of events"
+      },
+      {
+        id: "warranty",
+        label: "The warranty clock: what the developer must fix, and for how long"
+      },
+      {
+        id: "snagging",
+        label: "How to snag the unit"
+      },
+      {
+        id: "area",
+        label: "Check the area before you take the keys"
+      },
+      {
+        id: "money",
+        label: "Worked example: what falls due at handover on an AED 1.6 million apartment"
+      },
+      {
+        id: "after",
+        label: "After the keys: reporting defects in the first year"
+      },
+      {
+        id: "faqs",
+        label: "Off-plan handover: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you take the keys"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Inspect the unit before you accept the keys, list every defect in writing, and keep the date you took possession. Under <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">Article 40 of Dubai Law No. 6 of 2019</a>, the developer must fix defects in the building’s structure for ten years from the project’s completion certificate, and defective installations such as electrical, plumbing and air-conditioning works for one year from the date the unit is handed over to you. A contract term that cuts those periods down is void.",
+          "Handover is also when the larger off-plan payments fall due, service charges start and your Oqood registration becomes a title deed. Below: each step in order, what to test on inspection day, and the money on a typical apartment."
+        ]
+      },
+      {
+        id: "order",
+        heading: "From completion notice to title deed: the order of events",
+        paragraphs: [
+          "Details vary and are set by your Sale and Purchase Agreement (SPA), but most Dubai off-plan handovers follow this sequence.",
+          "<ol><li><strong>Completion.</strong> The building receives its completion certificate. The Dubai Land Department (DLD) <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">explains</a> that 5% of the project’s escrow money is then held back for a year as a guarantee against defects.</li><li><strong>Handover notice.</strong> The developer writes to tell you the unit is ready and states what you owe: the final instalment, any service charges it collects in advance, and utility set-up steps.</li><li><strong>Inspection (snagging).</strong> You, or an inspector you appoint, walk the unit and list defects. The developer fixes them before you sign the handover form, or agrees in writing to fix them afterwards.</li><li><strong>Final payment and keys.</strong> You pay what is due, sign the handover documents and collect the keys and access cards. This date starts the one-year clock on installations.</li><li><strong>Title deed.</strong> For a buyer who has met the contract’s obligations, the developer applies through the DLD’s Oqood portal to <a href=\"https://dubailand.gov.ae/en/eservices/request-to-complete-the-initial-procedures-data/\" target=\"_blank\" rel=\"noopener noreferrer\">complete the initial registration</a>. The DLD lists the output as an electronic title deed and map, with an expected completion time of six business days.</li></ol>",
+          "If you are financing the final payment with a mortgage, start the bank’s valuation and approval early. Our <a href=\"/articles/dubai-off-plan-payment-plans-explained\">guide to off-plan payment plans</a> shows how much of the price typically sits at handover."
+        ]
+      },
+      {
+        id: "warranty",
+        heading: "The warranty clock: what the developer must fix, and for how long",
+        paragraphs: [
+          "Dubai’s jointly owned property law sets two liability periods for apartments and other units in shared buildings. Both appear in Article 40 of Law No. 6 of 2019, published by the DLD in its <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=17\" target=\"_blank\" rel=\"noopener noreferrer\">real estate legislation book</a>.",
+          "<table><thead><tr><th>What fails</th><th>Developer liable for</th><th>Clock starts</th></tr></thead><tbody><tr><td>Structural parts: foundations, columns, structural walls, ceilings, staircases</td><td>10 years</td><td>Date of the project’s completion certificate</td></tr><tr><td>Installations: mechanical and electrical works, sanitary and sewerage installations, and similar</td><td>1 year</td><td>Date the unit is handed over to you. If you decline to take possession, it runs from the completion certificate instead</td></tr></tbody></table>",
+          "Two details matter in practice. First, the one-year period for installations starts at handover, so the faults you find in the first twelve months of living in or letting the unit are the ones the developer must repair. Second, if you put off taking the keys, the law says the clock starts from the completion certificate anyway. Delaying handover does not extend your cover; it uses it up.",
+          "The same article keeps any warranties given under other legislation, and makes void any later agreement that contradicts it. Read your SPA’s defects clause with that in mind, and keep the manufacturer warranties for appliances the developer hands over."
+        ]
+      },
+      {
+        id: "snagging",
+        heading: "How to snag the unit",
+        paragraphs: [
+          "A snag is any defect or unfinished item. Find them while the contractor is still on site, before you sign anything saying the unit was accepted in good condition. Allow two to three hours and bring a torch, a phone charger to test sockets, a tape measure and a notebook.",
+          "<ul><li><strong>Water:</strong> run every tap and shower for several minutes; check pressure, hot water, drainage and leaks under sinks. Look for stains on ceilings below wet areas.</li><li><strong>Electrics:</strong> test every socket, switch and light, and check the board is labelled.</li><li><strong>Air conditioning:</strong> run each unit; check it cools, the thermostat responds and drains do not drip.</li><li><strong>Doors and windows:</strong> open, close and lock each one; look for gaps in seals and scratched glass.</li><li><strong>Surfaces:</strong> hollow or uneven tiles, cracked grout, paint runs and missing sealant around wet areas.</li><li><strong>Kitchen:</strong> doors and drawers aligned, appliances working, extractor venting.</li><li><strong>Balcony and extras:</strong> drainage falls away from the door, railings are firm, parking and storage match the SPA.</li></ul>",
+          "<figure><img src=\"/images/articles/off-plan-handover-snagging-inspection.jpg\" alt=\"A person holding a clipboard shines a torch along the frame of a glass door in an empty new apartment, in daylight\" loading=\"lazy\" width=\"2048\" height=\"1152\" style=\"border-radius:1rem;width:100%;height:auto\" /><figcaption style=\"font-size:0.85em;opacity:0.75;margin-top:0.5rem\">Number each snag on the floor plan and photograph it before you sign the handover form.</figcaption></figure>",
+          "Photograph each snag, number it on a floor plan and send the list to the developer in writing. Ask for a repair date for each item and a re-inspection before you sign. If you must sign first, write the outstanding snags on the form or attach the list, and keep a copy.",
+          "Professional snagging firms are common, especially for villas and buyers abroad. Fees vary, so ask for a fixed quote and a sample report."
+        ]
+      },
+      {
+        id: "area",
+        heading: "Check the area before you take the keys",
+        paragraphs: [
+          "Measure the unit against the floor plan in your SPA. The difference matters beyond the price: under <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=13\" target=\"_blank\" rel=\"noopener noreferrer\">Article 25 of Law No. 6 of 2019</a>, your share of the building’s service charges is calculated from the area of your unit as recorded in the Real Property Register. Whatever area goes on the title deed is the one you will pay service charges on every year.",
+          "Most SPAs allow some variation in the final area and say what happens beyond it. The percentage and any price adjustment differ between contracts, so read that clause first and raise any shortfall in writing before the title deed is issued."
+        ]
+      },
+      {
+        id: "money",
+        heading: "Worked example: what falls due at handover on an AED 1.6 million apartment",
+        paragraphs: [
+          "Take an illustrative AED 1,600,000 one-bedroom apartment of 850 sq ft, bought on a 60/40 plan: 60% paid during construction and 40% on handover. The DLD registration fee was paid when the sale was first registered in Oqood. The DLD figures below come from its <a href=\"https://dubailand.gov.ae/en/eservices/request-to-complete-the-initial-procedures-data/\" target=\"_blank\" rel=\"noopener noreferrer\">title deed service page</a>. The service-charge rate is an example only.",
+          "<table><thead><tr><th>Item</th><th>Amount (AED)</th><th>Basis</th></tr></thead><tbody><tr><td>Final instalment (40%)</td><td>640,000</td><td>Your payment plan</td></tr><tr><td>Title deed fee</td><td>250</td><td>DLD, where the registration fee was already collected</td></tr><tr><td>Map fee</td><td>250</td><td>DLD, per unit</td></tr><tr><td>Knowledge and innovation fees</td><td>20</td><td>DLD, AED 10 each</td></tr><tr><td>First year’s service charges (illustrative AED 18 per sq ft × 850 sq ft)</td><td>15,300</td><td>Example rate; check the real one on the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Service Charge Index</a></td></tr><tr><td><strong>Total to budget</strong></td><td><strong>655,820</strong></td><td>Before utility deposits, furnishing and any mortgage costs</td></tr></tbody></table>",
+          "Some developers include the first year’s service charges in the handover statement; others leave billing to the owners’ association’s management company. Either way, ask for the approved rate and check it against the index. Utility deposits and any snagging inspector are extra. For the full cost picture, see our <a href=\"/articles/dubai-property-buying-costs\">guide to Dubai property buying costs</a>."
+        ]
+      },
+      {
+        id: "after",
+        heading: "After the keys: reporting defects in the first year",
+        paragraphs: [
+          "Keep a log from the day you take possession: what failed, when, photos, and the date you reported it. Report every fault in writing, because the one-year period for installations runs from handover whether or not you have moved in or let the unit. Cracks in structural walls, ceilings or columns fall under the ten-year period; report them to the developer and the building management in writing.",
+          "Service charges are not a lever for either side. Under <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=14\" target=\"_blank\" rel=\"noopener noreferrer\">Articles 28 and 29</a> of the same law, an owner may not refuse to pay approved service charges, and a developer or management company must not stop an owner taking possession of or using the unit to force payment outside the law’s procedures. If a defect dispute stalls, take advice from a lawyer licensed in Dubai before withholding anything."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Off-plan handover: common questions",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "How long is the developer liable for defects in Dubai?",
+            answer: "Under Article 40 of Dubai Law No. 6 of 2019, ten years from the project’s completion certificate for structural defects, and one year from the date the unit is handed over to you for installations such as electrical, plumbing and air-conditioning works. A contract clause that shortens these periods is void."
+          },
+          {
+            question: "Does delaying handover extend my warranty?",
+            answer: "No. If an owner declines to take possession, the one-year period for installations runs from the project’s completion certificate instead of the handover date. Putting off the keys uses up your cover rather than saving it."
+          },
+          {
+            question: "Should I sign the handover form if there are still snags?",
+            answer: "Ideally, only after the snags are fixed and re-inspected. If the developer requires a signature first, write the outstanding defects on the form or attach your numbered list, get it acknowledged, and keep a copy. That record is your proof that the defects existed at handover."
+          },
+          {
+            question: "How much does the title deed cost after off-plan handover?",
+            answer: "Where the DLD registration fee was already paid at the Oqood stage, the DLD lists AED 250 for the title deed, AED 250 for the unit map, and AED 10 each in knowledge and innovation fees. The developer applies through the Oqood portal, and the DLD expects to issue it in six business days."
+          },
+          {
+            question: "When do I start paying service charges on an off-plan unit?",
+            answer: "Normally from handover, when the unit becomes yours to use, although some SPAs set a different date or have the developer pay for a period. Your share is calculated from the unit area in the Real Property Register. Check the approved rate on the DLD Service Charge Index."
+          },
+          {
+            question: "Who keeps 5% of the escrow money after completion?",
+            answer: "The escrow bank. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD explains</a> that 5% of the amount in the project’s escrow account is held for one year after completion, as a guarantee that the developer or contractor fixes defects visible at completion or appearing within a year of handover."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you take the keys",
+        paragraphs: [
+          "<ul><li>Check the project’s completion percentage on the DLD <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a>.</li><li>Read the SPA’s handover, area-variation and defects clauses before the notice arrives.</li><li>Check the handover statement line by line against your payment plan.</li><li>Snag the unit, or appoint an inspector, and send a numbered, photographed list in writing.</li><li>Measure the unit and raise any shortfall before the title deed is issued.</li><li>Record the handover date: your one-year cover on installations starts there.</li><li>Look up the building on the Service Charge Index and budget for the first year.</li><li>Check the name, unit number and area on the title deed, which you can also see in the <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a>.</li></ul>",
+          "<p>For the whole journey from reservation to title deed, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. If you are choosing a project now, compare completion dates in our <a href=\"/offplan\">off-plan catalogue</a>, such as <a href=\"/offplan/emaar-rosehill\">Emaar Rosehill</a>, or see current projects from <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a>. Approaching handover on a unit you already own? <a href=\"/contact-us\">Contact our team</a> and we will talk you through the handover statement.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-handover-delay-dubai': {
+    dateLong: "24 December 2026",
+    lastUpdated: "24 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "status",
+        label: "First, find out what kind of delay you have"
+      },
+      {
+        id: "spa",
+        label: "What your SPA says about the date"
+      },
+      {
+        id: "payments",
+        label: "Should you stop paying instalments?"
+      },
+      {
+        id: "money",
+        label: "Worked example: what a nine-month delay costs on an AED 1.6 million apartment"
+      },
+      {
+        id: "options",
+        label: "Your options: negotiate, sell, terminate or wait"
+      },
+      {
+        id: "faqs",
+        label: "Delayed off-plan handover: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you chase the developer"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "A late handover does not, on its own, give you an automatic refund or a fixed amount of compensation in Dubai. What you can do depends on three things: the completion date and extension clause in your Sale and Purchase Agreement (SPA), how far the building has actually progressed, and whether the Real Estate Regulatory Agency (RERA) has started to cancel the project.",
+          "If RERA cancels the project, the Dubai Land Department (DLD) <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">says</a> the developer is asked to return buyers’ money within 60 days of the cancellation decision, a period RERA can extend. If the project is late but not cancelled, the DLD cannot end your contract for you: that is a matter for the courts. Keep paying what the SPA requires while you take advice, because stopping can put you in default."
+        ]
+      },
+      {
+        id: "status",
+        heading: "First, find out what kind of delay you have",
+        paragraphs: [
+          "Look the project up on the DLD <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> or in the <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a>. Both show the completion percentage and escrow details. Check monthly and save screenshots: a rising percentage is a very different case from one that has not moved for six months.",
+          "<table><thead><tr><th>What you see</th><th>Who decides</th><th>What you can do</th></tr></thead><tbody><tr><td>Late, but completion keeps rising</td><td>Your SPA (completion date, grace period, compensation clause)</td><td>Ask for a revised date in writing, check whether the SPA pays anything for the delay, and plan your handover cash or mortgage around the new date.</td></tr><tr><td>Stalled: completion flat for months</td><td>RERA, which monitors progress and can give the developer a period to correct it</td><td>Report it to the DLD, keep records, and consider a formal technical report on the project.</td></tr><tr><td>Under cancellation</td><td>RERA, through a committee that reviews incomplete projects</td><td>No refund yet. The DLD says this stage can take at least three months.</td></tr><tr><td>Cancelled</td><td>RERA and the DLD’s project liquidation team; disputes go to the Dubai Courts</td><td>Money in escrow is paid out to buyers in full or pro rata, and the developer is asked to refund within 60 days (extendable).</td></tr><tr><td>Not cancelled, but you want out</td><td>The real estate court</td><td>The DLD can mediate but cannot terminate the contract at your request.</td></tr></tbody></table>",
+          "Source: DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">frequently asked questions</a> (escrow, stalled and cancelled projects), read 23 December 2026.",
+          "If you need an independent figure, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a> says an investor can ask RERA’s technical auditor for a completion report on their unit or villa, for an audit fee of AED 15,000. The free status enquiry is usually enough to tell which row you are in."
+        ]
+      },
+      {
+        id: "spa",
+        heading: "What your SPA says about the date",
+        paragraphs: [
+          "The SPA decides most delay questions. Read four clauses before you call anyone.",
+          "<ul><li><strong>Anticipated completion date.</strong> Some SPAs give a fixed date; many give an estimated quarter or say the date is indicative.</li><li><strong>Grace or extension period.</strong> Many SPAs let the developer finish later than the anticipated date without penalty for a set period. The length varies by contract, so do not assume a standard figure.</li><li><strong>Delay compensation.</strong> Some pay a set amount per month beyond the grace period; many pay nothing. If yours is silent, a claim rests on general law and a proven loss.</li><li><strong>Events outside the developer’s control.</strong> Look for a force majeure clause and what it covers.</li></ul>",
+          "The implementing bylaw of Law No. 13 of 2008 (Executive Council Resolution No. 6 of 2010, as published in the DLD’s <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=54\" target=\"_blank\" rel=\"noopener noreferrer\">2014 legislation compilation</a>) lists some events treated as beyond the developer’s control. They include land expropriated for public use, a government suspension for re-planning, utility lines or structures found on site, and boundary changes by the master developer. The same bylaw lets a buyer <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=53\" target=\"_blank\" rel=\"noopener noreferrer\">apply to the competent court</a> to end the contract in set cases, such as material changes to the agreed specification or a unit found unfit for use at handover because of material defects, plus any other case allowed by the general principles of law. That compilation predates later amendments, so check the current text with a lawyer before relying on it."
+        ]
+      },
+      {
+        id: "payments",
+        heading: "Should you stop paying instalments?",
+        paragraphs: [
+          "Not without legal advice. Stopping payments is the most common mistake buyers make when a project runs late. A developer’s remedies for a buyer who misses instalments are set out in Law No. 13 of 2008 and its amendments and in your SPA, and a missed payment can move you from the party with a complaint to the party in default.",
+          "Your exposure depends on the plan structure.",
+          "<ul><li><strong>Construction-linked plans</strong> (for example 60/40, with instalments due at completion milestones) slow down on their own when the build slows, because the next milestone is not reached.</li><li><strong>Date-linked plans</strong> (for example a fixed monthly or quarterly amount) keep running whatever happens on site. On a stalled project this is where buyers end up having paid well ahead of the building.</li></ul>",
+          "If your plan is date-linked and the build has stalled, write to the developer to ask whether instalments can be paused or re-aligned to progress, and keep a copy. Pay only into the project’s escrow account, which the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">describes</a> as the account for that project, and never to a personal or other company account."
+        ]
+      },
+      {
+        id: "money",
+        heading: "Worked example: what a nine-month delay costs on an AED 1.6 million apartment",
+        paragraphs: [
+          "Illustrative figures only, not a real project or an offer. A buyer agrees to pay AED 1,600,000 for a one-bedroom apartment. The plan is date-linked: 10% at booking, then 1% a month, with the balance at handover. The SPA sets an anticipated completion date and has no delay compensation clause. The project finishes nine months late.",
+          "<table><thead><tr><th>Item</th><th>If the buyer plans to live in it</th><th>If the buyer plans to let it</th></tr></thead><tbody><tr><td>Extra rent paid elsewhere (illustrative AED 8,000 a month)</td><td>AED 72,000</td><td>–</td></tr><tr><td>Rent not received (illustrative AED 7,000 a month)</td><td>–</td><td>AED 63,000</td></tr><tr><td>Instalments still paid during the delay (1% a month)</td><td>AED 144,000</td><td>AED 144,000</td></tr><tr><td>Mortgage approval to renew, if it expires before handover</td><td>Time and possibly fees</td><td>Time and possibly fees</td></tr></tbody></table>",
+          "The AED 144,000 in instalments is not a loss: it is part of the price, paid earlier than the buyer hoped. The real cost is the AED 63,000 to AED 72,000 of rent, plus the cost of having that money tied up for longer. Whether any of it can be recovered depends on the SPA and on what a court accepts as a proven loss.",
+          "Now test paid against built. Suppose that, at the delayed date, the buyer has paid 40% (AED 640,000) but the DLD status enquiry shows 30% complete. The buyer is ahead of the building. That gap is the number to raise with the developer, and the number to watch every month.",
+          "<img src=\"/images/articles/off-plan-handover-delay-calendar.jpg\" alt=\"A wall calendar with several months crossed out, beside a hard hat and a rolled set of building plans on a desk in a site office, in soft daylight\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "options",
+        heading: "Your options: negotiate, sell, terminate or wait",
+        paragraphs: [
+          "<ol><li><strong>Negotiate.</strong> Ask for a written revised completion date and, if the delay is long, a concession such as a waived instalment, a re-aligned plan or a fee waiver. Get anything agreed in a signed addendum.</li><li><strong>Sell before handover.</strong> You can often assign the contract to another buyer, but most developers only allow it once a set share of the price is paid, and a late project can be harder to sell. See <a href=\"/articles/selling-off-plan-property-before-handover-dubai\">selling off-plan before handover</a>.</li><li><strong>Ask a court to end the contract.</strong> The DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">says</a> it cannot terminate a contract at an investor’s request; a buyer who wants out of a project that is not cancelled has to go to the real estate court, with the DLD limited to trying to settle the dispute amicably.</li><li><strong>Wait for the liquidation process.</strong> If RERA cancels the project, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">explains</a> that its liquidation section takes the escrow money into a DLD trust account and pays it to buyers in full or in proportion, depending on what is left. Refunds owed by the developer are due within 60 days of the cancellation decision unless RERA extends that, and the matter goes to court if the developer does not pay.</li></ol>",
+          "Which route fits depends on the length of the delay, paid against built, and whether you need the home soon or are holding long term."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Delayed off-plan handover: common questions",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "Is the developer allowed to hand over late?",
+            answer: "Often, within limits. Many SPAs give an anticipated completion date plus a grace or extension period. A handover inside that period is usually not a breach. Read your own SPA, because the length of the period and any compensation vary by contract."
+          },
+          {
+            question: "Can I get my money back if the handover is delayed?",
+            answer: "Not automatically. If RERA cancels the project, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">says</a> the developer is asked to refund buyers within 60 days of the decision, which RERA can extend. If the project is only late, the DLD cannot terminate your contract; a refund then needs agreement with the developer or a court ruling."
+          },
+          {
+            question: "How do I check how far behind a project is?",
+            answer: "Use the DLD <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> or the Dubai REST app, which show the completion percentage and escrow details. Check monthly and keep screenshots. For a formal figure, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a> says RERA’s technical auditor can report on a unit for an audit fee of AED 15,000."
+          },
+          {
+            question: "Can I stop paying until the developer catches up?",
+            answer: "Not without legal advice. Missing instalments can put you in default under your SPA and Dubai law, which weakens your position. If your plan is date-linked and the build has stalled, ask the developer in writing to pause or re-align payments to progress."
+          },
+          {
+            question: "What happens to my money if the project is cancelled?",
+            answer: "The DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">explains</a> that its liquidation section moves the money from the project’s escrow account into a DLD trust account and pays it to buyers in full or in proportion, depending on what is available. The cancellation process itself can take at least three months."
+          },
+          {
+            question: "Can I sell my unit while the project is delayed?",
+            answer: "Usually, by assigning the contract to a new buyer, once you have paid the share of the price your developer requires for resale. A late project may sell at a discount."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you chase the developer",
+        paragraphs: [
+          "<ul><li>Look the project up on the DLD status enquiry and save the completion percentage with the date.</li><li>Find the anticipated completion date, grace period and any delay compensation in your SPA.</li><li>List what you have paid, and compare it with the completion percentage.</li><li>Keep paying what the SPA requires until you have legal advice.</li><li>Put every request and promise in writing.</li></ul>",
+          "For the full purchase process, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>, and for how plan structures change your exposure, <a href=\"/articles/dubai-off-plan-payment-plans-explained\">Dubai off-plan payment plans explained</a>. When you compare new projects, look at each developer’s finished buildings. Our <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a> pages show their current projects with us, and the <a href=\"/offplan\">off-plan catalogue</a> shows current launches. If your project is running late and you want a second view, <a href=\"/contact-us\">talk to us</a>."
+        ]
+      }
+    ]
+  },
+  'can-foreigners-buy-property-dubai-freehold': {
+    dateLong: "24 December 2026",
+    lastUpdated: "24 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "who",
+        label: "1. Who can buy, and what you do not need"
+      },
+      {
+        id: "rights",
+        label: "2. Freehold, usufruct and long lease: what you actually own"
+      },
+      {
+        id: "areas",
+        label: "3. Where foreigners can buy, and how to check a plot"
+      },
+      {
+        id: "free-zone",
+        label: "4. Freehold is not the same as free zone"
+      },
+      {
+        id: "off-plan",
+        label: "5. Buying off-plan as a foreigner"
+      },
+      {
+        id: "example",
+        label: "6. Worked example: a non-resident buying an AED 2.4 million off-plan apartment"
+      },
+      {
+        id: "faqs",
+        label: "Foreign ownership in Dubai: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you reserve a unit"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Yes. A foreigner can buy property in Dubai, including off-plan, whether or not they live in the UAE. The limit is on where, not on who. Under <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=141\" target=\"_blank\" rel=\"noopener noreferrer\">Article 4 of Law No. 7 of 2006</a>, non-UAE nationals may hold freehold title with no time limit, or a usufruct or lease of up to 99 years, only in areas the Ruler has designated for foreign ownership. Outside those areas, ownership is kept for UAE and GCC nationals and their companies.",
+          "The UAE government’s own guidance <a href=\"https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae\" target=\"_blank\" rel=\"noopener noreferrer\">confirms</a> that both non-residents and expatriate residents can buy in the designated areas, that the Dubai Land Department (DLD) issues the title deed, and that there is no age limit. So the question to ask about any unit is not “am I allowed?” but “which right is being sold, and is this plot designated for it?”"
+        ]
+      },
+      {
+        id: "who",
+        heading: "1. Who can buy, and what you do not need",
+        paragraphs: [
+          "Dubai’s property law sorts buyers into two groups. UAE nationals, nationals of other Gulf Cooperation Council states, companies wholly owned by them and public joint stock companies can own anywhere in the emirate. Everyone else can own in the designated areas.",
+          "<ul><li><strong>You do not need a residence visa.</strong> The <a href=\"https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae\" target=\"_blank\" rel=\"noopener noreferrer\">official UAE guidance</a> names foreigners who do not live in the country as eligible buyers.</li><li><strong>You do not need a local partner or sponsor</strong> to hold a unit in a designated area in your own name.</li><li><strong>Buying does not make you a resident.</strong> A visa through property is a separate application with its own conditions. Our guide to the <a href=\"/articles/uae-golden-visa-through-property\">UAE Golden Visa through property</a> covers what qualifies.</li></ul>",
+          "Buying through a company adds paperwork that depends on where the company is registered. Ask the DLD or a registration trustee office what it needs before you sign."
+        ]
+      },
+      {
+        id: "rights",
+        heading: "2. Freehold, usufruct and long lease: what you actually own",
+        paragraphs: [
+          "“Freehold” is used loosely in adverts. In law, a foreign buyer in Dubai can be sold one of three different rights, and they are not worth the same.",
+          "<table><thead><tr><th>Right</th><th>What you hold</th><th>How long</th><th>DLD registration fee</th></tr></thead><tbody><tr><td>Freehold</td><td>The unit, or the land and building, outright. You can sell, let, mortgage or leave it to heirs.</td><td>No time limit</td><td>2% of the sale value from the seller and 2% from the buyer</td></tr><tr><td>Usufruct or long lease</td><td>The right to use and benefit from a property that someone else owns</td><td>Up to 99 years</td><td>2% of the rental value from the owner and 2% from the lessee</td></tr><tr><td>Musataha</td><td>The right to build on someone else’s land and benefit from the building</td><td>Up to 50 years</td><td>1% for registration</td></tr></tbody></table>",
+          "Source: <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=141\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 7 of 2006, Article 4</a> for the rights and the 99-year limit; the DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">initial sale registration</a> and <a href=\"https://dubailand.gov.ae/en/eservices/usufruct-musataha-right-registration-application/\" target=\"_blank\" rel=\"noopener noreferrer\">usufruct and musataha registration</a> service pages for the fees and the musataha term, read on 24 December 2026. The law is quoted from the DLD’s 2014 English compilation, so check the current text before relying on a term limit.",
+          "Most homes sold to foreign buyers in the established communities are freehold. Long leases turn up on older plots and in a few master developments. A lease is a wasting asset: the fewer years left, the harder it is to resell or finance. Ask for the remaining term in writing.",
+          "<img src=\"/images/articles/foreign-buyer-dubai-title-documents.jpg\" alt=\"A blank property document folder, a passport, a set of keys and a pen laid out on a pale stone desk in soft daylight\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "areas",
+        heading: "3. Where foreigners can buy, and how to check a plot",
+        paragraphs: [
+          "The designated areas are defined by plot number, not by a list of neighbourhood names. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=122\" target=\"_blank\" rel=\"noopener noreferrer\">Regulation No. 3 of 2006</a> set out the first 23 areas where non-UAE nationals may hold freehold, usufruct or a lease of up to 99 years. They include Dubai Marina, Palm Jumeirah, Palm Jebel Ali, Emirates Hills, The World Islands, and plots in Jebel Ali, Al Barsha South and Nad Al Sheba. The same regulation allows only usufruct or a lease, not freehold, on one further plot in Nad Al Sheba, which shows why the plot matters more than the area name.",
+          "Later resolutions have added plots many times, so the 2006 list is a starting point and not the whole map. The most visible recent change came in January 2025, when the DLD <a href=\"https://dubailand.gov.ae/en/news-media/dubai-land-department-enables-private-property-owners-on-sheikh-zayed-road-and-al-jaddaf-to-convert-to-freehold-ownership/\" target=\"_blank\" rel=\"noopener noreferrer\">announced</a> that private owners of 457 plots, 128 along Sheikh Zayed Road between the Trade Centre Roundabout and the Water Canal and 329 in Al Jaddaf, could convert them to freehold open to all nationalities. Conversion carries a fee of 30% of the property’s valuation, based on gross floor area. A building on one of those plots is freehold only if its owner has converted it.",
+          "Three checks settle the question for a specific unit:",
+          "<ul><li><strong>Ask which right is being sold</strong> and have it written into the reservation form: freehold, usufruct or lease, and for how many years.</li><li><strong>Look the project up</strong> on the DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> or in the <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a>. A registered off-plan project appears there with its completion percentage.</li><li><strong>Remember who keeps the register.</strong> Only the DLD registers property rights in Dubai. If a sale cannot be registered there in your name, you have a contract with the seller and nothing more.</li></ul>"
+        ]
+      },
+      {
+        id: "free-zone",
+        heading: "4. Freehold is not the same as free zone",
+        paragraphs: [
+          "The two terms sound alike and get mixed up. A free zone is a business jurisdiction: it decides how a company is licensed and owned. Freehold is a property right: it decides what a buyer holds and for how long.",
+          "What changes in a free zone is the administration. Some zones have their own authority, their own property rules and, in a few cases, their own register, with different forms and fees. The DLD’s project enquiry does <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">cover projects in free zones</a>, so start there, then ask the seller which register your title will sit on and which authority’s rules govern service charges and resale."
+        ]
+      },
+      {
+        id: "off-plan",
+        heading: "5. Buying off-plan as a foreigner",
+        paragraphs: [
+          "The ownership rule is the same for a unit that is not built yet. An off-plan sale in a designated area is registered at the DLD as an initial sale through the Oqood system, and that entry is your proof of the purchase until the title deed is issued at completion. The steps, escrow and payment schedule are the same for every buyer, and our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a> walks through them.",
+          "Two points catch overseas buyers. First, the DLD <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">lists the registration fee</a> as 2% of the sale value from the seller and 2% from the buyer, but developers’ contracts commonly put the whole 4% on the buyer. Some launches advertise the opposite, with the developer covering the fee. Either way, read the clause. Second, a buyer abroad usually signs remotely or through someone holding a power of attorney. Ask the developer early which form of signature and which attested documents it accepts, because requirements differ."
+        ]
+      },
+      {
+        id: "example",
+        heading: "6. Worked example: a non-resident buying an AED 2.4 million off-plan apartment",
+        paragraphs: [
+          "Worked example. A buyer living in London reserves an off-plan apartment at AED 2,400,000 in a designated freehold area.",
+          "<table><thead><tr><th>Item</th><th>If the contract splits the fee</th><th>If the contract puts it all on the buyer</th></tr></thead><tbody><tr><td>DLD registration, buyer’s share</td><td>2% = AED 48,000</td><td>4% = AED 96,000</td></tr><tr><td>Knowledge and innovation fees</td><td>AED 20</td><td>AED 20</td></tr><tr><td>Buyer’s registration cost</td><td>AED 48,020</td><td>AED 96,020</td></tr></tbody></table>",
+          "The difference between the two columns is AED 48,000, which is more than many buyers negotiate off the price. Now suppose the same apartment were offered not as freehold but as a 99-year lease. The DLD fee would be worked out on the rental value of the lease instead of a sale value, and the buyer would hold a right that expires. For every other cost between reservation and keys, see <a href=\"/articles/dubai-property-buying-costs\">what buying property in Dubai really costs</a>."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Foreign ownership in Dubai: common questions",
+        paragraphs: [],
+        faqs: [
+          {
+            question: "Can a foreigner own 100% of a property in Dubai?",
+            answer: "Yes, in the areas designated for foreign ownership. There, <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=141\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 7 of 2006</a> lets a non-UAE national hold freehold title without a time limit and in their own name. No local partner is needed. Outside the designated areas, ownership is reserved for UAE and GCC nationals and their companies."
+          },
+          {
+            question: "Can I buy property in Dubai without living there?",
+            answer: "Yes. The <a href=\"https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae\" target=\"_blank\" rel=\"noopener noreferrer\">UAE government’s guidance</a> says foreigners who do not live in the UAE, as well as expatriate residents, may acquire freehold, usufruct or leasehold rights in Dubai’s designated areas. You do not need a residence visa to buy, and the DLD issues the title deed."
+          },
+          {
+            question: "Does buying a property give me a UAE residence visa?",
+            answer: "Not by itself. Ownership and residency are separate. Some owners can apply for a visa on the strength of their property, subject to a minimum value and other conditions set by the immigration authorities. Read our <a href=\"/articles/uae-golden-visa-through-property\">Golden Visa guide</a> and check the current rules before you rely on a visa in your plans."
+          },
+          {
+            question: "What is the difference between freehold and leasehold in Dubai?",
+            answer: "Freehold is ownership with no end date. A leasehold or usufruct right lets you use a property that someone else owns for a fixed term, which for non-UAE nationals is capped at 99 years under <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=141\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 7 of 2006</a>. Both are registered at the DLD, but a lease loses value as the term runs down."
+          },
+          {
+            question: "Is there a minimum age to buy property in Dubai?",
+            answer: "The <a href=\"https://u.ae/en/information-and-services/moving-to-the-uae/expatriates-buying-a-property-in-the-uae\" target=\"_blank\" rel=\"noopener noreferrer\">UAE government’s guidance</a> states that there is no age limit to own property in Dubai. A minor cannot sign alone, so ask the DLD or a registration trustee office which documents it needs for a purchase in a child’s name."
+          },
+          {
+            question: "Are Sheikh Zayed Road and Al Jaddaf freehold now?",
+            answer: "Only plot by plot. In January 2025 the DLD <a href=\"https://dubailand.gov.ae/en/news-media/dubai-land-department-enables-private-property-owners-on-sheikh-zayed-road-and-al-jaddaf-to-convert-to-freehold-ownership/\" target=\"_blank\" rel=\"noopener noreferrer\">said</a> owners of 457 plots in those two areas could convert to freehold open to all nationalities, for a fee of 30% of the property’s valuation. A building there is freehold only once its owner has completed the conversion, so ask for proof."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you reserve a unit",
+        paragraphs: [
+          "<ul><li>Ask whether the unit is sold freehold, on usufruct or on a lease, and for how many years.</li><li>Check the project on the DLD status enquiry or Dubai REST.</li><li>Read the fee clause: who pays each half of the DLD registration fee?</li><li>If you will sign from abroad, ask the developer which signature method and attested documents it accepts.</li><li>Treat a visa as a separate question with its own rules.</li></ul>",
+          "For the purchase steps, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. Palm Jebel Ali is one of the areas named in the 2006 regulation, and you can see current <a href=\"/offplan/palm-jebel-ali-villas\">Palm Jebel Ali villas</a> and other projects by <a href=\"/developers/nakheel\">Nakheel</a> and <a href=\"/developers/emaar\">Emaar</a> on our site. The <a href=\"/offplan\">off-plan catalogue</a> shows current launches. If you are buying from overseas and want the ownership right on a specific unit checked before you pay a deposit, <a href=\"/contact-us\">talk to us</a>."
+        ]
+      }
+    ]
   },
 }
 

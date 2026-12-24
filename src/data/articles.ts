@@ -19,6 +19,76 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "can-foreigners-buy-property-dubai-freehold",
+    slug: 'can-foreigners-buy-property-dubai-freehold',
+    title: "Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules",
+    dateLabel: "24 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/foreign-buyer-dubai-freehold-hero.jpg",
+    alt: "A traveller’s suitcase and passport wallet on the floor of a bright, empty apartment with floor-to-ceiling windows and a hazy coastal city skyline beyond",
+    excerpt: "Foreigners can buy in Dubai without a visa, but only in designated areas and not always freehold. What the law allows, how freehold differs from a 99-year lease and from a free zone, and a worked AED example of the registration fee."
+  },
+  {
+    id: "off-plan-handover-delay-dubai",
+    slug: 'off-plan-handover-delay-dubai',
+    title: "Off-plan handover delayed in Dubai: your rights, refunds and next steps",
+    dateLabel: "24 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-handover-delay-hero.jpg",
+    alt: "A half-built concrete residential tower with an idle tower crane and site hoarding beside an empty road, under a pale evening sky",
+    excerpt: "Why a late handover is not an automatic refund, how to tell a slow project from a stalled or cancelled one, and what you can do at each stage. Includes a worked AED example of what a nine-month delay costs."
+  },
+  {
+    id: "off-plan-handover-snagging-dubai",
+    slug: 'off-plan-handover-snagging-dubai',
+    title: "Off-plan handover in Dubai: snagging, defects and the warranty clock",
+    dateLabel: "24 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-handover-empty-apartment.jpg",
+    alt: "An empty, newly finished high-rise apartment living room with pale stone floor tiles, white walls and floor-to-ceiling windows looking out over a hazy city skyline in soft afternoon light",
+    excerpt: "What happens between the completion notice and your title deed, what to test when you snag the unit, and how long the developer must fix defects under Dubai law. Includes a worked AED example of what falls due at handover."
+  },
+  {
+    id: "check-off-plan-project-dubai",
+    slug: 'check-off-plan-project-dubai',
+    title: "How to check an off-plan project in Dubai before you pay a deposit",
+    dateLabel: "24 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-project-checks-hero.jpg",
+    alt: "A residential tower under construction with a tower crane, rising above a low-rise neighbourhood of sand-coloured villas in warm evening light",
+    excerpt: "Five checks to run on any Dubai off-plan project before you pay: DLD project status, the escrow account, the developer, the advert and broker, and how much you will have paid against how much is built. Includes a worked AED example."
+  },
+  {
+    id: "off-plan-rental-yield-dubai",
+    slug: 'off-plan-rental-yield-dubai',
+    title: "Rental yield on Dubai off-plan property: how to work out gross and net",
+    dateLabel: "24 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-rental-yield-hero.jpg",
+    alt: "An empty, newly finished apartment living room with floor-to-ceiling windows looking out over a city of mid-rise towers in warm evening light",
+    excerpt: "How to calculate gross and net rental yield on a Dubai off-plan unit: what goes on the cost side, what comes off the rent, why handover timing matters, with a worked AED 1.5 million example."
+  },
+  {
+    id: "off-plan-mortgage-dubai",
+    slug: 'off-plan-mortgage-dubai',
+    title: "Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check",
+    dateLabel: "24 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-mortgage-hero.jpg",
+    alt: "A residential tower nearing completion with a crane and scaffolding on its upper floors, seen from a quiet landscaped street in soft morning light",
+    excerpt: "How mortgages work on Dubai off-plan property: the Central Bank’s 50% cap, borrowing at handover instead, the affordability test and fees, with a worked AED 1.6 million example."
+  },
+  {
+    id: "off-plan-vs-ready-property-dubai",
+    slug: 'off-plan-vs-ready-property-dubai',
+    title: "Off-plan vs ready property in Dubai: cash, finance, income and risk compared",
+    dateLabel: "24 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-vs-ready-hero.jpg",
+    alt: "A finished residential building with planted balconies beside a similar building still under construction with a crane, in warm evening light",
+    excerpt: "Off-plan or ready? How the two compare on cash before the keys, mortgage limits, rental income, risk and the Golden Visa, with a worked AED 1.5 million example."
+  },
+  {
     id: 'dubai-off-plan-payment-plans-explained',
     slug: 'dubai-off-plan-payment-plans-explained',
     title: 'Dubai off-plan payment plans explained: 60/40, monthly and post-handover',

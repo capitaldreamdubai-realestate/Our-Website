@@ -1,0 +1,213 @@
+{
+ "article": {
+  "id": "off-plan-handover-delay-dubai",
+  "slug": "off-plan-handover-delay-dubai",
+  "title": "Off-plan handover delayed in Dubai: your rights, refunds and next steps",
+  "dateLabel": "23 Dec 2026",
+  "author": "Capital Dreams",
+  "image": "/images/articles/off-plan-handover-delay-hero.jpg",
+  "alt": "A half-built concrete residential tower with an idle tower crane and site hoarding beside an empty road, under a pale evening sky",
+  "excerpt": "Why a late handover is not an automatic refund, how to tell a slow project from a stalled or cancelled one, and what you can do at each stage. Includes a worked AED example of what a nine-month delay costs."
+ },
+ "detail": {
+  "dateLong": "23 December 2026",
+  "lastUpdated": "23 December 2026",
+  "toc": [
+   {
+    "id": "short-answer",
+    "label": "The short answer"
+   },
+   {
+    "id": "status",
+    "label": "First, find out what kind of delay you have"
+   },
+   {
+    "id": "spa",
+    "label": "What your SPA says about the date"
+   },
+   {
+    "id": "payments",
+    "label": "Should you stop paying instalments?"
+   },
+   {
+    "id": "money",
+    "label": "Worked example: what a nine-month delay costs on an AED 1.6 million apartment"
+   },
+   {
+    "id": "options",
+    "label": "Your options: negotiate, sell, terminate or wait"
+   },
+   {
+    "id": "faqs",
+    "label": "Delayed off-plan handover: common questions"
+   },
+   {
+    "id": "next",
+    "label": "Before you chase the developer"
+   }
+  ],
+  "sections": [
+   {
+    "id": "short-answer",
+    "heading": "The short answer",
+    "paragraphs": [
+     "A late handover does not, on its own, give you an automatic refund or a fixed amount of compensation in Dubai. What you can do depends on three things: the completion date and extension clause in your Sale and Purchase Agreement (SPA), how far the building has actually progressed, and whether the Real Estate Regulatory Agency (RERA) has started to cancel the project.",
+     "If RERA cancels the project, the Dubai Land Department (DLD) <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">says</a> the developer is asked to return buyers’ money within 60 days of the cancellation decision, a period RERA can extend. If the project is late but not cancelled, the DLD cannot end your contract for you: that is a matter for the courts. Keep paying what the SPA requires while you take advice, because stopping can put you in default."
+    ]
+   },
+   {
+    "id": "status",
+    "heading": "First, find out what kind of delay you have",
+    "paragraphs": [
+     "Look the project up on the DLD <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> or in the <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a>. Both show the completion percentage and escrow details. Check monthly and save screenshots: a rising percentage is a very different case from one that has not moved for six months.",
+     "<table><thead><tr><th>What you see</th><th>Who decides</th><th>What you can do</th></tr></thead><tbody><tr><td>Late, but completion keeps rising</td><td>Your SPA (completion date, grace period, compensation clause)</td><td>Ask for a revised date in writing, check whether the SPA pays anything for the delay, and plan your handover cash or mortgage around the new date.</td></tr><tr><td>Stalled: completion flat for months</td><td>RERA, which monitors progress and can give the developer a period to correct it</td><td>Report it to the DLD, keep records, and consider a formal technical report on the project.</td></tr><tr><td>Under cancellation</td><td>RERA, through a committee that reviews incomplete projects</td><td>No refund yet. The DLD says this stage can take at least three months.</td></tr><tr><td>Cancelled</td><td>RERA and the DLD’s project liquidation team; disputes go to the Dubai Courts</td><td>Money in escrow is paid out to buyers in full or pro rata, and the developer is asked to refund within 60 days (extendable).</td></tr><tr><td>Not cancelled, but you want out</td><td>The real estate court</td><td>The DLD can mediate but cannot terminate the contract at your request.</td></tr></tbody></table>",
+     "Source: DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">frequently asked questions</a> (escrow, stalled and cancelled projects), read 23 December 2026.",
+     "If you need an independent figure, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a> says an investor can ask RERA’s technical auditor for a completion report on their unit or villa, for an audit fee of AED 15,000. The free status enquiry is usually enough to tell which row you are in."
+    ]
+   },
+   {
+    "id": "spa",
+    "heading": "What your SPA says about the date",
+    "paragraphs": [
+     "The SPA decides most delay questions. Read four clauses before you call anyone.",
+     "<ul><li><strong>Anticipated completion date.</strong> Some SPAs give a fixed date; many give an estimated quarter or say the date is indicative.</li><li><strong>Grace or extension period.</strong> Many SPAs let the developer finish later than the anticipated date without penalty for a set period. The length varies by contract, so do not assume a standard figure.</li><li><strong>Delay compensation.</strong> Some pay a set amount per month beyond the grace period; many pay nothing. If yours is silent, a claim rests on general law and a proven loss.</li><li><strong>Events outside the developer’s control.</strong> Look for a force majeure clause and what it covers.</li></ul>",
+     "The implementing bylaw of Law No. 13 of 2008 (Executive Council Resolution No. 6 of 2010, as published in the DLD’s <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=54\" target=\"_blank\" rel=\"noopener noreferrer\">2014 legislation compilation</a>) lists some events treated as beyond the developer’s control. They include land expropriated for public use, a government suspension for re-planning, utility lines or structures found on site, and boundary changes by the master developer. The same bylaw lets a buyer <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=53\" target=\"_blank\" rel=\"noopener noreferrer\">apply to the competent court</a> to end the contract in set cases, such as material changes to the agreed specification or a unit found unfit for use at handover because of material defects, plus any other case allowed by the general principles of law. That compilation predates later amendments, so check the current text with a lawyer before relying on it."
+    ]
+   },
+   {
+    "id": "payments",
+    "heading": "Should you stop paying instalments?",
+    "paragraphs": [
+     "Not without legal advice. Stopping payments is the most common mistake buyers make when a project runs late. A developer’s remedies for a buyer who misses instalments are set out in Law No. 13 of 2008 and its amendments and in your SPA, and a missed payment can move you from the party with a complaint to the party in default.",
+     "Your exposure depends on the plan structure.",
+     "<ul><li><strong>Construction-linked plans</strong> (for example 60/40, with instalments due at completion milestones) slow down on their own when the build slows, because the next milestone is not reached.</li><li><strong>Date-linked plans</strong> (for example a fixed monthly or quarterly amount) keep running whatever happens on site. On a stalled project this is where buyers end up having paid well ahead of the building.</li></ul>",
+     "If your plan is date-linked and the build has stalled, write to the developer to ask whether instalments can be paused or re-aligned to progress, and keep a copy. Pay only into the project’s escrow account, which the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">describes</a> as the account for that project, and never to a personal or other company account."
+    ]
+   },
+   {
+    "id": "money",
+    "heading": "Worked example: what a nine-month delay costs on an AED 1.6 million apartment",
+    "paragraphs": [
+     "Illustrative figures only, not a real project or an offer. A buyer agrees to pay AED 1,600,000 for a one-bedroom apartment. The plan is date-linked: 10% at booking, then 1% a month, with the balance at handover. The SPA sets an anticipated completion date and has no delay compensation clause. The project finishes nine months late.",
+     "<table><thead><tr><th>Item</th><th>If the buyer plans to live in it</th><th>If the buyer plans to let it</th></tr></thead><tbody><tr><td>Extra rent paid elsewhere (illustrative AED 8,000 a month)</td><td>AED 72,000</td><td>–</td></tr><tr><td>Rent not received (illustrative AED 7,000 a month)</td><td>–</td><td>AED 63,000</td></tr><tr><td>Instalments still paid during the delay (1% a month)</td><td>AED 144,000</td><td>AED 144,000</td></tr><tr><td>Mortgage approval to renew, if it expires before handover</td><td>Time and possibly fees</td><td>Time and possibly fees</td></tr></tbody></table>",
+     "The AED 144,000 in instalments is not a loss: it is part of the price, paid earlier than the buyer hoped. The real cost is the AED 63,000 to AED 72,000 of rent, plus the cost of having that money tied up for longer. Whether any of it can be recovered depends on the SPA and on what a court accepts as a proven loss.",
+     "Now test paid against built. Suppose that, at the delayed date, the buyer has paid 40% (AED 640,000) but the DLD status enquiry shows 30% complete. The buyer is ahead of the building. That gap is the number to raise with the developer, and the number to watch every month.",
+     "<img src=\"/images/articles/off-plan-handover-delay-calendar.jpg\" alt=\"A wall calendar with several months crossed out, beside a hard hat and a rolled set of building plans on a desk in a site office, in soft daylight\" loading=\"lazy\" />"
+    ]
+   },
+   {
+    "id": "options",
+    "heading": "Your options: negotiate, sell, terminate or wait",
+    "paragraphs": [
+     "<ol><li><strong>Negotiate.</strong> Ask for a written revised completion date and, if the delay is long, a concession such as a waived instalment, a re-aligned plan or a fee waiver. Get anything agreed in a signed addendum.</li><li><strong>Sell before handover.</strong> You can often assign the contract to another buyer, but most developers only allow it once a set share of the price is paid, and a late project can be harder to sell. See <a href=\"/articles/selling-off-plan-property-before-handover-dubai\">selling off-plan before handover</a>.</li><li><strong>Ask a court to end the contract.</strong> The DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">says</a> it cannot terminate a contract at an investor’s request; a buyer who wants out of a project that is not cancelled has to go to the real estate court, with the DLD limited to trying to settle the dispute amicably.</li><li><strong>Wait for the liquidation process.</strong> If RERA cancels the project, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">explains</a> that its liquidation section takes the escrow money into a DLD trust account and pays it to buyers in full or in proportion, depending on what is left. Refunds owed by the developer are due within 60 days of the cancellation decision unless RERA extends that, and the matter goes to court if the developer does not pay.</li></ol>",
+     "Which route fits depends on the length of the delay, paid against built, and whether you need the home soon or are holding long term."
+    ]
+   },
+   {
+    "id": "faqs",
+    "heading": "Delayed off-plan handover: common questions",
+    "paragraphs": [],
+    "faqs": [
+     {
+      "question": "Is the developer allowed to hand over late?",
+      "answer": "Often, within limits. Many SPAs give an anticipated completion date plus a grace or extension period. A handover inside that period is usually not a breach. Read your own SPA, because the length of the period and any compensation vary by contract."
+     },
+     {
+      "question": "Can I get my money back if the handover is delayed?",
+      "answer": "Not automatically. If RERA cancels the project, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">says</a> the developer is asked to refund buyers within 60 days of the decision, which RERA can extend. If the project is only late, the DLD cannot terminate your contract; a refund then needs agreement with the developer or a court ruling."
+     },
+     {
+      "question": "How do I check how far behind a project is?",
+      "answer": "Use the DLD <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> or the Dubai REST app, which show the completion percentage and escrow details. Check monthly and keep screenshots. For a formal figure, the DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a> says RERA’s technical auditor can report on a unit for an audit fee of AED 15,000."
+     },
+     {
+      "question": "Can I stop paying until the developer catches up?",
+      "answer": "Not without legal advice. Missing instalments can put you in default under your SPA and Dubai law, which weakens your position. If your plan is date-linked and the build has stalled, ask the developer in writing to pause or re-align payments to progress."
+     },
+     {
+      "question": "What happens to my money if the project is cancelled?",
+      "answer": "The DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">explains</a> that its liquidation section moves the money from the project’s escrow account into a DLD trust account and pays it to buyers in full or in proportion, depending on what is available. The cancellation process itself can take at least three months."
+     },
+     {
+      "question": "Can I sell my unit while the project is delayed?",
+      "answer": "Usually, by assigning the contract to a new buyer, once you have paid the share of the price your developer requires for resale. A late project may sell at a discount."
+     }
+    ]
+   },
+   {
+    "id": "next",
+    "heading": "Before you chase the developer",
+    "paragraphs": [
+     "<ul><li>Look the project up on the DLD status enquiry and save the completion percentage with the date.</li><li>Find the anticipated completion date, grace period and any delay compensation in your SPA.</li><li>List what you have paid, and compare it with the completion percentage.</li><li>Keep paying what the SPA requires until you have legal advice.</li><li>Put every request and promise in writing.</li></ul>",
+     "For the full purchase process, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>, and for how plan structures change your exposure, <a href=\"/articles/dubai-off-plan-payment-plans-explained\">Dubai off-plan payment plans explained</a>. When you compare new projects, look at each developer’s finished buildings. Our <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a> pages show their current projects with us, and the <a href=\"/offplan\">off-plan catalogue</a> shows current launches. If your project is running late and you want a second view, <a href=\"/contact-us\">talk to us</a>."
+    ]
+   }
+  ]
+ },
+ "targetQuery": "dubai off plan handover delays",
+ "secondaryQueries": [
+  "off plan project delayed dubai what to do",
+  "dubai off plan project cancelled refund",
+  "can i stop paying off plan delayed handover",
+  "rera cancelled project refund"
+ ],
+ "cluster": "Escrow, RERA, Oqood & off-plan risk",
+ "whyThisTopic": "23 Dec queue: top item was Binayah's post-handover payment plans guide, but the published pilot dubai-off-plan-payment-plans-explained already covers post-handover plans (cannibalisation). Gulf News 'Dubai property in 2027: why delivery will matter more than promises' (23 Dec) is the hook. 'dubai off plan handover delays' is in the SERP sample (Chambers, Bayut rank) and no article or draft targets it. Boundaries: check-off-plan-project-dubai = before the deposit; off-plan-handover-snagging-dubai = at the keys; this = the date has slipped.",
+ "competitorUrlsReviewed": [
+  "https://gulfnews.com/business/property/dubai-property-in-2027-why-delivery-will-matter-more-than-promises-1.500792663",
+  "https://chambers.com/articles/delayed-off-plan-property-handover-in-dubai-can-buyers-claim-compensation",
+  "https://www.bayut.com/mybayut/how-tackle-delayed-handover-property-dubai"
+ ],
+ "competitorNote": "Structure only (H2 outlines). Competitors list generic steps; none maps the project status (late / stalled / under cancellation / cancelled) to who decides and what the buyer can do, cites the DLD FAQ on liquidation and the AED 15,000 audit, or costs a delay in AED.",
+ "sources": [
+  {
+   "figure": "Cancelled project: developer asked to refund within 60 days of cancellation decision, extendable by RERA; referral to court if not paid. DLD cannot terminate a contract at investor's request; termination goes to the real estate court, DLD only mediates. Under-cancellation process may take at least three months. Liquidation: escrow money to DLD trust account, distributed in full or in proportion. RERA monitors stalled projects and gives developer a period to correct. Technical auditor report AED 15,000.",
+   "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+   "checked": "2026-12-23 (curl 200, text read)"
+  },
+  {
+   "figure": "Project Status Enquiry: completion percentage and project details",
+   "url": "https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/",
+   "checked": "2026-12-23"
+  },
+  {
+   "figure": "Dubai REST app: completion percentage, escrow details",
+   "url": "https://dubailand.gov.ae/en/eservices/dubai-rest/",
+   "checked": "2026-12-23"
+  },
+  {
+   "figure": "Technical report service for projects",
+   "url": "https://dubailand.gov.ae/en/eservices/request-for-the-projects-technical-report/",
+   "checked": "2026-12-23"
+  },
+  {
+   "figure": "Res. 6/2010 Art. 20 (buyer may apply to court to terminate: material spec changes, unit unfit due to material defects, general principles of law) and Art. 21 (circumstances beyond developer control). DLD 2014 compilation, PDF pages 53–54. Predates later amendments; dlp.dubai.gov.ae timed out 23 Dec, recheck before publishing.",
+   "url": "https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=53",
+   "checked": "2026-12-23 (curl 200, PDF text extracted)"
+  }
+ ],
+ "deliberatelyLeftOut": [
+  "Res. 6/2010 Arts 24–25 (7-day appeal, 14-day escrow refund): dropped from FAQ bank on 22 Dec in favour of live DLD FAQ",
+  "Res. 6/2010 Arts 15 and 18 (buyer-default retention): pre-amendment",
+  "Civil Code / Civil Transactions Law article numbers and any 'standard' grace period: vary by SPA and 2026 amendments unverified",
+  "Res. 6/2010 Art. 22 'delay' items: they concern land possession, approvals and design, not late handover",
+  "Named delayed projects"
+ ],
+ "images": [
+  {
+   "file": "drafts/images/off-plan-handover-delay-hero.jpg",
+   "publishAs": "/images/articles/off-plan-handover-delay-hero.jpg",
+   "alt": "A half-built concrete residential tower with an idle tower crane and site hoarding beside an empty road, under a pale evening sky",
+   "width": 1920,
+   "height": 1080
+  },
+  {
+   "file": "drafts/images/off-plan-handover-delay-calendar.jpg",
+   "publishAs": "/images/articles/off-plan-handover-delay-calendar.jpg",
+   "alt": "A wall calendar with several months crossed out, beside a hard hat and a rolled set of building plans on a desk in a site office, in soft daylight",
+   "width": 1920,
+   "height": 1080
+  }
+ ],
+ "status": "draft — awaiting owner approval"
+}

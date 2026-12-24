@@ -1,0 +1,246 @@
+{
+  "article": {
+    "id": "check-off-plan-project-dubai",
+    "slug": "check-off-plan-project-dubai",
+    "title": "How to check an off-plan project in Dubai before you pay a deposit",
+    "dateLabel": "22 Dec 2026",
+    "author": "Capital Dreams",
+    "image": "/images/articles/off-plan-project-checks-hero.jpg",
+    "alt": "A residential tower under construction with a tower crane, rising above a low-rise neighbourhood of sand-coloured villas in warm evening light",
+    "excerpt": "Five checks to run on any Dubai off-plan project before you pay: DLD project status, the escrow account, the developer, the advert and broker, and how much you will have paid against how much is built. Includes a worked AED example."
+  },
+  "detail": {
+    "dateLong": "22 December 2026",
+    "lastUpdated": "22 December 2026",
+    "toc": [
+      {
+        "id": "short-answer",
+        "label": "The short answer"
+      },
+      {
+        "id": "why-it-matters",
+        "label": "Why these checks protect you"
+      },
+      {
+        "id": "project-status",
+        "label": "Check 1: Is the project registered, and how far along is it?"
+      },
+      {
+        "id": "escrow",
+        "label": "Check 2: Does the escrow account belong to this project?"
+      },
+      {
+        "id": "developer",
+        "label": "Check 3: What has this developer already delivered?"
+      },
+      {
+        "id": "broker-advert",
+        "label": "Check 4: Is the broker licensed and the advert permitted?"
+      },
+      {
+        "id": "paid-vs-built",
+        "label": "Check 5: How much will you have paid against how much is built?"
+      },
+      {
+        "id": "table",
+        "label": "The five checks at a glance"
+      },
+      {
+        "id": "if-wrong",
+        "label": "If the project stalls or is cancelled"
+      },
+      {
+        "id": "faqs",
+        "label": "Checking an off-plan project: common questions"
+      },
+      {
+        "id": "next",
+        "label": "Before you pay a deposit"
+      }
+    ],
+    "sections": [
+      {
+        "id": "short-answer",
+        "heading": "The short answer",
+        "paragraphs": [
+          "Look the project up on the Dubai Land Department’s free <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> by project name, project number or land number. It shows whether the project is registered, its status and its completion percentage. Then confirm that the escrow account named in your Sale and Purchase Agreement (SPA) belongs to that project, check the broker and the advert, and compare what you will have paid with how much has been built.",
+          "All five checks are free. They take less than an hour and should be done before you pay a booking deposit, not after. Each one is set out below, with the official place to run it and what a warning sign looks like."
+        ]
+      },
+      {
+        "id": "why-it-matters",
+        "heading": "Why these checks protect you",
+        "paragraphs": [
+          "Off-plan money in Dubai is protected by the escrow system, not by the developer’s promise. The DLD explains in its <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">escrow FAQs</a> that every developer selling off-plan must pay buyers’ money into a bank account opened in the project’s name. The account is run by a bank approved by the Real Estate Regulatory Agency (RERA). The bank releases money only when its engineer has confirmed on site that a construction stage is finished, and, as a general rule, only to pay the project’s contractors, consultants and marketing. The same FAQs say the money in that account cannot be held for the developer’s creditors.",
+          "That protection only works if three things are true: the project is registered, your money goes into its escrow account, and you are dealing with licensed people. The checks below confirm each one."
+        ]
+      },
+      {
+        "id": "project-status",
+        "heading": "Check 1: Is the project registered, and how far along is it?",
+        "paragraphs": [
+          "The DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> costs nothing and gives an immediate result. You can run it on the DLD website, in the <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a>, or on WhatsApp by messaging the DLD on 8004488. Search by project name, project number or land number. The project number is usually on the reservation form or in the SPA, so ask for it.",
+          "<ul><li><strong>No result:</strong> try the land number. If nothing appears under any search, ask the developer for the project’s registration details before you pay anything.</li><li><strong>Developer name:</strong> it should match the seller named in the SPA. A different company name needs a written explanation, such as a group company or joint venture.</li><li><strong>Status and completion percentage:</strong> the DLD bases completion figures on inspections. Compare them with the brochure’s handover date. A project still at a low percentage with an early handover date is likely to slip.</li></ul>"
+        ]
+      },
+      {
+        "id": "escrow",
+        "heading": "Check 2: Does the escrow account belong to this project?",
+        "paragraphs": [
+          "The <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a> shows registered owners their project’s escrow account number, completion percentage, site photos and payments due. Before you own anything there, ask the developer for the escrow bank and account number in writing. Check that the SPA and every payment request carry the same details.",
+          "<ul><li>Pay only into the project escrow account named in the SPA, never into a broker’s, a personal or an unrelated company account.</li><li>Keep every receipt. They are your record if a payment is ever disputed.</li><li>If someone asks you to pay a “reservation fee” into any other account to hold a unit, treat it as a warning sign.</li></ul>",
+          "The escrow law also builds in a defects guarantee. The DLD <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">escrow FAQs</a> say 5% of the amount paid into escrow is held for one year after completion, to cover defects found at completion or in the first year after handover."
+        ]
+      },
+      {
+        "id": "developer",
+        "heading": "Check 3: What has this developer already delivered?",
+        "paragraphs": [
+          "Registration tells you the project exists. It does not tell you how the developer builds. For that, look at projects the developer has already finished.",
+          "<ul><li>Search two or three of their earlier projects on the Project Status Enquiry and note which are complete.</li><li>Compare the handover dates first advertised with the actual completion. Owners’ forums and older launch adverts help here.</li><li>Visit a finished building if you can: look at common areas, lifts and finishes after a few years of use.</li><li>Read the delay clause in the SPA: what counts as a delay, what grace period the developer has, and what you are entitled to if it is missed.</li></ul>",
+          "<p>Our <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a> profiles list the projects we currently have stock for, so you can compare current launches with earlier work.</p>"
+        ]
+      },
+      {
+        "id": "broker-advert",
+        "heading": "Check 4: Is the broker licensed and the advert permitted?",
+        "paragraphs": [
+          "Property adverts in Dubai need a permit from the DLD’s Trakheesi system, and the <a href=\"https://dubailand.gov.ae/en/eservices/request-a-real-estate-permit\" target=\"_blank\" rel=\"noopener noreferrer\">DLD permit rules</a> cover online, print, outdoor and social adverts, open houses and launch events. The same rules bar exhibitions from showing Dubai off-plan projects that are not registered with the DLD’s Escrow Account Department. A launch event held without that registration is a warning sign in itself.",
+          "Check that the broker and the brokerage appear on the DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/\" target=\"_blank\" rel=\"noopener noreferrer\">list of licensed real estate brokers</a> and that the name on the broker card matches the company on your paperwork."
+        ]
+      },
+      {
+        "id": "paid-vs-built",
+        "heading": "Check 5: How much will you have paid against how much is built?",
+        "paragraphs": [
+          "This is the check most buyers skip. Escrow limits what the developer can draw from the account, but your own exposure depends on the payment plan. If the plan asks for most of the price early, a delay leaves more of your money tied up in an unfinished building.",
+          "<p><strong>Worked example (illustrative figures only, not a real project):</strong> a one-bedroom apartment at AED 1,600,000 on a 60/40 plan.</p>",
+          "<table><thead><tr><th>Stage</th><th>Plan asks for</th><th>Paid to date</th><th>Share of price paid</th></tr></thead><tbody><tr><td>Booking</td><td>20% (AED 320,000)</td><td>AED 320,000</td><td>20%</td></tr><tr><td>30% built</td><td>10% (AED 160,000)</td><td>AED 480,000</td><td>30%</td></tr><tr><td>60% built</td><td>20% (AED 320,000)</td><td>AED 800,000</td><td>50%</td></tr><tr><td>Handover</td><td>40% (AED 640,000)</td><td>AED 1,600,000</td><td>100%</td></tr></tbody></table>",
+          "After the booking deposit, this plan never asks for more than has been built, which is what you want to see. Now compare a plan that asks for 50% within the first year while the DLD shows the project at 10%. That leaves AED 800,000 paid against a building that has barely started. If the plan runs well ahead of the completion figure, ask why before you sign. The DLD fee and other purchase costs come on top: see our <a href=\"/articles/dubai-property-buying-costs\">Dubai property buying costs guide</a>.",
+          "<figure><img src=\"/images/articles/off-plan-project-checks-desk.jpg\" alt=\"A property contract with a pen and reading glasses on a desk beside a phone and a small architectural model of an apartment block, in soft window light\" loading=\"lazy\" width=\"1920\" height=\"1080\" style=\"width:100%;height:auto;border-radius:12px\" /></figure>"
+        ]
+      },
+      {
+        "id": "table",
+        "heading": "The five checks at a glance",
+        "paragraphs": [
+          "<table><thead><tr><th>Check</th><th>Where to run it</th><th>Warning sign</th></tr></thead><tbody><tr><td>Project registered and progressing</td><td><a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Project Status Enquiry</a>, Dubai REST or WhatsApp 8004488</td><td>No result under name, project number or land number</td></tr><tr><td>Escrow account</td><td>SPA and payment requests; Dubai REST once you own the unit</td><td>Request to pay into any account other than the project escrow account</td></tr><tr><td>Developer record</td><td>Status of earlier projects; SPA delay clause</td><td>Repeated late handovers; vague delay clause</td></tr><tr><td>Broker and advert</td><td><a href=\"https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD licensed brokers list</a>; Trakheesi permit on the advert</td><td>No permit, or a name that does not match your paperwork</td></tr><tr><td>Paid vs built</td><td>Payment plan against the DLD completion percentage</td><td>Plan runs well ahead of construction</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "id": "if-wrong",
+        "heading": "If the project stalls or is cancelled",
+        "paragraphs": [
+          "The DLD says in its <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQs</a> that it cannot end a contract between a buyer and a developer at the buyer’s request. A buyer who wants out of a project that is late but not cancelled has to go to court, although the DLD can try to settle the dispute amicably. If RERA cancels a project, its escrow account passes to the DLD’s project liquidation section, which asks the developer to return buyers’ money within 60 days of the cancellation decision. RERA can extend that period, and if the developer does not comply the matter goes to court.",
+          "In practice the escrow account is why money can be returned at all, which is why Check 2 matters most. For a decision on a specific contract, take advice from a lawyer licensed in Dubai."
+        ]
+      },
+      {
+        "id": "faqs",
+        "heading": "Checking an off-plan project: common questions",
+        "paragraphs": [],
+        "faqs": [
+          {
+            "question": "How do I check the status of an off-plan project in Dubai?",
+            "answer": "Use the Dubai Land Department’s Project Status Enquiry on its website, in the Dubai REST app or on WhatsApp at 8004488. Search by project name, project number or land number. It is free, and the result shows the project’s details, status and completion percentage."
+          },
+          {
+            "question": "Is the DLD project status check free?",
+            "answer": "Yes. The DLD lists no fee and no documents for the Project Status Enquiry, and the result is immediate. You do not need to own a unit in the project to run it."
+          },
+          {
+            "question": "How do I know my payment is going into escrow?",
+            "answer": "Ask the developer for the escrow bank and account number in writing and check that it matches the SPA and every payment request. Pay only into that account. Once you are a registered owner, the Dubai REST app shows the project’s escrow account number and the payments due."
+          },
+          {
+            "question": "Can a developer use my deposit for another project?",
+            "answer": "It should not. Under the escrow system, buyers’ money is paid into an account opened in the project’s name, and the trustee bank releases it, as a general rule, only to pay that project’s contractors, consultants and marketing, after its engineer confirms progress on site."
+          },
+          {
+            "question": "What happens to my money if an off-plan project is cancelled?",
+            "answer": "The escrow account passes to the DLD’s project liquidation section, which asks the developer to repay buyers within 60 days of the cancellation decision. RERA can extend that period, and unresolved cases go to court. If the project is late but not cancelled, the DLD cannot end your contract for you."
+          },
+          {
+            "question": "Does a high completion percentage mean handover is close?",
+            "answer": "Not always. The last stages, such as finishes, building services, inspections and the completion certificate, can take months even after the structure looks finished. Use the completion percentage to judge progress, and the SPA’s delay terms to judge what you are owed if the date slips."
+          }
+        ]
+      },
+      {
+        "id": "next",
+        "heading": "Before you pay a deposit",
+        "paragraphs": [
+          "<ul><li>Run the project through the DLD Project Status Enquiry and screenshot the result with the date.</li><li>Get the escrow bank and account number in writing and match them to the SPA.</li><li>Check the broker on the DLD licensed brokers list and look for a Trakheesi permit on the advert.</li><li>Look at two or three of the developer’s finished projects.</li><li>Map the payment plan against the completion percentage, and read the delay clause.</li></ul>",
+          "<p>For the full purchase process, from reservation to title deed, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. To compare how plans spread your payments, see <a href=\"/articles/dubai-off-plan-payment-plans-explained\">Dubai off-plan payment plans explained</a>. You can browse registered launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/sobha-hartland-ii\">Sobha Hartland II</a>. If you would like us to run these checks on a project you are considering, <a href=\"/contact-us\">contact our team</a>.</p>"
+        ]
+      }
+    ]
+  },
+  "targetQuery": "how to check off plan project status dubai",
+  "secondaryQueries": [
+    "dubai off plan escrow account check",
+    "how to check developer rera dubai",
+    "dld project status enquiry",
+    "is my off plan project registered dubai"
+  ],
+  "cluster": "Escrow, RERA, Oqood & off-plan risk",
+  "whyThisTopic": "No new competitor post in the 21 Dec queue fit an off-plan or investment cluster that we do not already cover (the top items were a Khaleej Times golden visa survey, a Jumeirah Garden City area guide and general market pieces). Fallback rule: Escrow, RERA, Oqood & off-plan risk is the largest cluster with no article or draft of ours (158 competitor articles, 42 seen ranking, only 11% cite a government source). The pillar covers escrow in two short paragraphs. This spoke targets the verification query, not the pillar’s \"buying off plan in dubai guide\".",
+  "competitorUrlsReviewed": [
+    "https://springfieldproperties.ae/blog/dld-mashrooi-verify-off-plan-projects-in-dubai/",
+    "https://springfieldproperties.ae/blog/dubai-developer-handover-track-record-how-to-check/",
+    "https://www.engelvoelkers.com/ae/en/resources/escrow-accounts-in-dubai-real-estate",
+    "https://famproperties.com/blog/dubai-developer-evaluation-offplan-2025",
+    "https://www.bayut.com/mybayut/how-tackle-delayed-handover-property-dubai/"
+  ],
+  "competitorNote": "Structure only, taken from the H2 outlines in bank.csv. No competitor text was used. Competitors list the checks but rarely link the DLD pages, and none compares payment-plan exposure against the completion percentage. That comparison and the at-a-glance table are our angle.",
+  "sources": [
+    {
+      "figure": "Project Status Enquiry: free, immediate; search by land number, project number or project name; website, Dubai REST, WhatsApp 8004488",
+      "url": "https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/",
+      "checked": "2026-12-22 (curl 200, page text read)"
+    },
+    {
+      "figure": "Dubai REST shows completion %, site photos, escrow account number, payments due",
+      "url": "https://dubailand.gov.ae/en/eservices/dubai-rest/",
+      "checked": "2026-12-22 (curl 200, page text read)"
+    },
+    {
+      "figure": "Escrow: project-named account; RERA-approved trustee bank; releases after the trustee engineer’s site check; protected from developer creditors; 5% retained for one year after completion; cancellation leads to liquidation and repayment within 60 days, extendable; DLD cannot terminate contracts at the buyer’s request",
+      "url": "https://dubailand.gov.ae/en/frequently-asked-questions/",
+      "checked": "2026-12-22 (curl 200, page text read)"
+    },
+    {
+      "figure": "Trakheesi permits for adverts; exhibitions may not show off-plan projects not registered with the Escrow Account Department",
+      "url": "https://dubailand.gov.ae/en/eservices/request-a-real-estate-permit",
+      "checked": "2026-12-22 (curl 200, page text read)"
+    },
+    {
+      "figure": "Licensed real estate brokers list",
+      "url": "https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/",
+      "checked": "2026-12-22 (curl 200)"
+    }
+  ],
+  "deliberatelyLeftOut": [
+    "Law No. 8 of 2007 and Law No. 6 of 2019 links: dlp.dubai.gov.ae timed out from curl on 21–22 Dec, so the draft cites the DLD escrow FAQs instead. Add the Law 8/2007 link once the portal answers.",
+    "Delay compensation, grace periods and developer retention percentages on buyer default: they depend on the SPA and on Law 13/2008 as amended, which could not be read today.",
+    "The DLD \"Validate real estate licences and permits\" page returned 404 today, so it is not linked.",
+    "The 10-year structural and 1-year installation liability periods: seen only in law-firm commentary, not on a primary source today."
+  ],
+  "images": [
+    {
+      "file": "drafts/images/off-plan-project-checks-hero.jpg",
+      "publishAs": "/images/articles/off-plan-project-checks-hero.jpg",
+      "alt": "A residential tower under construction with a tower crane, rising above a low-rise neighbourhood of sand-coloured villas in warm evening light",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "drafts/images/off-plan-project-checks-desk.jpg",
+      "publishAs": "/images/articles/off-plan-project-checks-desk.jpg",
+      "alt": "A property contract with a pen and reading glasses on a desk beside a phone and a small architectural model of an apartment block, in soft window light",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "status": "draft — awaiting owner approval"
+}

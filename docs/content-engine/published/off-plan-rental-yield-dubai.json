@@ -1,0 +1,228 @@
+{
+  "article": {
+    "id": "off-plan-rental-yield-dubai",
+    "slug": "off-plan-rental-yield-dubai",
+    "title": "Rental yield on Dubai off-plan property: how to work out gross and net",
+    "dateLabel": "20 Dec 2026",
+    "author": "Capital Dreams",
+    "image": "/images/articles/off-plan-rental-yield-hero.jpg",
+    "alt": "An empty, newly finished apartment living room with floor-to-ceiling windows looking out over a city of mid-rise towers in warm evening light",
+    "excerpt": "How to calculate gross and net rental yield on a Dubai off-plan unit: what goes on the cost side, what comes off the rent, why handover timing matters, with a worked AED 1.5 million example."
+  },
+  "detail": {
+    "dateLong": "20 December 2026",
+    "lastUpdated": "20 December 2026",
+    "toc": [
+      {
+        "id": "short-answer",
+        "label": "The short answer"
+      },
+      {
+        "id": "gross-vs-net",
+        "label": "Gross yield and net yield: the two formulas"
+      },
+      {
+        "id": "purchase-costs",
+        "label": "What goes on the cost side"
+      },
+      {
+        "id": "running-costs",
+        "label": "What comes off the rent"
+      },
+      {
+        "id": "example",
+        "label": "Worked example: AED 1.5 million one-bedroom, let long-term"
+      },
+      {
+        "id": "off-plan-timing",
+        "label": "Why off-plan yields need a time line"
+      },
+      {
+        "id": "check-rents",
+        "label": "How to sanity-check the rent you are using"
+      },
+      {
+        "id": "faqs",
+        "label": "Rental yield on off-plan: common questions"
+      },
+      {
+        "id": "next",
+        "label": "Before you buy off-plan for rental income"
+      }
+    ],
+    "sections": [
+      {
+        "id": "short-answer",
+        "heading": "The short answer",
+        "paragraphs": [
+          "Rental yield is a year’s rent divided by what the property cost you, shown as a percentage. Gross yield uses the full rent and the price alone. Net yield takes off service charges, management, empty months and upkeep, and divides by the price plus your purchase costs. Net is the number to judge an off-plan unit on.",
+          "Off-plan adds a timing problem. You earn no rent until handover, so the yield you are quoted only starts once the building is finished and let. We show how to work out both figures below, using sources you can check yourself, with a worked example on an AED 1.5 million apartment."
+        ]
+      },
+      {
+        "id": "gross-vs-net",
+        "heading": "Gross yield and net yield: the two formulas",
+        "paragraphs": [
+          "<strong>Gross yield</strong> = annual rent ÷ purchase price × 100. It is quick, and it is the figure most listings and launch brochures use. It ignores every cost of owning and letting the home, so it always flatters.",
+          "<strong>Net yield</strong> = (annual rent − annual running costs − an allowance for empty months) ÷ (purchase price + purchase costs) × 100. It tells you what the property actually earns on the money you put in.",
+          "Keep the two apart when you compare projects. A brochure’s gross figure set against a resale unit’s net figure is not a fair comparison. Ask which one you are being shown, and whether the rent behind it is an achieved rent or an estimate.",
+          "<table><thead><tr><th></th><th>Gross yield</th><th>Net yield</th></tr></thead><tbody><tr><td>Rent used</td><td>Full annual rent</td><td>Rent less running costs and empty months</td></tr><tr><td>Cost used</td><td>Purchase price</td><td>Price plus DLD and other purchase costs</td></tr><tr><td>Where you see it</td><td>Listings, launch material</td><td>Your own spreadsheet</td></tr><tr><td>Use it for</td><td>A first filter</td><td>The decision to buy</td></tr></tbody></table>"
+        ]
+      },
+      {
+        "id": "purchase-costs",
+        "heading": "What goes on the cost side",
+        "paragraphs": [
+          "The bottom of the net yield sum is everything it took to own the unit, not the price alone.",
+          "<strong>DLD registration fee.</strong> The Dubai Land Department charges 4% of the sale value to register a sale (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD fee schedule</a>). Off-plan contracts are registered on the interim register (Oqood). Ask the developer when the fee is collected and whether any of it is waived as a launch incentive, and check that against your SPA.",
+          "<strong>Registration and admin fees.</strong> On a resale, the registration trustee charges AED 4,200 where the price is AED 500,000 or more, and the title deed costs AED 250 (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>). On off-plan, the developer’s Oqood admin charge replaces the trustee fee and varies by developer. Ask for it in writing before you reserve.",
+          "<strong>Mortgage costs, if you borrow.</strong> Registering a mortgage costs 0.25% of the loan (<a href=\"https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD mortgage registration</a>), and banks add their own arrangement and valuation fees. Lending on property bought off-plan is capped at 50% of value under <a href=\"https://rulebook.centralbank.ae/node/2856\" target=\"_blank\" rel=\"noopener noreferrer\">Central Bank rules</a>, so most buyers borrow at handover instead.",
+          "<strong>Fit-out and furnishing.</strong> A new unit is handed over empty. Curtains, white goods (if not included), and furniture for a furnished let all count as part of what you paid."
+        ]
+      },
+      {
+        "id": "running-costs",
+        "heading": "What comes off the rent",
+        "paragraphs": [
+          "<strong>Service charges.</strong> These are usually the biggest running cost. They are set per square foot and approved by RERA. Once a building has an approved budget, you can look up the rate for a specific unit in the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Service Charge Index</a>. For an off-plan building there is no approved budget yet, so ask the developer for its estimate. Then compare it with completed buildings of a similar type in the same community.",
+          "<strong>Property management.</strong> If you live abroad, a manager will find tenants, collect cheques and handle repairs for a percentage of the rent. Fees vary by firm and by service level, so get two quotes before you model them.",
+          "<strong>Empty months.</strong> Allow for at least one month between tenants, and for the first letting after handover. Many units in a new building reach the market at the same time, and that first let can take longer and close lower than you hoped.",
+          "<strong>Maintenance and insurance.</strong> The developer must fix defects for a period after completion, as your SPA sets out. Air-conditioning servicing, small repairs and contents or landlord insurance are yours."
+        ]
+      },
+      {
+        "id": "example",
+        "heading": "Worked example: AED 1.5 million one-bedroom, let long-term",
+        "paragraphs": [
+          "The figures below are <strong>assumptions for illustration only</strong>, except the DLD fee. They are not a forecast for any project or area. Replace each one with the developer’s figures, the service charge index for comparable buildings and achieved rents before you rely on the result.",
+          "<table><thead><tr><th>Line</th><th>Assumption</th><th>AED</th></tr></thead><tbody>\n<tr><td>Purchase price</td><td>800 sq ft one-bedroom, off-plan</td><td>1,500,000</td></tr>\n<tr><td>DLD fee</td><td>4% of price (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>)</td><td>60,000</td></tr>\n<tr><td>Admin, Oqood and furnishing allowance</td><td>Illustrative; check your SPA and quotes</td><td>30,000</td></tr>\n<tr><td><strong>Total cost</strong></td><td></td><td><strong>1,590,000</strong></td></tr>\n<tr><td>Annual rent</td><td>Illustrative; check achieved rents nearby</td><td>100,000</td></tr>\n<tr><td>Service charges</td><td>Illustrative AED 18 per sq ft × 800</td><td>−14,400</td></tr>\n<tr><td>Management</td><td>Illustrative 5% of rent</td><td>−5,000</td></tr>\n<tr><td>Empty months</td><td>One month a year</td><td>−8,333</td></tr>\n<tr><td>Maintenance and insurance</td><td>Illustrative allowance</td><td>−4,000</td></tr>\n<tr><td><strong>Net annual income</strong></td><td></td><td><strong>68,267</strong></td></tr>\n</tbody></table>",
+          "<strong>Gross yield:</strong> 100,000 ÷ 1,500,000 = <strong>6.7%</strong>. <strong>Net yield:</strong> 68,267 ÷ 1,590,000 = <strong>4.3%</strong>. Running costs, empty months and purchase costs take more than a third off the headline figure. That gap is normal, and it is why a brochure’s gross yield should never be the number you buy on.",
+          "Now test it. If the first tenant pays AED 90,000 instead of AED 100,000, net yield falls to about 3.75%. If service charges come in at AED 22 per sq ft rather than AED 18, it falls by another 0.2 points. Run your own sum with a pessimistic rent and the highest service charge you can find for similar buildings, and only buy if you are comfortable with that answer.",
+          "<figure><img src=\"/images/articles/off-plan-rental-yield-calculation.jpg\" alt=\"An investor working through figures on a calculator beside a notebook and printed papers on a wooden desk, with a window behind\" loading=\"lazy\" width=\"1920\" height=\"1080\" style=\"border-radius:1rem;width:100%;height:auto\" /><figcaption style=\"font-size:0.85em;opacity:0.75;margin-top:0.5rem\">Run the sum twice: once with the brochure’s numbers and once with a cautious rent and the highest service charge you can find.</figcaption></figure>"
+        ]
+      },
+      {
+        "id": "off-plan-timing",
+        "heading": "Why off-plan yields need a time line",
+        "paragraphs": [
+          "A ready unit can earn rent within weeks of transfer. On off-plan, your instalments go into the project’s escrow account during construction (<a href=\"https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 8 of 2007</a>) and earn you nothing until handover. A 4.3% net yield from year four looks different once you count the three years before it.",
+          "<strong>Look at what you will have paid by handover.</strong> On a plan where 60% is paid during construction, most of your cash is invested for years before the first rent cheque. Set that against the lower entry price and easier payment terms that often come with buying off-plan.",
+          "<strong>Post-handover plans change the sum.</strong> If part of the price is paid after completion, rent can help cover those instalments. Your yield on cash invested looks higher early on, but the rent first goes to the developer. Our guide to <a href=\"/articles/dubai-off-plan-payment-plans-explained\">off-plan payment plans</a> sets out how each structure works.",
+          "<strong>Handover dates move.</strong> Model a six- to twelve-month delay. Every extra month before completion is a month without rent."
+        ]
+      },
+      {
+        "id": "check-rents",
+        "heading": "How to sanity-check the rent you are using",
+        "paragraphs": [
+          "The rent assumption drives the whole sum, so check it against more than one source. The <a href=\"https://dubailand.gov.ae/en/eservices/rental-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Rental Index</a> gives the average rent for a given area, property type and size. It is also the benchmark for how far a landlord can raise rent when a tenancy is renewed, so a rent far above it is hard to sustain over time.",
+          "Compare like with like: the same community, a similar building age, size and view, and long lets rather than holiday lets. Rents in a brand-new building often start lower while the community is still being finished and many units are being let at once.",
+          "Then look at the price side. Compare the per-square-foot price with recent transactions for similar completed units in the same area, so you know whether the yield is low because rents are soft or because the launch price is high."
+        ]
+      },
+      {
+        "id": "faqs",
+        "heading": "Rental yield on off-plan: common questions",
+        "paragraphs": [],
+        "faqs": [
+          {
+            "question": "What is a good rental yield in Dubai?",
+            "answer": "There is no single good number, because yields vary by area, building and unit type, and they change with the market. Compare net yields, not gross, against the cost of your money, whether that is a mortgage rate or what your cash would earn elsewhere, and against the capital growth you expect."
+          },
+          {
+            "question": "Should I use gross or net yield to compare off-plan projects?",
+            "answer": "Use gross yield only as a first filter. Decide on net yield, using the same assumptions for every project: the same months empty, the same management fee and each building’s own service charge estimate. Otherwise a project with high service charges can look better than it is."
+          },
+          {
+            "question": "Do I include the DLD fee in my yield calculation?",
+            "answer": "Yes, for net yield. The <a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD registration fee</a> is 4% of the price and is part of what the property cost you, along with admin fees and furnishing. Leaving it out raises your yield on paper but not in your bank account."
+          },
+          {
+            "question": "How do I find service charges for a building that is not built yet?",
+            "answer": "Ask the developer for its estimated service charge per square foot and get it in writing. Then look up completed buildings of a similar type and finish in the same community on the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Service Charge Index</a>. Use the higher figure in your sum."
+          },
+          {
+            "question": "Does a post-handover payment plan improve my yield?",
+            "answer": "It improves your yield on cash invested in the early years, because you have paid less of the price when the rent starts. The total you pay does not fall, and the rent often goes towards the developer’s instalments. Work out what is left each month after the instalment, not just the yield."
+          },
+          {
+            "question": "Is short-term letting worth modelling for an off-plan unit?",
+            "answer": "Model it separately if the building allows it. Holiday homes need a permit and carry extra costs for furnishing, cleaning, platform fees and utilities, and occupancy varies by season. Compare its net result with a long let using cautious occupancy, not the best month of the year."
+          }
+        ]
+      },
+      {
+        "id": "next",
+        "heading": "Before you buy off-plan for rental income",
+        "paragraphs": [
+          "<ul><li>Ask whether the yield you are shown is gross or net, and whether the rent behind it is achieved or estimated.</li><li>Get the developer’s service charge estimate in writing and check similar completed buildings on the DLD index.</li><li>Add the 4% DLD fee (<a href=\"https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD</a>), admin fees and furnishing to the cost side.</li><li>Allow for empty months, management and a six- to twelve-month handover delay.</li><li>Run a cautious case with a lower rent and higher costs. Only buy if you are comfortable with that result.</li></ul>",
+          "Browse current <a href=\"/offplan\">off-plan projects in Dubai</a>, including <a href=\"/offplan/sobha-hartland-ii\">Sobha Hartland II</a> and launches from <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/sobha-realty\">Sobha Realty</a>. For the full buying process, read our <a href=\"/articles/dubai-off-plan-buying-guide\">guide to buying off-plan in Dubai</a>, and see every fee in <a href=\"/articles/dubai-property-buying-costs\">the costs of buying property in Dubai</a>. If you would like us to run the numbers on a specific unit, <a href=\"/contact-us\">get in touch</a>."
+        ]
+      }
+    ]
+  },
+  "targetQuery": "how to calculate rental yield dubai",
+  "secondaryQueries": [
+    "dubai off plan rental yield",
+    "net rental yield dubai",
+    "gross vs net rental yield dubai"
+  ],
+  "cluster": "ROI, rental yields & investment returns",
+  "whyThisTopic": "Today’s queue had Binayah’s “best areas for high rental yield” and its Marina and Business Bay investor guides. The ROI cluster in BANK.md has 72 competitor articles, 29% with an FAQ block and only 3% citing a government source, and no article or draft of ours targets it. The competitor format (yields by area) needs market yield figures no primary source publishes, which section 5 of KEYWORD-AND-PAGE-GAPS.md rules out. So this is a method article: every cost input links to DLD, CBUAE or Dubai law, and the worked example is labelled illustrative. The Property Finder non-resident tax post was set aside because federal tax sources are outside the approved source list and the answer depends on the buyer’s home country.",
+  "competitorUrlsReviewed": [
+    "https://www.binayah.com/guides/best-areas-high-rental-yield-dubai/",
+    "https://engelvoelkers.com/ae/en/resources/rental-yield-dubai",
+    "https://www.bayut.com/mybayut/dubai-sales-market-report-h1-2026"
+  ],
+  "competitorNote": "Reviewed for topic and structure only (titles, H2 outline and bank.csv signals). No competitor text was used. All three lead with yields by area and none sets out net yield with sourced cost inputs or off-plan timing.",
+  "sources": [
+    {
+      "figure": "4% DLD sale registration fee; trustee AED 4,200 at AED 500,000 or more (AED 2,100 below); AED 250 title deed; 0.25% mortgage fee",
+      "url": "https://dubailand.gov.ae/en/eservices/registering-the-sale-of-a-mortgaged-property/",
+      "checked": "2026-12-20 (read in the built-in browser; page renders client-side)"
+    },
+    {
+      "figure": "0.25% mortgage registration",
+      "url": "https://dubailand.gov.ae/en/eservices/request-for-mortgage-registration/",
+      "checked": "2026-12-20 (curl 200)"
+    },
+    {
+      "figure": "Service Charge Index lookup (RERA-approved service fees for jointly owned property)",
+      "url": "https://dubailand.gov.ae/en/eservices/service-charge-index-overview/",
+      "checked": "2026-12-20 (read in browser)"
+    },
+    {
+      "figure": "Rental Index (average rent by area, type and size; renewal benchmark)",
+      "url": "https://dubailand.gov.ae/en/eservices/rental-index-overview/",
+      "checked": "2026-12-20 (read in browser)"
+    },
+    {
+      "figure": "50% LTV cap on property bought off-plan",
+      "url": "https://rulebook.centralbank.ae/node/2856",
+      "checked": "verified 2026-12-18; curl 200 on 2026-12-20"
+    },
+    {
+      "figure": "Escrow for off-plan instalments",
+      "url": "https://dlp.dubai.gov.ae/Legislation%20Reference/2007/Law%20No.%20(8)%20of%202007.html",
+      "checked": "verified 2026-12-16; on 2026-12-20 dlp.dubai.gov.ae timed out from both curl and the browser (whole portal, likely geo-restricted), so recheck before publishing"
+    }
+  ],
+  "deliberatelyLeftOut": "Rent-increase bands under Decree 43 of 2013 (a newer rent cap rule may have replaced them; could not confirm the current text today). Market yields by area, management fee percentages and holiday-home permit fees (no primary source). All illustrative figures are labelled as such in the article.",
+  "images": [
+    {
+      "file": "drafts/images/off-plan-rental-yield-hero.jpg",
+      "publishAs": "/images/articles/off-plan-rental-yield-hero.jpg",
+      "alt": "An empty, newly finished apartment living room with floor-to-ceiling windows looking out over a city of mid-rise towers in warm evening light",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "file": "drafts/images/off-plan-rental-yield-calculation.jpg",
+      "publishAs": "/images/articles/off-plan-rental-yield-calculation.jpg",
+      "alt": "An investor working through figures on a calculator beside a notebook and printed papers on a wooden desk, with a window behind",
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "status": "draft: awaiting owner approval"
+}
