@@ -213,28 +213,39 @@ async function main() {
   const server = await preview({
     preview: { host: '127.0.0.1', port: PORT, strictPort: true },
   })
-  const failures: string[] = []
-  const skipped: string[] = []
+  const errors = new Map<string, string>()
+  const redirected = new Set<string>()
+
+  const attempt = async (routePath: string) => {
+    errors.delete(routePath)
+    redirected.delete(routePath)
+    try {
+      if ((await snapshot(browser, routePath)) === 'skipped') redirected.add(routePath)
+      else console.log(`Prerendered ${routePath}`)
+    } catch (error) {
+      const message = error instanceof Error ? error.message : String(error)
+      errors.set(routePath, message)
+      console.error(`Failed ${routePath}: ${message}`)
+    }
+  }
 
   try {
-    await pool(routes, 3, async (routePath) => {
-      try {
-        const result = await snapshot(browser, routePath)
-        if (result === 'skipped') {
-          skipped.push(routePath)
-          return
-        }
-        console.log(`Prerendered ${routePath}`)
-      } catch (error) {
-        const message = error instanceof Error ? error.message : String(error)
-        failures.push(`${routePath}: ${message}`)
-        console.error(`Failed ${routePath}: ${message}`)
-      }
-    })
+    await pool(routes, 6, attempt)
+    // A slow minute (network, busy or sleeping Mac) can time out a page or make the app redirect
+    // because its data never arrived. Retry those gently before trusting the result.
+    for (const limit of [3, 1]) {
+      const again = [...errors.keys(), ...redirected]
+      if (again.length === 0) break
+      console.log(`Retrying ${again.length} route(s).`)
+      await new Promise((done) => setTimeout(done, 3_000))
+      await pool(again, limit, attempt)
+    }
   } finally {
     await browser.close()
     await server.close()
   }
+  const failures = [...errors].map(([routePath, message]) => `${routePath}: ${message}`)
+  const skipped = [...redirected]
 
   await removeSkippedFromSitemaps(skipped)
 

@@ -11,7 +11,7 @@ Owner: Claude (project lead) · Started 14 Dec 2026 · Status lives in `docs/con
 | 3,000+ FAQs | **FAQ bank** (target 3,000, built in batches). Each answer is short, with a cited source for any figure. It's published in clusters of 5–10 on the article or off-plan project page it supports, with FAQPage schema where it's visible. | `KEYWORD-AND-PAGE-GAPS.md` rules out per-question URLs and invented DLD fees, yields or visa thresholds. 3,000 answers dumped on `/faq` would be one thin page. |
 | Generate all images | Higgsfield images for each article: hero plus 1–3 explanatory visuals (payment-plan timelines, process diagrams, area mood shots). Uploaded to our own storage with written alt text. | We never generate a "photo" of a named real development as if it were real. That misleads buyers and breaks RERA advertising rules. Real project shots come from developer media kits. |
 | Watch competitors and post when they post | **Watchlist** (`scripts/content-engine/watch.mjs`) diffs competitor sitemaps daily. New URLs on our topics become briefs in the queue the same day. | Speed matters for launch and news queries. It also keeps the bank current. |
-| Full automation with a project lead | A **daily scheduled task** runs harvest → watch → brief → draft. It writes to `docs/content-engine/queue/`, and drafts go live after approval. | Publishing is outward-facing and irreversible in practice (indexing). Every draft gets one human yes before it goes live. |
+| Full automation with a project lead | A **daily scheduled task** runs harvest → watch → brief → draft → quality gate → publish. | Owner's decision, 24 Dec 2026. `check-draft.mjs` replaces the human yes: a draft that fails it is never published. |
 
 ## Blockers to fix before scaling (in order)
 
@@ -26,7 +26,7 @@ Owner: Claude (project lead) · Started 14 Dec 2026 · Status lives in `docs/con
 3. `build-bank.mjs`: merges with `data/serp-sample.json`, clusters by topic, writes `bank.csv` and `BANK.md` (what ranked, why, when)
 4. `watch.mjs`: diffs today's sitemaps against `data/seen.json` → `queue/new-YYYY-MM-DD.md`
 5. Brief → draft: each cluster becomes one brief. Target query, intent, which of our URLs it supports, the H2 outline that beats the top 3, required sources, 5–10 FAQs, image list and internal links. Then a draft in `src/data/articles.ts` / `articleDetails.ts` format, kept unpublished.
-6. Approve → `scripts/articles-to-sql.ts` → Supabase → build (with prerender) → deploy.
+6. `check-draft.mjs` → `publish-draft.mjs`: site files → articles table → snapshot → commit → push → live check
 
 ## House style (from the live Dubai articles)
 
@@ -46,4 +46,4 @@ Owner: Claude (project lead) · Started 14 Dec 2026 · Status lives in `docs/con
 ## Cadence and budget
 
 - Higgsfield: 3,512 credits on 14 Dec 2026. Image cost per article is in `STATUS.md` once measured. Pilot first, then set a monthly cap.
-- Publishing pace: about 3–5 articles a week after blocker #1 is fixed. Fast-follow news within 24h of a competitor posting on a launch or regulation change.
+- Publishing pace: up to one article a day; none on days with no worthwhile topic. Fast-follow news within 24h of a competitor posting on a launch or regulation change.
