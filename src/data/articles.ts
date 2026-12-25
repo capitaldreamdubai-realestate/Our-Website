@@ -19,6 +19,16 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "oqood-registration-dubai-off-plan",
+    slug: 'oqood-registration-dubai-off-plan',
+    title: "Oqood registration in Dubai: what it is, what it costs and how to check yours",
+    dateLabel: "25 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/oqood-registration-hero.jpg",
+    alt: "A mid-rise apartment building under construction with scaffolding, safety netting and a tower crane, seen across a fenced sandy site in early morning light",
+    excerpt: "Oqood puts your off-plan purchase on the Dubai Land Department’s interim register. This guide covers who files it, the 90-day deadline, the DLD fees with a worked AED example, how to check your certificate and how it becomes a title deed."
+  },
+  {
     id: "can-foreigners-buy-property-dubai-freehold",
     slug: 'can-foreigners-buy-property-dubai-freehold',
     title: "Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules",

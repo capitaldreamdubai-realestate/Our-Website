@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '24 December 2026',
+    lastUpdated: '25 December 2026',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -170,7 +170,7 @@ const detailsBySlug: Record<
         id: 'more-guides',
         heading: 'More off-plan guides',
         paragraphs: [
-          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li></ul>',
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li></ul>',
         ],
       },
     ],
@@ -1599,6 +1599,169 @@ const detailsBySlug: Record<
         paragraphs: [
           "<ul><li>Ask whether the unit is sold freehold, on usufruct or on a lease, and for how many years.</li><li>Check the project on the DLD status enquiry or Dubai REST.</li><li>Read the fee clause: who pays each half of the DLD registration fee?</li><li>If you will sign from abroad, ask the developer which signature method and attested documents it accepts.</li><li>Treat a visa as a separate question with its own rules.</li></ul>",
           "For the purchase steps, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. Palm Jebel Ali is one of the areas named in the 2006 regulation, and you can see current <a href=\"/offplan/palm-jebel-ali-villas\">Palm Jebel Ali villas</a> and other projects by <a href=\"/developers/nakheel\">Nakheel</a> and <a href=\"/developers/emaar\">Emaar</a> on our site. The <a href=\"/offplan\">off-plan catalogue</a> shows current launches. If you are buying from overseas and want the ownership right on a specific unit checked before you pay a deposit, <a href=\"/contact-us\">talk to us</a>."
+        ]
+      }
+    ]
+  },
+  'oqood-registration-dubai-off-plan': {
+    dateLong: "25 December 2026",
+    lastUpdated: "25 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "what-it-is",
+        label: "1. What Oqood is, and what it is not"
+      },
+      {
+        id: "who-registers",
+        label: "2. Who registers it, when, and what you receive"
+      },
+      {
+        id: "fees",
+        label: "3. What registration costs"
+      },
+      {
+        id: "example",
+        label: "4. Worked example: an AED 1.8 million apartment"
+      },
+      {
+        id: "rights",
+        label: "5. What you can do with a unit on the interim register"
+      },
+      {
+        id: "check",
+        label: "6. How to check your registration"
+      },
+      {
+        id: "title-deed",
+        label: "7. From Oqood to title deed"
+      },
+      {
+        id: "faqs",
+        label: "Oqood registration: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you sign the SPA"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Oqood is the Dubai Land Department (DLD) system that developers use to record off-plan sales on the interim property register. Your developer files the registration, not you. The DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">initial sale registration service</a> says the contract must be registered within 90 days of signing, and the buyer receives a provisional registration e-certificate by email. The listed fee is 2% of the sale value from the seller and 2% from the purchaser, plus AED 20.",
+          "That certificate is your proof that the DLD has your name against the unit while it is being built. It is not a title deed. The title deed comes after the building is complete and you have paid what the contract requires."
+        ]
+      },
+      {
+        id: "what-it-is",
+        heading: "1. What Oqood is, and what it is not",
+        paragraphs: [
+          "Dubai keeps two property registers. Finished property sits on the main Property Register, and each owner holds a title deed. Property sold before completion sits on a separate interim register. The DLD’s <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">own FAQ</a> describes initial registration as recording off-plan sale contracts and other legal actions before they move to the real estate registry, with the aim of preserving the rights of owners and investors.",
+          "“Oqood” is the name of the online portal where developers make those entries. Buyers and agents also say “my Oqood” to mean the certificate itself.",
+          "The registration is more than paperwork. Article 3 of <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=76\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 13 of 2008</a>, which regulates the interim register, says that any sale or other disposition of a unit sold off-plan is void unless it is entered in that register. So a signed Sale and Purchase Agreement (SPA) and a payment receipt are not enough on their own.",
+          "Oqood records who bought which unit. It does not tell you whether the project is sound. Those are separate checks, set out in our guide to <a href=\"/articles/check-off-plan-project-dubai\">checking an off-plan project before you pay a deposit</a>."
+        ]
+      },
+      {
+        id: "who-registers",
+        heading: "2. Who registers it, when, and what you receive",
+        paragraphs: [
+          "The DLD lists the <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">initial sale registration</a> as a developer service, delivered through the developers’ Oqood portal. You cannot file it yourself. The steps on the DLD page are:",
+          "<ul><li><strong>The contract is signed.</strong> The SPA must be signed by both the developer and the purchaser.</li><li><strong>The developer submits it.</strong> For an individual buyer, the DLD asks for a copy of the SPA, a valid Emirates ID, and a passport copy for non-residents.</li><li><strong>The fee is paid.</strong> The DLD lists two payment methods: the Noqodi e-wallet or a deduction from the project escrow account.</li><li><strong>The certificate is issued.</strong> The DLD gives the processing time as a business day and sends the provisional registration e-certificate to the purchaser by email.</li></ul>",
+          "Note the date 90 days after you sign. If no certificate has reached your inbox by then, ask the developer in writing for the registration number.",
+          "<img src=\"/images/articles/oqood-registration-certificate-desk.jpg\" alt=\"A cream document folder with a blank bordered certificate sliding out of it, beside a fountain pen, a set of keys and a tablet on a pale wooden desk\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "fees",
+        heading: "3. What registration costs",
+        paragraphs: [
+          "An off-plan purchase carries two sets of DLD charges: one at interim registration, and a much smaller one when the title deed is issued.",
+          "<table><thead><tr><th>Stage</th><th>DLD charge</th><th>Amount</th></tr></thead><tbody><tr><td>Oqood</td><td>Registration fee, seller</td><td>2% of the sale value</td></tr><tr><td>Oqood</td><td>Registration fee, purchaser</td><td>2% of the sale value</td></tr><tr><td>Oqood</td><td>Knowledge and innovation fees</td><td>AED 20</td></tr><tr><td>Oqood</td><td>Developer’s self-registration fee</td><td>AED 1,000</td></tr><tr><td>Title deed</td><td>Title deed fee, apartment or villa</td><td>AED 250</td></tr><tr><td>Title deed</td><td>Map fee, unit or villa</td><td>AED 250</td></tr><tr><td>Title deed</td><td>Knowledge and innovation fees</td><td>AED 20</td></tr></tbody></table>",
+          "<p>Source: DLD service pages for <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">registering the initial sale</a> and <a href=\"https://dubailand.gov.ae/en/eservices/request-to-complete-the-initial-procedures-data/\" target=\"_blank\" rel=\"noopener noreferrer\">completing the initial procedures</a>, read on 25 December 2026.</p>",
+          "Two points decide what you actually pay. First, the DLD splits the registration fee between seller and purchaser, but Article 9 of the <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=50\" target=\"_blank\" rel=\"noopener noreferrer\">implementing bylaw</a> to Law No. 13 of 2008 applies that split “unless otherwise agreed”. Many SPAs put the whole 4% on the buyer, and some launches advertise that the developer will cover part of it. Only the SPA tells you which applies to you.",
+          "Second, ask whether the developer adds an administration charge of its own. Article 7 of <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=77\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 13 of 2008</a> bars developers from charging fees on a sale or resale, other than administrative costs that the DLD has approved. Ask for any such charge to be itemised before you sign. For every other cost of buying, see our <a href=\"/articles/dubai-property-buying-costs\">Dubai property buying costs</a> guide."
+        ]
+      },
+      {
+        id: "example",
+        heading: "4. Worked example: an AED 1.8 million apartment",
+        paragraphs: [
+          "Take an off-plan apartment priced at AED 1,800,000. The figures use only the DLD charges above; any developer administration charge would be on top.",
+          "<table><thead><tr><th>Item</th><th>If the SPA splits the fee</th><th>If the SPA puts it all on the buyer</th></tr></thead><tbody><tr><td>Registration fee</td><td>2% = AED 36,000</td><td>4% = AED 72,000</td></tr><tr><td>Knowledge and innovation fees</td><td>AED 20</td><td>AED 20</td></tr><tr><td>Due at interim registration</td><td>AED 36,020</td><td>AED 72,020</td></tr><tr><td>Title deed, map, knowledge and innovation fees at completion</td><td>AED 520</td><td>AED 520</td></tr><tr><td>Total DLD charges</td><td>AED 36,540</td><td>AED 72,540</td></tr></tbody></table>",
+          "The AED 36,000 difference rests on one clause. Timing matters too: registration is due within 90 days of signing, so this money leaves your account long before handover. On a plan with a 10% booking payment, the buyer in the second column needs AED 180,000 for the booking and AED 72,020 for registration, which is AED 252,020 in roughly the first three months. Budget for both when you compare <a href=\"/articles/dubai-off-plan-payment-plans-explained\">payment plans</a>."
+        ]
+      },
+      {
+        id: "rights",
+        heading: "5. What you can do with a unit on the interim register",
+        paragraphs: [
+          "Article 6 of <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=77\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 13 of 2008</a> says units sold off-plan and entered in the interim register may be disposed of by sale, mortgage or any other legal disposition.",
+          "In practice there are conditions. On selling before completion, the DLD’s <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a> says resale is possible after obtaining a No Objection Certificate from the developer, and many SPAs set a minimum amount you must have paid before the developer will issue one. Our guide to <a href=\"/articles/selling-off-plan-property-before-handover-dubai\">selling off-plan before handover</a> walks through that process. Whether a bank will lend against a unit still under construction is a matter for each bank."
+        ]
+      },
+      {
+        id: "check",
+        heading: "6. How to check your registration",
+        paragraphs: [
+          "Do not rely on a screenshot from a sales agent. Three official routes show the position directly:",
+          "<ul><li><strong>Your inbox.</strong> The DLD sends the provisional registration e-certificate to the purchaser’s email address. Check that the details on it, starting with your name and the unit, match the SPA.</li><li><strong><a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST</a>.</strong> The DLD’s app shows off-plan buyers the completion percentage of their project, site photos, the escrow account number and the payments due on the units they have bought.</li><li><strong><a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a>.</strong> This free DLD search shows whether the project itself is registered and how far along it is.</li></ul>",
+          "If a detail on the certificate is wrong, raise it with the developer straight away."
+        ]
+      },
+      {
+        id: "title-deed",
+        heading: "7. From Oqood to title deed",
+        paragraphs: [
+          "The DLD’s <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a> says the law requires developers to register completed projects with the DLD as soon as they receive the completion certificate. Units that have been fully paid for then move from the initial register to the Real Estate Registry, and the title deed is issued to the investor.",
+          "The developer applies through the same portal. The DLD’s page for <a href=\"https://dubailand.gov.ae/en/eservices/request-to-complete-the-initial-procedures-data/\" target=\"_blank\" rel=\"noopener noreferrer\">completing the initial procedures</a> lists an AED 250 title deed fee, an AED 250 map fee and AED 20 in knowledge and innovation fees where the registration fee has already been collected. It gives a completion time of six business days and issues an electronic title deed and map. You can then check the deed with the DLD’s free <a href=\"https://dubailand.gov.ae/en/eservices/verify-title-deed-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">Verify Title Deed</a> service.",
+          "A developer cannot hold the deed back over an unrelated bill. Article 7 of the <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=49\" target=\"_blank\" rel=\"noopener noreferrer\">implementing bylaw</a> says that once the project is complete, the developer may not refuse to hand over the unit or register it in the purchaser’s name, provided the purchaser has met all contractual obligations under the sale agreement. If it still refuses, the DLD may register the unit at the purchaser’s request. For the handover itself, see our <a href=\"/articles/off-plan-handover-snagging-dubai\">handover and snagging checklist</a>."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Oqood registration: common questions",
+        paragraphs: [
+          "Short answers to the questions buyers ask most often."
+        ],
+        faqs: [
+          {
+            question: "Is Oqood the same as a title deed?",
+            answer: "No. Oqood registration puts your off-plan purchase on the DLD’s interim register and gives you a provisional registration certificate. A title deed is issued only after the project is complete and the unit moves to the main Real Estate Registry, as the <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s FAQ</a> explains."
+          },
+          {
+            question: "Who pays the Oqood registration fee?",
+            answer: "The DLD lists the fee as <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">2% of the sale value from the seller and 2% from the purchaser</a>, plus AED 20 in knowledge and innovation fees. The implementing bylaw applies that split unless the parties agree otherwise, and many SPAs put the full 4% on the buyer."
+          },
+          {
+            question: "How long does Oqood registration take?",
+            answer: "The DLD says the sale contract must be registered within <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">90 days of signing</a>. Once the developer submits the application, the DLD lists the processing time as a business day and emails the provisional registration e-certificate to the purchaser."
+          },
+          {
+            question: "Can I sell my off-plan unit before I have a title deed?",
+            answer: "Yes, subject to the developer’s consent. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s FAQ</a> says resale before transfer to the land registry is possible after obtaining a No Objection Certificate from the developer. See our guide to <a href=\"/articles/selling-off-plan-property-before-handover-dubai\">selling before handover</a>."
+          },
+          {
+            question: "What if the developer has not registered my contract?",
+            answer: "Chase it. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=76\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 13 of 2008</a> says an off-plan sale is void unless it is entered in the interim register. Ask the developer in writing for the registration number, check Dubai REST, and if you get no answer, contact the DLD."
+          },
+          {
+            question: "When will I get my title deed?",
+            answer: "After the project has its completion certificate and you have paid what the contract requires. The developer applies through the Oqood portal, and the DLD lists <a href=\"https://dubailand.gov.ae/en/eservices/request-to-complete-the-initial-procedures-data/\" target=\"_blank\" rel=\"noopener noreferrer\">AED 250 for the title deed, AED 250 for the map and AED 20 in knowledge and innovation fees</a>, with a completion time of six business days."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you sign the SPA",
+        paragraphs: [
+          "<ul><li>Find the clause that says who pays the DLD registration fee, and work out the AED amount on your price.</li><li>Ask for any developer administration charge to be itemised in writing.</li><li>Note the date 90 days after signing, and ask for the provisional registration certificate by then.</li><li>When it arrives, check every detail on it against the SPA.</li><li>Keep the certificate with your payment receipts.</li></ul>",
+          "<p>For the whole purchase from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. You can browse current launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/damac-islands\">DAMAC Islands</a> and projects by <a href=\"/developers/emaar\">Emaar</a>. If you would like us to read the registration and fee clauses of an SPA with you before you sign, <a href=\"/contact-us\">contact our team</a>.</p>"
         ]
       }
     ]
