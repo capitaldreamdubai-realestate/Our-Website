@@ -19,6 +19,16 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "dubai-service-charges-new-buildings",
+    slug: 'dubai-service-charges-new-buildings',
+    title: "Service charges on new buildings in Dubai: who sets them, when they start and what to budget",
+    dateLabel: "26 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/dubai-service-charges-hero.jpg",
+    alt: "A maintenance worker skims leaves from the shared pool in the planted courtyard of a pale stone mid-rise apartment building",
+    excerpt: "A new building has no service charge history. This guide explains what the charge covers, how RERA approves it, when an off-plan buyer starts paying and how to estimate the bill, with a worked AED example."
+  },
+  {
     id: "oqood-registration-dubai-off-plan",
     slug: 'oqood-registration-dubai-off-plan',
     title: "Oqood registration in Dubai: what it is, what it costs and how to check yours",

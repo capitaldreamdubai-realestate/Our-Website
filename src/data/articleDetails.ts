@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '25 December 2026',
+    lastUpdated: '26 December 2026',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -170,7 +170,7 @@ const detailsBySlug: Record<
         id: 'more-guides',
         heading: 'More off-plan guides',
         paragraphs: [
-          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li></ul>',
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li></ul>',
         ],
       },
     ],
@@ -1762,6 +1762,162 @@ const detailsBySlug: Record<
         paragraphs: [
           "<ul><li>Find the clause that says who pays the DLD registration fee, and work out the AED amount on your price.</li><li>Ask for any developer administration charge to be itemised in writing.</li><li>Note the date 90 days after signing, and ask for the provisional registration certificate by then.</li><li>When it arrives, check every detail on it against the SPA.</li><li>Keep the certificate with your payment receipts.</li></ul>",
           "<p>For the whole purchase from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. You can browse current launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/damac-islands\">DAMAC Islands</a> and projects by <a href=\"/developers/emaar\">Emaar</a>. If you would like us to read the registration and fee clauses of an SPA with you before you sign, <a href=\"/contact-us\">contact our team</a>.</p>"
+        ]
+      }
+    ]
+  },
+  'dubai-service-charges-new-buildings': {
+    dateLong: "26 December 2026",
+    lastUpdated: "26 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "what-it-covers",
+        label: "1. What the charge pays for"
+      },
+      {
+        id: "who-sets-it",
+        label: "2. Who sets it, and who checks it"
+      },
+      {
+        id: "when-it-starts",
+        label: "3. When an off-plan buyer starts paying"
+      },
+      {
+        id: "estimate",
+        label: "4. How to estimate the charge before the building exists"
+      },
+      {
+        id: "example",
+        label: "5. Worked example: a 900 sq ft apartment"
+      },
+      {
+        id: "disputes",
+        label: "6. If the bill looks wrong, or you cannot pay"
+      },
+      {
+        id: "faqs",
+        label: "Service charges: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you sign the SPA"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Service charges are the yearly cost of running a building’s shared parts, divided between owners by unit area. In Dubai the Real Estate Regulatory Agency (RERA) must approve them before anyone can bill you, according to the <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai Land Department (DLD) FAQ</a>. A new building has no charging history, so what you are given before launch is an estimate. Get it in writing, then compare it with finished buildings on the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD Service Charge Index</a>.",
+          "If you buy off-plan, do not assume the bill starts on the day you collect the keys. Dubai’s Rental Disputes Center has said that a buyer on the interim register can owe service charges from the date the project is completed. The clause in your Sale and Purchase Agreement (SPA) and the completion date both matter."
+        ]
+      },
+      {
+        id: "what-it-covers",
+        heading: "1. What the charge pays for",
+        paragraphs: [
+          "The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> lists what goes into a building’s charge:",
+          "<ul><li>Security and cleaning, inside and out.</li><li>Maintenance contracts, such as those for shared equipment.</li><li>Electricity, water and air conditioning for the shared areas.</li><li>Administration and insurance.</li><li>Master community charges, where the building sits in a larger development.</li><li>A yearly amount put aside for emergencies and major repairs.</li></ul>",
+          "You may see two terms. A <strong>service charge</strong> covers your own building. A <strong>usage charge</strong> covers the wider community’s facilities, such as its parks, streets and beaches. <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 6 of 2019</a> on jointly owned property defines both. Ask whether your quote includes both.",
+          "Pin down cooling too. The Rental Disputes Center has said that <a href=\"https://dubailand.gov.ae/en/news-media/real-estate-property-owner-is-obliged-to-pay-service-and-usage-charges-for-jointly-owned-property/\" target=\"_blank\" rel=\"noopener noreferrer\">district cooling for the common areas</a> is part of the charge. Cooling inside your own home may be billed separately, so ask how it is metered and who sends the bill."
+        ]
+      },
+      {
+        id: "who-sets-it",
+        heading: "2. Who sets it, and who checks it",
+        paragraphs: [
+          "The developer’s sales team does not set the charge. The route from budget to bill is:",
+          "<ul><li><strong>A budget is prepared.</strong> The company managing the building works out what the year will cost.</li><li><strong>It is audited.</strong> RERA may not approve a budget until a recognised audit firm has approved it, under <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=14\" target=\"_blank\" rel=\"noopener noreferrer\">Article 27 of Law No. 6 of 2019</a>. RERA can allow a temporary budget in the meantime.</li><li><strong>RERA approves it.</strong> Without that approval, the manager must not collect anything from owners.</li><li><strong>You are invoiced.</strong> The DLD’s <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">Mollak system</a> notifies owners by email or text message, and the money goes to a regulated bank account printed on the invoice.</li></ul>",
+          "A budget can cover one year or, under a change the DLD announced in December 2025, <a href=\"https://dubailand.gov.ae/en/news-media/dubai-land-department-collaborates-with-dubai-holding-community-management-to-approve-first-ever-three-year-fixed-service-fees-for-palm-jumeirah-master-community\" target=\"_blank\" rel=\"noopener noreferrer\">three years</a>. Ask which your building will use, because it tells you how soon the rate could change.",
+          "An owners’ committee is formed once <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">at least 10% of the units</a> are registered in owners’ names. It can review the budget and make recommendations, but RERA has the final say.",
+          "<img src=\"/images/articles/dubai-service-charges-lobby.jpg\" alt=\"The entrance lobby of a new apartment building with two steel lifts, a timber reception desk and a cleaning trolley beside the wall\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "when-it-starts",
+        heading: "3. When an off-plan buyer starts paying",
+        paragraphs: [
+          "<a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 6 of 2019</a> describes an owner as someone on the main Real Property Register. Off-plan buyers are on the interim register until the title deed is issued. That left a gap when a building was finished but the unit had not been transferred.",
+          "The Rental Disputes Center addressed it in a legal principle announced on 2 October 2025. The case concerned units sold on instalments, where developers had held back handover because the buyer owed money. The Center decided that a buyer named on the interim register is liable from the date of project completion, or from the moment they default on payments, even though ownership has not transferred. It stressed cases where the buyer caused the delay.",
+          "The announcement does not settle what happens when the developer caused the delay. Take legal advice if you are billed for months when it was not ready to hand over.",
+          "Your contract can help. Under <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=13\" target=\"_blank\" rel=\"noopener noreferrer\">Article 25</a>, the developer pays the charges on unsold units, and on sold units where the sale contract or reservation agreement says it will pay on the buyer’s behalf. If a sales offer includes “free service charges”, get that promise into one of those documents, with start and end dates.",
+          "<table><thead><tr><th>Situation</th><th>Who pays</th><th>What to check</th></tr></thead><tbody><tr><td>Unit not yet sold</td><td>Developer</td><td>Nothing for you to pay</td></tr><tr><td>Contract says the developer pays for a period</td><td>Developer, for that period</td><td>Exact dates, and whether usage charges are included</td></tr><tr><td>Building complete, buyer behind on payments</td><td>Buyer, under the 2025 principle</td><td>Completion date and your payment record</td></tr><tr><td>Title deed issued</td><td>Owner</td><td>The approved rate and the registered area</td></tr></tbody></table>",
+          "<p>Source: Articles 2 and 25 of <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=13\" target=\"_blank\" rel=\"noopener noreferrer\">Law No. 6 of 2019</a>, and the Rental Disputes Center announcement of 2 October 2025.</p>"
+        ]
+      },
+      {
+        id: "estimate",
+        heading: "4. How to estimate the charge before the building exists",
+        paragraphs: [
+          "The DLD FAQ gives the sum: take the approved rate from the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">Service Charge Index</a> and multiply it by the area of the unit. An unbuilt tower has no approved rate, so work in three steps.",
+          "<ul><li><strong>Ask the developer for its estimate</strong> per square foot, in writing, with the year it was prepared and what it leaves out.</li><li><strong>Look up three finished buildings</strong> that resemble yours. The index asks for the project, the usage and the year. Match the height, facilities and cooling as well as the area.</li><li><strong>Use the highest of the four figures</strong> in your budget.</li></ul>",
+          "Facilities drive the difference. The DLD says charges <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">vary with the services provided and the size of the common areas</a>, among other things. Each extra pool, lift or landscaped deck has to be cleaned, insured and repaired, and a small building has fewer owners to share the bill."
+        ]
+      },
+      {
+        id: "example",
+        heading: "5. Worked example: a 900 sq ft apartment",
+        paragraphs: [
+          "Every rate here is illustrative. None is a quote or a forecast for a real building.",
+          "Suppose a new tower costs AED 4,800,000 a year to run and its units add up to 300,000 sq ft. That is AED 16 per sq ft. A 900 sq ft apartment is 0.3% of the total area, so its share is AED 14,400 a year. The second column shows the same apartment if the approved rate is AED 22.",
+          "<table><thead><tr><th>900 sq ft apartment</th><th>At AED 16 per sq ft</th><th>At AED 22 per sq ft</th></tr></thead><tbody><tr><td>One year</td><td>AED 14,400</td><td>AED 19,800</td></tr><tr><td>One month</td><td>AED 1,200</td><td>AED 1,650</td></tr><tr><td>Six months between completion and handover</td><td>AED 7,200</td><td>AED 9,900</td></tr><tr><td>Five years, rate unchanged</td><td>AED 72,000</td><td>AED 99,000</td></tr></tbody></table>",
+          "The gap is AED 5,400 a year, or AED 27,000 over five years. The six-month row is what is at stake if you owe from completion and collect the keys half a year later. If you plan to let the unit, put the higher figure into your <a href=\"/articles/off-plan-rental-yield-dubai\">net rental yield calculation</a>.",
+          "If the final registered area is 930 sq ft instead of 900, the bill at AED 16 rises by AED 480, to AED 14,880 a year. Compare the area in your SPA with the area on your title deed."
+        ]
+      },
+      {
+        id: "disputes",
+        heading: "6. If the bill looks wrong, or you cannot pay",
+        paragraphs: [
+          "First compare the invoice with the approved rate on the <a href=\"https://dubailand.gov.ae/en/eservices/service-charge-index-overview/\" target=\"_blank\" rel=\"noopener noreferrer\">index</a> and your registered area. If nothing has been approved, the <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD says</a> managers should not be claiming the charge at all, and it will take legal measures against those who do. Complaints about poor maintenance go through the Dubai REST app; legal disputes over the charge go to the Rental Disputes Center.",
+          "Do not simply withhold payment. Once you are the registered owner, <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=14\" target=\"_blank\" rel=\"noopener noreferrer\">Article 28</a> says you may not refuse to pay an approved charge. <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=15\" target=\"_blank\" rel=\"noopener noreferrer\">Article 32</a> sets out what follows:",
+          "<ul><li>The manager serves a written notice, approved by RERA, giving you 30 days to pay.</li><li>If you do not, the claim can be enforced by the execution judge at the Rental Disputes Center.</li><li>The judge can order the unit to be sold at public auction where necessary.</li><li>You cannot sell or otherwise transfer the unit until the charges are paid.</li></ul>",
+          "Unpaid charges can therefore hold up a resale, so keep every receipt."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Service charges on new buildings: common questions",
+        paragraphs: [
+          "Short answers to what buyers ask before they commit."
+        ],
+        faqs: [
+          {
+            question: "When do service charges start on an off-plan property?",
+            answer: "It depends on your contract and the completion date. Dubai’s Rental Disputes Center said in October 2025 that a buyer on the interim register can owe charges from project completion or from the moment they default, even before ownership transfers. Under <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=13\" target=\"_blank\" rel=\"noopener noreferrer\">Article 25 of Law No. 6 of 2019</a>, the developer pays if the contract says it will."
+          },
+          {
+            question: "Can a developer guarantee the service charge before completion?",
+            answer: "Treat any early figure as an estimate. The charge has to be budgeted, audited and <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">approved by RERA</a> before it can be billed. A developer can agree in the contract to pay the charge for a set period, which is a firmer promise than a quoted rate."
+          },
+          {
+            question: "Do I pay if the apartment is empty or I never use the pool?",
+            answer: "Yes. The charge is based on the area of your unit, not on how much you use the building. <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=14\" target=\"_blank\" rel=\"noopener noreferrer\">Article 28</a> says an owner cannot refuse to pay an approved charge, or give up their interest in the common parts to avoid it."
+          },
+          {
+            question: "Does my tenant pay the service charge?",
+            answer: "Not unless the lease says so. The <a href=\"https://dubailand.gov.ae/en/news-media/real-estate-property-owner-is-obliged-to-pay-service-and-usage-charges-for-jointly-owned-property/\" target=\"_blank\" rel=\"noopener noreferrer\">Rental Disputes Center’s explanation</a> of the law is that the owner pays by default. If the lease passes the cost to the tenant and the tenant does not pay, the owner is still liable."
+          },
+          {
+            question: "Can the developer keep my keys because of unpaid service charges?",
+            answer: "Not as a shortcut against an owner. <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=14\" target=\"_blank\" rel=\"noopener noreferrer\">Article 29</a> bars developers and managers from blocking possession to force payment outside the legal procedures. It speaks of owners, so if you are still on the interim register, check what your SPA makes a condition of handover. Unpaid instalments are a separate matter."
+          },
+          {
+            question: "Are service charges the same in every building?",
+            answer: "No. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says they differ from one project to another, depending on the services provided and the size of the common areas. Compare approved rates per square foot on the Service Charge Index, using the same year and usage."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you sign the SPA",
+        paragraphs: [
+          "<ul><li>Get the estimated charge per square foot in writing, and ask whether master community charges and cooling are included.</li><li>Find the clause that says when your liability starts: completion, handover or another date.</li><li>Make sure any developer-paid period is in the SPA or reservation agreement, with dates.</li><li>Look up three comparable finished buildings and budget on the highest figure.</li></ul>",
+          "<p>Our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a> covers the purchase from reservation to keys, and the <a href=\"/articles/off-plan-handover-snagging-dubai\">handover and snagging guide</a> covers inspection day. You can browse launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/sobha-orbis\">Sobha Orbis</a> and projects by <a href=\"/developers/emaar\">Emaar</a>. For any of them, <a href=\"/contact-us\">ask our team</a> to request the developer’s written service charge estimate before you reserve.</p>"
         ]
       }
     ]

@@ -46,5 +46,11 @@
   "targetQuery": "oqood registration dubai",
   "cluster": "Escrow, RERA, Oqood & off-plan risk",
   "publishedOn": "2026-12-25"
+ },
+ {
+  "slug": "dubai-service-charges-new-buildings",
+  "targetQuery": "dubai service charges new projects",
+  "cluster": "DLD fees, costs & service charges",
+  "publishedOn": "2026-12-26"
  }
 ]
