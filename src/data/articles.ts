@@ -19,6 +19,16 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "dubai-first-time-home-buyer-programme",
+    slug: 'dubai-first-time-home-buyer-programme',
+    title: "Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves",
+    dateLabel: "27 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/dubai-first-home-buyers-hero.jpg",
+    alt: "A couple seen from behind in an empty new apartment with packing boxes, looking out of the window at low-rise homes and palm trees",
+    excerpt: "The programme is free to join, but it is not a grant or a fee waiver. This guide covers who qualifies, how the QR code works, the off-plan mortgage limit and how to test an offer with a worked AED example."
+  },
+  {
     id: "dubai-service-charges-new-buildings",
     slug: 'dubai-service-charges-new-buildings',
     title: "Service charges on new buildings in Dubai: who sets them, when they start and what to budget",
