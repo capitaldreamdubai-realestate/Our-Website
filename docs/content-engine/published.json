@@ -58,5 +58,11 @@
   "targetQuery": "dubai first time home buyer programme",
   "cluster": "Buying property: general guides",
   "publishedOn": "2026-12-27"
+ },
+ {
+  "slug": "dubai-off-plan-escrow-law",
+  "targetQuery": "dubai off plan escrow law",
+  "cluster": "Escrow, RERA, Oqood & off-plan risk",
+  "publishedOn": "2026-12-28"
  }
 ]

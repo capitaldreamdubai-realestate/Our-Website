@@ -19,6 +19,16 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "dubai-off-plan-escrow-law",
+    slug: 'dubai-off-plan-escrow-law',
+    title: "Dubai’s off-plan escrow law: where your money goes and when the developer gets it",
+    dateLabel: "28 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/dubai-off-plan-escrow-construction-site.jpg",
+    alt: "A site engineer in a white helmet and high-visibility vest looks up at a half-built concrete apartment block with scaffolding and a crane in soft evening light",
+    excerpt: "Law No. 8 of 2007 ring-fences what you pay for an off-plan home. This guide explains what goes into the escrow account, what the developer can take out and when, what is held back for defects, and what escrow does not protect, with a worked AED example."
+  },
+  {
     id: "dubai-first-time-home-buyer-programme",
     slug: 'dubai-first-time-home-buyer-programme',
     title: "Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves",

@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '27 December 2026',
+    lastUpdated: '28 December 2026',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -170,7 +170,7 @@ const detailsBySlug: Record<
         id: 'more-guides',
         heading: 'More off-plan guides',
         paragraphs: [
-          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li></ul>',
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li></ul>',
         ],
       },
     ],
@@ -2071,6 +2071,166 @@ const detailsBySlug: Record<
         paragraphs: [
           "<ul><li>Check that every buyer named on the contract passes all four tests.</li><li>Ask a partner bank what it would lend you, and whether it treats this as your first home.</li><li>For each offer, get the programme price, the ordinary price for a similar unit and the fee clause in writing.</li><li>Look up the project on the DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> service. A place in the programme does not replace that check.</li><li>Keep cash aside for fees, furniture and the handover payment.</li></ul>",
           "<p>Our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a> covers the purchase from reservation to keys, and the <a href=\"/articles/dubai-property-buying-costs\">buying costs guide</a> lists what to budget beyond the price. You can browse launches in our <a href=\"/offplan\">off-plan catalogue</a>. If you would like a programme offer compared with the wider market, <a href=\"/contact-us\">talk to our team</a> before you reserve.</p>"
+        ]
+      }
+    ]
+  },
+  'dubai-off-plan-escrow-law': {
+    dateLong: "28 December 2026",
+    lastUpdated: "28 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "what-the-law-says",
+        label: "1. What the escrow law requires"
+      },
+      {
+        id: "who-controls",
+        label: "2. Who controls the account"
+      },
+      {
+        id: "money-in-out",
+        label: "3. What goes in, what comes out"
+      },
+      {
+        id: "example",
+        label: "4. Worked example"
+      },
+      {
+        id: "limits",
+        label: "5. What escrow does not cover"
+      },
+      {
+        id: "pay-correctly",
+        label: "6. Making sure your money gets there"
+      },
+      {
+        id: "penalties",
+        label: "7. If a developer breaks the rules"
+      },
+      {
+        id: "faqs",
+        label: "Dubai escrow accounts: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you transfer any money"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Dubai’s escrow law, Law No. 8 of 2007, requires a developer selling off-plan to put buyers’ payments into a bank account opened for that one project. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai Land Department (DLD) FAQ</a> says money generally leaves the account only to pay the project’s contractors, consultants and marketing, once the bank’s engineer has checked that a construction stage is finished. After completion, 5% of the money paid in stays there for a year to cover defects.",
+          "The law keeps your money tied to your building. It does not promise that the building will finish on time, or that every dirham comes back if it is cancelled, because money already spent on construction is no longer in the account."
+        ]
+      },
+      {
+        id: "what-the-law-says",
+        heading: "1. What the escrow law requires",
+        paragraphs: [
+          "The law applies to developers who sell units off-plan in Dubai and take payments for them from buyers or lenders. Four rules in the <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=116\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s English text of the law</a> (2014 edition) do most of the work:",
+          "<ul><li><strong>One project, one account.</strong> A developer with five projects needs five escrow accounts.</li><li><strong>The account carries the project’s name.</strong> It is opened under a written agreement between the developer and the bank, and a copy goes to the DLD.</li><li><strong>The money is only for that project.</strong> It is dedicated exclusively to building it.</li><li><strong>Creditors cannot reach it.</strong> If the developer owes money elsewhere, those creditors cannot attach the funds in the account.</li></ul>",
+          "The DLD still relies on it. A <a href=\"https://dubailand.gov.ae/media/ctohbmn1/compliance_with_the_provisions_of_law_no_8_of_2007_concerning_real_estate_development_escrow_acc.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">circular to brokers dated 5 January 2026</a> says an off-plan project may be marketed only if it is registered with the DLD, has an escrow account approved by the Real Estate Regulatory Agency (RERA) and has a RERA marketing permit.",
+          "There is an exception. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says RERA can excuse a developer from opening an account in some cases where a project is already well advanced. If a seller says this applies, ask for RERA’s decision in writing."
+        ]
+      },
+      {
+        id: "who-controls",
+        heading: "2. Who controls the account",
+        paragraphs: [
+          "The developer does not run the account alone. The bank does, as “escrow agent” or “account trustee”. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says it must be licensed by the UAE Central Bank to take third-party deposits and approved by RERA. The DLD publishes the <a href=\"https://dubailand.gov.ae/en/eservices/certified-escrow-agents/escrow-account-details/\" target=\"_blank\" rel=\"noopener noreferrer\">list of approved escrow account trustees</a>, so you can check in a minute whether the bank named in your Sale and Purchase Agreement (SPA) is on it.",
+          "The bank must send the DLD regular statements of what comes in and goes out, and the DLD can ask for more at any time. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=117\" target=\"_blank\" rel=\"noopener noreferrer\">Article 12 of the law</a> also gives depositors, or their representatives, access to their own accounting records and the right to ask for copies."
+        ]
+      },
+      {
+        id: "money-in-out",
+        heading: "3. What goes in, what comes out",
+        paragraphs: [
+          "<table><thead><tr><th>Stage</th><th>What the rules say</th><th>What it means for you</th></tr></thead><tbody><tr><td>Money in: buyers</td><td>All amounts received from off-plan buyers, including sums from their mortgage lenders</td><td>Your booking payment counts too, not only later instalments</td></tr><tr><td>Money in: lenders</td><td>A loan secured by a mortgage over the project must be paid into the account</td><td>Borrowed money is ring-fenced for the building as well</td></tr><tr><td>Money out</td><td>As a general rule, only the project’s contractors, consultants and marketing</td><td>Not every cost the developer has can be charged to the account</td></tr><tr><td>Marketing limit</td><td>5% of total sales</td><td>Launch parties and adverts cannot drain the account</td></tr><tr><td>Release test</td><td>A stage is finished, and the bank’s engineer has visited and confirmed it</td><td>Money follows construction, not the calendar</td></tr><tr><td>Held back</td><td>5% of the amount paid in, for one year after completion</td><td>A reserve that gives the developer a reason to fix defects</td></tr></tbody></table>",
+          "<p>Source: <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD frequently asked questions</a>, Development Services section, read on 28 December 2026.</p>",
+          "Do not confuse the two limits: marketing is measured against total sales, the retention against money paid in. The start of the one-year retention is also worded in two ways. The DLD FAQ counts it from completion. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=117\" target=\"_blank\" rel=\"noopener noreferrer\">Article 14 of the law</a> says the bank releases the money one year after units are registered in buyers’ names. Either way, report defects early and in writing. Our <a href=\"/articles/off-plan-handover-snagging-dubai\">handover and snagging checklist</a> explains how.",
+          "<img src=\"/images/articles/dubai-off-plan-escrow-desk-model.jpg\" alt=\"A white card model of an apartment block on an oak desk beside a lidded glass jar of coins, a folded blank document and a dark pen\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "example",
+        heading: "4. Worked example: what escrow can and cannot return",
+        paragraphs: [
+          "These figures are illustrative. Imagine a project with total sales of AED 200 million, no bank loan, and a buyer who has agreed to pay AED 1,400,000 for an apartment.",
+          "<strong>If it completes.</strong> Up to AED 10 million (5% of total sales) can go on marketing. If all AED 200 million has been paid into the account, AED 10 million (5% of the money paid in) is held back for the year after completion.",
+          "<strong>If it is cancelled part-way.</strong> Say buyers have paid in AED 60 million between them, and AED 45 million has been released for work already done. That leaves AED 15 million.",
+          "<table><thead><tr><th>Item</th><th>Amount</th></tr></thead><tbody><tr><td>Paid in by all buyers</td><td>AED 60,000,000</td></tr><tr><td>Released for construction</td><td>AED 45,000,000</td></tr><tr><td>Left in the account</td><td>AED 15,000,000 (25% of what was paid in)</td></tr><tr><td>Paid by our buyer (40% of the price)</td><td>AED 560,000</td></tr><tr><td>Our buyer’s proportional share of the account</td><td>AED 140,000</td></tr><tr><td>Still owed by the developer</td><td>AED 420,000</td></tr></tbody></table>",
+          "The buyer’s claim is not limited to AED 140,000. The other AED 420,000 is still owed, but it has to come from the developer, not from the ring-fenced account. That is why the developer’s financial strength matters even when the escrow is run perfectly. A buyer who had paid 20% by the same point would have AED 280,000 at stake, not AED 560,000."
+        ]
+      },
+      {
+        id: "limits",
+        heading: "5. What escrow does not protect you from",
+        paragraphs: [
+          "<ul><li><strong>Delay.</strong> A well-run account does not keep a building on schedule. See our guide to <a href=\"/articles/off-plan-handover-delay-dubai\">off-plan handover delays</a>.</li><li><strong>A shortfall on cancellation.</strong> The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says its liquidation section shares out what is in the account, in full or in proportion to what is available. The developer is asked to repay investors within 60 days of the cancellation decision, a period RERA can extend, and the matter goes to court if it does not.</li><li><strong>A fall in value.</strong> Escrow protects instalments, not the market price of the unit.</li><li><strong>Changing your mind.</strong> Money in escrow is not a refundable deposit. What you get back if you withdraw or stop paying depends on your SPA and the law on buyer default.</li><li><strong>Money paid somewhere else.</strong> This is the one you control.</li></ul>"
+        ]
+      },
+      {
+        id: "pay-correctly",
+        heading: "6. How to make sure your money gets there",
+        paragraphs: [
+          "The protection starts only when your payment reaches the right account. Brokers have no role in holding it. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=50\" target=\"_blank\" rel=\"noopener noreferrer\">Article 12 of the bylaw</a> to Law No. 13 of 2008 says a broker marketing a project must deposit sale proceeds in the project’s escrow account, may not put them in its own account, and may not deduct commission first. Any agreement that says otherwise is void.",
+          "<ul><li><strong>Before you pay:</strong> get the bank, account name and account number in writing from the developer. The account name should be the project’s. Match all three to the SPA.</li><li><strong>If the details change:</strong> stop, and call the developer on a number you found yourself. Treat a last-minute email with new bank details as a warning sign.</li><li><strong>After you pay:</strong> keep the transfer confirmation and the developer’s receipt together. The <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a> shows off-plan buyers their project’s escrow account number, completion percentage and payments due.</li><li><strong>For stage payments:</strong> where your plan is tied to construction, the <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says you can ask for a letter from the project’s DLD-approved consultant confirming the completion percentage when a payment request arrives.</li></ul>",
+          "Ask separately about the DLD registration fee. Our guide to <a href=\"/articles/oqood-registration-dubai-off-plan\">Oqood registration</a> covers who pays it and when. For wider checks, use our <a href=\"/articles/check-off-plan-project-dubai\">five checks before you pay a deposit</a>."
+        ]
+      },
+      {
+        id: "penalties",
+        heading: "7. What happens to a developer who breaks the rules",
+        paragraphs: [
+          "<a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=118\" target=\"_blank\" rel=\"noopener noreferrer\">Article 16 of the law</a> sets a jail sentence, a fine of at least AED 100,000, or both, for offences that include misappropriating money handed over for a project and knowingly offering units in a fraudulent one. Under Article 17, a developer can also be struck off the DLD’s register, for example for failing without an acceptable reason to start building within six months of getting permission to sell.",
+          "Those penalties do not repay you. If you think money has gone to the wrong place, collect your receipts and SPA, write to the developer and the escrow bank, contact the DLD, and take legal advice early."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Dubai escrow accounts: common questions",
+        paragraphs: [
+          "Short answers to the questions buyers ask most often."
+        ],
+        faqs: [
+          {
+            question: "Is escrow mandatory for off-plan property in Dubai?",
+            answer: "Yes, as a rule. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says the escrow law applies to all developers in Dubai who sell units off-plan and take payments from buyers. RERA can excuse a developer in some cases, so ask for written proof if you are told a project is exempt."
+          },
+          {
+            question: "Can the developer take money out whenever it wants?",
+            answer: "No. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says releases follow the construction stages set out in the agreement between the developer and the bank. The bank’s engineer checks on site that a stage is finished first."
+          },
+          {
+            question: "Should my booking fee go into the escrow account?",
+            answer: "Yes. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says all amounts received from buyers of off-plan units must be deposited in the project’s escrow account, including money a developer collected before the account was opened."
+          },
+          {
+            question: "Do I get all my money back if the project is cancelled?",
+            answer: "Not always from the account itself. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says its liquidation section distributes the escrow money in full or in proportion, depending on what is left. The developer is asked to return investors’ payments within 60 days, which RERA can extend, and the case goes to court if it does not comply."
+          },
+          {
+            question: "Can the developer’s creditors take the escrow money?",
+            answer: "No. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=116\" target=\"_blank\" rel=\"noopener noreferrer\">Article 9 of Law No. 8 of 2007</a> says payments in the account cannot be attached for the benefit of the developer’s creditors."
+          },
+          {
+            question: "How do I find my project’s escrow account number?",
+            answer: "Ask the developer for it in writing and check it against your SPA before you pay. Once you have bought, the <a href=\"https://dubailand.gov.ae/en/eservices/dubai-rest/\" target=\"_blank\" rel=\"noopener noreferrer\">Dubai REST app</a> shows off-plan buyers the escrow account number for their project."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you transfer any money",
+        paragraphs: [
+          "<ul><li>Find the escrow clause in the SPA and note the bank, account name and account number.</li><li>Check the bank against the DLD’s list of approved trustees.</li><li>Compare how much you will have paid at each stage with how much should be built by then.</li><li>File every receipt with the SPA.</li></ul>",
+          "<p>For the full purchase from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. You can browse current launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/damac-riverside\">DAMAC Riverside</a> and projects by <a href=\"/developers/binghatti\">Binghatti</a>. If you would like us to go through the escrow and payment clauses of an SPA with you, <a href=\"/contact-us\">contact our team</a>.</p>"
         ]
       }
     ]
