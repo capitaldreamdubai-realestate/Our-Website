@@ -19,6 +19,16 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "off-plan-agent-commission-dubai",
+    slug: 'off-plan-agent-commission-dubai',
+    title: "Agent commission on off-plan property in Dubai: who pays, and when you might",
+    dateLabel: "29 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-agent-commission-meeting.jpg",
+    alt: "A property adviser and a couple sit at a round oak table in a sunlit office, talking across a white scale model of an apartment block",
+    excerpt: "On a new launch the developer normally pays the agent. This guide explains the Dubai rule behind that, the paperwork that can leave a buyer owing a fee, how resales differ and what to ask before you sign, with a worked AED example."
+  },
+  {
     id: "dubai-off-plan-escrow-law",
     slug: 'dubai-off-plan-escrow-law',
     title: "Dubai’s off-plan escrow law: where your money goes and when the developer gets it",

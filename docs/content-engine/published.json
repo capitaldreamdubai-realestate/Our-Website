@@ -64,5 +64,11 @@
   "targetQuery": "dubai off plan escrow law",
   "cluster": "Escrow, RERA, Oqood & off-plan risk",
   "publishedOn": "2026-12-28"
+ },
+ {
+  "slug": "off-plan-agent-commission-dubai",
+  "targetQuery": "dubai off plan commission agent",
+  "cluster": "DLD fees, costs & service charges",
+  "publishedOn": "2026-12-29"
  }
 ]

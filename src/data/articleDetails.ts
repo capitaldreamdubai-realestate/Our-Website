@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '28 December 2026',
+    lastUpdated: '29 December 2026',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -170,7 +170,7 @@ const detailsBySlug: Record<
         id: 'more-guides',
         heading: 'More off-plan guides',
         paragraphs: [
-          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li></ul>',
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li><li><a href="/articles/off-plan-agent-commission-dubai">Agent commission on off-plan property in Dubai: who pays, and when you might</a></li></ul>',
         ],
       },
     ],
@@ -2231,6 +2231,156 @@ const detailsBySlug: Record<
         paragraphs: [
           "<ul><li>Find the escrow clause in the SPA and note the bank, account name and account number.</li><li>Check the bank against the DLD’s list of approved trustees.</li><li>Compare how much you will have paid at each stage with how much should be built by then.</li><li>File every receipt with the SPA.</li></ul>",
           "<p>For the full purchase from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. You can browse current launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/damac-riverside\">DAMAC Riverside</a> and projects by <a href=\"/developers/binghatti\">Binghatti</a>. If you would like us to go through the escrow and payment clauses of an SPA with you, <a href=\"/contact-us\">contact our team</a>.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-agent-commission-dubai': {
+    dateLong: "29 December 2026",
+    lastUpdated: "29 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "who-appoints",
+        label: "1. The rule: who appoints, pays"
+      },
+      {
+        id: "developer-pays",
+        label: "2. When the developer pays"
+      },
+      {
+        id: "buyer-pays",
+        label: "3. When you might pay"
+      },
+      {
+        id: "example",
+        label: "4. Worked example"
+      },
+      {
+        id: "incentives",
+        label: "5. What “free” advice means"
+      },
+      {
+        id: "disputes",
+        label: "6. If there is a dispute"
+      },
+      {
+        id: "faqs",
+        label: "Agent commission: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you sign with an agent"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "When you buy off-plan from a developer through an agent the developer has appointed, the developer normally pays the commission and you do not. The rule behind this is about who hires the agent. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=134\" target=\"_blank\" rel=\"noopener noreferrer\">Article 33 of Dubai’s brokers bylaw</a> says an agent is paid by the party that appoints them.",
+          "So the question to ask is not only “is it free?” but “am I signing anything that appoints you?” If you sign your own fee agreement with an agent, you can owe a fee under it, even on a new launch. If you buy an off-plan unit from its current owner rather than the developer, expect commission to be part of the deal."
+        ]
+      },
+      {
+        id: "who-appoints",
+        heading: "1. The rule: whoever appoints the agent pays",
+        paragraphs: [
+          "Bylaw No. 85 of 2006 is the Dubai regulation that covers estate agents, which it calls real estate brokers. We read it in the Dubai Land Department’s (DLD) 2014 English edition. The DLD’s <a href=\"https://dubailand.gov.ae/media/i31iv1n0/real_estate_brokerage_practice_guide_2024.pdf#page=4\" target=\"_blank\" rel=\"noopener noreferrer\">November 2024 practice guide for brokers</a> still lists it as the governing text. Four points matter to a buyer:",
+          "<ul><li><strong>The appointing party pays.</strong> If both sides appoint the same agent, <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=134\" target=\"_blank\" rel=\"noopener noreferrer\">Article 33</a> makes each side liable for its own share, even if they agree between themselves that one of them will pay it all.</li><li><strong>The agreement must be in writing.</strong> <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=132\" target=\"_blank\" rel=\"noopener noreferrer\">Article 26</a> says it must name the parties and set out the property and the terms.</li><li><strong>There is no official rate.</strong> <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=132\" target=\"_blank\" rel=\"noopener noreferrer\">Article 27</a> leaves the fee to the agreement. If the agreement is silent, prevailing practice decides, which is a good reason not to leave it silent.</li><li><strong>The fee follows a completed deal.</strong> <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=133\" target=\"_blank\" rel=\"noopener noreferrer\">Article 28</a> says it is due once the sale contract is signed and registered with the DLD, unless the agreement says otherwise.</li></ul>",
+          "Read the second half of that first point twice. A verbal “don’t worry, the other side is covering it” is weaker than it sounds if your signature is on a document that appoints the agent."
+        ]
+      },
+      {
+        id: "developer-pays",
+        heading: "2. New launches: when the developer pays",
+        paragraphs: [
+          "A developer that wants agents to sell its project has to put that relationship on paper. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=50\" target=\"_blank\" rel=\"noopener noreferrer\">Article 10 of the bylaw to Law No. 13 of 2008</a> requires three things: the project is registered with the DLD, the developer has an agreement with a licensed broker, and that marketing agreement is itself registered with the DLD. The <a href=\"https://dubailand.gov.ae/media/i31iv1n0/real_estate_brokerage_practice_guide_2024.pdf#page=12\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s guide for brokers</a> repeats that there must be a marketing contract between the developer and the brokerage office.",
+          "That contract is why the developer is normally the one paying. It is also a simple test for you. Ask: “Does your company have a marketing agreement with this developer for this project?” A yes tells you who appointed the agent. A no, or a vague answer, means you should find out how they expect to be paid before going further.",
+          "What you pay for the unit should never pass through the agent’s account. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=50\" target=\"_blank\" rel=\"noopener noreferrer\">Article 12 of the same bylaw</a> says sale proceeds go into the project’s escrow account. The agent may not bank them, or take commission out of them first, and any agreement to the contrary is void. Our guide to <a href=\"/articles/dubai-off-plan-escrow-law\">Dubai’s off-plan escrow law</a> explains how that account works."
+        ]
+      },
+      {
+        id: "buyer-pays",
+        heading: "3. When a buyer might pay",
+        paragraphs: [
+          "<table><thead><tr><th>Situation</th><th>Who appoints the agent</th><th>Who normally pays</th><th>What to check</th></tr></thead><tbody><tr><td>New unit, developer’s agent</td><td>Developer</td><td>Developer</td><td>You have signed no fee agreement of your own</td></tr><tr><td>New unit, and you hired an adviser</td><td>Developer, you, or both</td><td>Each side pays its own share</td><td>The fee clause in your agreement</td></tr><tr><td>New unit, developer’s own sales team</td><td>No outside agent</td><td>No agency commission</td><td>Other fees in the reservation form</td></tr><tr><td>Resale before handover</td><td>Seller, buyer, or both</td><td>As agreed in writing</td><td>Whose agent it is, and the amount including VAT</td></tr></tbody></table>",
+          "<p>Source: our reading of <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=134\" target=\"_blank\" rel=\"noopener noreferrer\">Article 33 of Bylaw No. 85 of 2006</a>, checked on 29 December 2026.</p>",
+          "<strong>The document to look for.</strong> The DLD’s standard contracts are known by letters. The <a href=\"https://dubailand.gov.ae/media/i31iv1n0/real_estate_brokerage_practice_guide_2024.pdf#page=7\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s guide</a> describes Contract A as the marketing agreement between a seller and a brokerage, Contract B as the agreement between a buyer and a broker, and Contract F as the sale agreement between seller and buyer. If you are asked to sign a Contract B, or a company’s own “buyer agreement”, you are entering into an agreement with the agent. That can be perfectly reasonable, but read the fee clause first.",
+          "<strong>Resales are different.</strong> Here the seller is an investor, not the developer, so the developer’s marketing contract does not cover the sale. Our guide to <a href=\"/articles/selling-off-plan-property-before-handover-dubai\">selling off-plan before handover</a> covers the developer’s consent and the other costs.",
+          "<img src=\"/images/articles/off-plan-agent-commission-agreement.jpg\" alt=\"A blank cream agreement and navy pen on a stone desk beside a calculator, two house keys and a small white model of an apartment building\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "example",
+        heading: "4. Worked example: one apartment, three outcomes",
+        paragraphs: [
+          "These figures are illustrative. We have assumed a commission of 2% wherever the buyer pays, only to show the arithmetic. It is not an official rate. VAT is 5%, the <a href=\"https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat\" target=\"_blank\" rel=\"noopener noreferrer\">standard UAE rate</a>, and is charged on the commission, not on the price of the home.",
+          "<table><thead><tr><th>Case</th><th>Price</th><th>Commission the buyer owes</th><th>VAT on it</th><th>Total for the buyer</th></tr></thead><tbody><tr><td>A. New unit, agent appointed only by the developer</td><td>AED 1,600,000</td><td>AED 0</td><td>AED 0</td><td>AED 0</td></tr><tr><td>B. Same unit, but the buyer also signed a 2% fee agreement</td><td>AED 1,600,000</td><td>AED 32,000</td><td>AED 1,600</td><td>AED 33,600</td></tr><tr><td>C. Similar unit bought from an investor, buyer pays 2%</td><td>AED 1,750,000</td><td>AED 35,000</td><td>AED 1,750</td><td>AED 36,750</td></tr></tbody></table>",
+          "The gap between A and B is AED 33,600 on the same apartment, and the only difference is one signature. Commission is also cash you need early, on top of your first instalments and the DLD registration fee. Our guide to <a href=\"/articles/dubai-property-buying-costs\">what buying in Dubai really costs</a> lists the rest."
+        ]
+      },
+      {
+        id: "incentives",
+        heading: "5. What “free to the buyer” does and does not mean",
+        paragraphs: [
+          "We should be open here: Capital Dreams is a brokerage, so we have an interest in this subject. An agent paid by a developer has a reason to want you to buy, and may be paid differently by different developers. That does not make the advice bad. It does mean you should ask questions.",
+          "The bylaw gives you some protection. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=131\" target=\"_blank\" rel=\"noopener noreferrer\">Article 19</a> says that even though an agent represents only one party, they must faithfully disclose the transaction details and conditions they know about, and are responsible for any fraud or mistake they commit. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=132\" target=\"_blank\" rel=\"noopener noreferrer\">Article 23</a> says an agent who breaches their duties to their own client by acting for the other side, in a way that is inconsistent with good faith, loses the right to be paid.",
+          "Four questions bring most of it into the open:",
+          "<ul><li>Who is paying you on this sale, and will you put in writing that I owe you nothing?</li><li>Which projects did you rule out for me, and why?</li><li>Which developers in this area do you not work with?</li><li>Can I see the developer’s own dated price list and payment plan for this unit?</li></ul>",
+          "The last one lets you compare what you have been quoted with what the developer is offering. If the numbers differ, ask why before you reserve."
+        ]
+      },
+      {
+        id: "disputes",
+        heading: "6. If you are asked for a fee you did not expect",
+        paragraphs: [
+          "<ul><li><strong>Ask for the document.</strong> Request the signed agreement that appoints the agent and states the fee. Do not pay on the strength of a message or an invoice alone.</li><li><strong>Check the licence.</strong> The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says a broker can lose the right to commission if they are found not to be licensed by the Real Estate Regulatory Agency (RERA). You can search the DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/licensed-real-estate-brokers/\" target=\"_blank\" rel=\"noopener noreferrer\">list of licensed brokers</a> by name or office.</li><li><strong>Use the right channel.</strong> The DLD takes <a href=\"https://dubailand.gov.ae/en/eservices/complaint/\" target=\"_blank\" rel=\"noopener noreferrer\">complaints against real estate companies</a> for breaches of the rules. Its <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">FAQ</a> says it closes complaints that are really contract claims, including refunds and compensation. For those, take legal advice.</li></ul>",
+          "For wider checks on the project itself, use our <a href=\"/articles/check-off-plan-project-dubai\">five checks before you pay a deposit</a>."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Off-plan agent commission: common questions",
+        paragraphs: [
+          "Short answers to the questions buyers ask most often."
+        ],
+        faqs: [
+          {
+            question: "Do buyers pay agent commission on off-plan property in Dubai?",
+            answer: "Normally not when buying a new unit through an agent the developer appointed. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=134\" target=\"_blank\" rel=\"noopener noreferrer\">Article 33 of Bylaw No. 85 of 2006</a> says the party that appoints the agent pays. You can still owe a fee if you sign your own agreement with an agent, or if you buy from an existing owner."
+          },
+          {
+            question: "Is there a fixed commission rate set by the DLD?",
+            answer: "No. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says commission is set by the agreement, and that prevailing custom applies if the agreement does not state it. Get the amount, who pays it and when it is due in writing."
+          },
+          {
+            question: "Is VAT added to agency commission?",
+            answer: "Yes, if the brokerage is registered for VAT. The <a href=\"https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat\" target=\"_blank\" rel=\"noopener noreferrer\">UAE government portal</a> gives the rate as 5% and says registered businesses charge it to their customers. Ask whether a quoted fee includes it."
+          },
+          {
+            question: "When does an agent’s commission become due?",
+            answer: "The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says the broker is paid after the sale contract is concluded and registered with the DLD, unless the brokerage contract says otherwise. Check your agreement for an earlier date."
+          },
+          {
+            question: "Do I owe anything if the purchase does not go ahead?",
+            answer: "Usually not for the agent’s time or expenses. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says a broker whose efforts do not lead to a signed contract cannot claim costs, unless the brokerage contract says otherwise. A reservation payment to the developer is a separate matter, so check the reservation form."
+          },
+          {
+            question: "Can I pay my booking deposit to the agent?",
+            answer: "No. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=50\" target=\"_blank\" rel=\"noopener noreferrer\">Article 12 of the bylaw to Law No. 13 of 2008</a> says a broker must put off-plan sale proceeds in the project’s escrow account, not its own. Pay the escrow account named in your documents."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you sign with an agent",
+        paragraphs: [
+          "<ul><li>Ask who appointed the agent and who is paying.</li><li>Read every form for a fee clause, including the reservation form.</li><li>If you owe nothing, get that confirmed by email. If you owe a fee, get the amount, the VAT and the due date in writing.</li><li>Look the agent up on the DLD’s list.</li><li>Pay your booking deposit and instalments only into the project’s escrow account.</li></ul>",
+          "<p>For the whole purchase from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. You can compare current launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/sobha-orbis\">Sobha Orbis</a> and projects by <a href=\"/developers/emaar\">Emaar</a>. If you are considering a unit with us, <a href=\"/contact-us\">contact our team</a> and ask us the same questions.</p>"
         ]
       }
     ]
