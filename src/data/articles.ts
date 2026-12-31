@@ -19,6 +19,26 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "off-plan-property-residence-visa-dubai",
+    slug: 'off-plan-property-residence-visa-dubai',
+    title: "Can an off-plan home get you a Dubai residence visa? What to expect before and after handover",
+    dateLabel: "31 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/property-investor-visa-finished-home.jpg",
+    alt: "A couple stand in a bright, newly finished apartment holding a navy folder and looking out of tall windows at a hazy city skyline",
+    excerpt: "Dubai’s new online service makes property visas quicker to apply for, but the home usually has to be finished first. This guide covers the property-owner permit, the Golden Visa, joint ownership, costs and renewal, with a worked AED example."
+  },
+  {
+    id: "gift-off-plan-property-dubai",
+    slug: 'gift-off-plan-property-dubai',
+    title: "Can you gift an off-plan property in Dubai? Fees, family rules and the payment plan",
+    dateLabel: "31 Dec 2026",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-gift-family-model.jpg",
+    alt: "A mother and her adult daughter sit at a pale wood table in a bright apartment, looking at a white scale model of an apartment block",
+    excerpt: "You can give an off-plan home to a spouse, child or parent before it is finished. This guide covers who qualifies, what the Dubai Land Department charges, what to ask the developer and who pays the remaining instalments, with a worked AED example."
+  },
+  {
     id: "off-plan-agent-commission-dubai",
     slug: 'off-plan-agent-commission-dubai',
     title: "Agent commission on off-plan property in Dubai: who pays, and when you might",

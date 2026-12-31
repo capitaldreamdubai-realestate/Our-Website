@@ -70,5 +70,17 @@
   "targetQuery": "dubai off plan commission agent",
   "cluster": "DLD fees, costs & service charges",
   "publishedOn": "2026-12-29"
+ },
+ {
+  "slug": "gift-off-plan-property-dubai",
+  "targetQuery": "gift off plan property dubai",
+  "cluster": "Buying off-plan: guides",
+  "publishedOn": "2026-12-31"
+ },
+ {
+  "slug": "off-plan-property-residence-visa-dubai",
+  "targetQuery": "dubai property investor visa off plan",
+  "cluster": "Golden Visa & residency",
+  "publishedOn": "2026-12-31"
  }
 ]

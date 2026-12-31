@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '29 December 2026',
+    lastUpdated: '31 December 2026',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -170,7 +170,7 @@ const detailsBySlug: Record<
         id: 'more-guides',
         heading: 'More off-plan guides',
         paragraphs: [
-          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li><li><a href="/articles/off-plan-agent-commission-dubai">Agent commission on off-plan property in Dubai: who pays, and when you might</a></li></ul>',
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li><li><a href="/articles/off-plan-agent-commission-dubai">Agent commission on off-plan property in Dubai: who pays, and when you might</a></li><li><a href="/articles/gift-off-plan-property-dubai">Can you gift an off-plan property in Dubai? Fees, family rules and the payment plan</a></li><li><a href="/articles/off-plan-property-residence-visa-dubai">Can an off-plan home get you a Dubai residence visa? What to expect before and after handover</a></li></ul>',
         ],
       },
     ],
@@ -2381,6 +2381,331 @@ const detailsBySlug: Record<
         paragraphs: [
           "<ul><li>Ask who appointed the agent and who is paying.</li><li>Read every form for a fee clause, including the reservation form.</li><li>If you owe nothing, get that confirmed by email. If you owe a fee, get the amount, the VAT and the due date in writing.</li><li>Look the agent up on the DLD’s list.</li><li>Pay your booking deposit and instalments only into the project’s escrow account.</li></ul>",
           "<p>For the whole purchase from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. You can compare current launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/sobha-orbis\">Sobha Orbis</a> and projects by <a href=\"/developers/emaar\">Emaar</a>. If you are considering a unit with us, <a href=\"/contact-us\">contact our team</a> and ask us the same questions.</p>"
+        ]
+      }
+    ]
+  },
+  'gift-off-plan-property-dubai': {
+    dateLong: "31 December 2026",
+    lastUpdated: "31 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "allowed",
+        label: "1. Can an unfinished home be gifted?"
+      },
+      {
+        id: "who",
+        label: "2. Who can receive it"
+      },
+      {
+        id: "developer",
+        label: "3. The developer and the payment plan"
+      },
+      {
+        id: "cost",
+        label: "4. What it costs"
+      },
+      {
+        id: "example",
+        label: "5. Worked example"
+      },
+      {
+        id: "steps",
+        label: "6. How to register it"
+      },
+      {
+        id: "think",
+        label: "7. When a gift is the wrong tool"
+      },
+      {
+        id: "faqs",
+        label: "Gifting off-plan: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you gift an off-plan home"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Yes, as far as the Dubai Land Department (DLD) is concerned. You can give a Dubai off-plan property to your husband, wife, child or parent before it is finished, and register it as a gift. The <a href=\"https://dubailand.gov.ae/ar/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s Arabic gift page</a> sets the fee at 0.125% of what the property is valued at, and at least AED 2,000. Registering a sale costs 4%, under the <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=36\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s fee table</a>.",
+          "Settle two things first: whether your developer has to agree, and who pays the instalments still due. A gift changes the name on the register. It does not pay off the payment plan."
+        ]
+      },
+      {
+        id: "allowed",
+        heading: "1. Can you gift a home that is not finished?",
+        paragraphs: [
+          "Some guides say you must wait for the title deed. The DLD’s own page says otherwise, but only in one of its two languages.",
+          "The <a href=\"https://dubailand.gov.ae/en/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">English page</a> describes gifts of all or part of a property and does not mention off-plan. The <a href=\"https://dubailand.gov.ae/ar/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">Arabic page</a> adds a line to its fee list for units at the initial-sale stage, which is how the DLD describes an off-plan purchase. In our translation, the line says the same 0.125% fee and AED 2,000 minimum apply, and that the document issued is a “statement certificate” rather than a title deed.",
+          "The law fits with this. Off-plan purchases are recorded in the interim register, often called Oqood. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=77\" target=\"_blank\" rel=\"noopener noreferrer\">Article 6 of Law No. 13 of 2008</a> says units on that register can be disposed of by sale, mortgage or any other legal disposition. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=76\" target=\"_blank\" rel=\"noopener noreferrer\">Article 3</a> says a disposition that transfers ownership is void unless it is entered there. We read both in the DLD’s 2014 English edition.",
+          "That second point matters most to families. A signed letter, or a promise that “this one is for my daughter”, does not move an off-plan unit into her name. Registration does. Our guide to <a href=\"/articles/oqood-registration-dubai-off-plan\">Oqood registration</a> shows how to check whose name is on the record now."
+        ]
+      },
+      {
+        id: "who",
+        heading: "2. Who can receive the gift",
+        paragraphs: [
+          "The <a href=\"https://dubailand.gov.ae/en/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s gift service</a> covers a mother, father, spouse or children, and companies. Brothers, sisters, grandchildren, cousins and friends are not on the list. If you want to transfer to one of them, ask a trustee centre which route applies before you agree anything.",
+          "<ul><li><strong>Part of a home counts.</strong> The service covers full and partial gifts, so you can add a husband or wife as co-owner and keep your own share.</li><li><strong>It has to be a real gift.</strong> The service is for transfers without payment. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=34\" target=\"_blank\" rel=\"noopener noreferrer\">Articles 5 and 6 of the DLD’s fee resolution</a> treat false information about a deal’s value as fee evasion, with a fine of double the fee. If the other person is paying you for the unit, it is a sale.</li><li><strong>Nationality still matters.</strong> Foreign owners can only hold property in designated areas. See <a href=\"/articles/can-foreigners-buy-property-dubai-freehold\">who can buy, and where</a>.</li><li><strong>Living abroad.</strong> The document list accepts a passport copy from non-resident foreigners, but the same page’s residency line names only citizens and residents. If either of you lives outside the UAE, confirm with a trustee centre first.</li></ul>"
+        ]
+      },
+      {
+        id: "developer",
+        heading: "3. The developer and the unpaid instalments",
+        paragraphs: [
+          "The DLD’s gift page does not list a developer’s no objection certificate (NOC). We would not read that as “not needed”. The DLD asks for one when <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-inheritance-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">heirs register a home that is still under construction</a>, and it asks for an electronic one when a <a href=\"https://dubailand.gov.ae/en/eservices/property-sale-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">completed home in a freehold area is sold</a>. Your sale and purchase agreement (SPA) may also restrict transfers. Ask the developer in writing.",
+          "Then deal with the money. We found no DLD page that says who owes the remaining instalments after a gift, so do not assume. Get written answers to these questions:",
+          "<ul><li>Do you allow a gift at this stage, or must a set share of the price be paid first?</li><li>Will you issue a new SPA or an addendum in the new owner’s name?</li><li>Who is liable for the remaining instalments, and am I released?</li><li>What do you charge? <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=77\" target=\"_blank\" rel=\"noopener noreferrer\">Article 7 of Law No. 13 of 2008</a> limits developers to administrative costs the DLD has approved.</li></ul>",
+          "<strong>If there is a mortgage,</strong> speak to the bank first. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says an owner cannot transact a mortgaged property without the bank’s consent, and that the duty to pay passes to the person receiving it.",
+          "<img src=\"/images/articles/off-plan-gift-folder-keys.jpg\" alt=\"A cream folder tied with a navy ribbon on a stone desk beside two brass keys, a navy pen and a small model of an apartment building in scaffolding\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "cost",
+        heading: "4. What it costs to register",
+        paragraphs: [
+          "<table><thead><tr><th>Charge</th><th>Amount</th><th>Note</th></tr></thead><tbody><tr><td>DLD gift fee</td><td>0.125% of the valuation, or AED 2,000 if higher</td><td>The minimum applies up to a valuation of AED 1.6 million</td></tr><tr><td>Trustee centre, below AED 2 million</td><td>AED 2,000 plus VAT</td><td>Charged by the service partner</td></tr><tr><td>Trustee centre, AED 2 million or more</td><td>AED 4,000 plus VAT</td><td>Charged by the service partner</td></tr><tr><td>Title deed and apartment or villa map</td><td>AED 250 each</td><td>Listed for gifts in general; ask whether they apply before completion</td></tr><tr><td>Knowledge and innovation fees</td><td>AED 10 each</td><td>The Arabic page applies them to each fee</td></tr></tbody></table>",
+          "<p>Source: DLD gift registration pages in <a href=\"https://dubailand.gov.ae/en/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">English</a> and <a href=\"https://dubailand.gov.ae/ar/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">Arabic</a>, checked on 31 December 2026.</p>",
+          "Unless you agree something different, the recipient pays the gift fee, under <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=33\" target=\"_blank\" rel=\"noopener noreferrer\">Article 3 of the fee resolution</a>. The fee is based on the property’s valuation, not on what you have paid the developer so far. The DLD says <a href=\"https://dubailand.gov.ae/en/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">smart valuation</a> is available for apartments and villas. Ask which valuation applies to a unit still being built, and whether it costs extra."
+        ]
+      },
+      {
+        id: "example",
+        heading: "5. Worked example: giving a flat to a daughter",
+        paragraphs: [
+          "These figures are illustrative. A father bought an off-plan apartment for AED 1,800,000 and has paid 40% of the price, AED 720,000. The unit is valued at AED 1,800,000 and he gives all of it to his daughter. VAT is 5%, the <a href=\"https://u.ae/en/information-and-services/finance-and-investment/taxation/vat/valueaddedtaxvat\" target=\"_blank\" rel=\"noopener noreferrer\">standard UAE rate</a>, and applies to the trustee centre’s charge.",
+          "<table><thead><tr><th>Item</th><th>Working</th><th>Amount</th></tr></thead><tbody><tr><td>DLD gift fee</td><td>0.125% × AED 1,800,000</td><td>AED 2,250</td></tr><tr><td>Trustee centre</td><td>AED 2,000 + 5% VAT</td><td>AED 2,100</td></tr><tr><td><strong>Main registration costs</strong></td><td></td><td><strong>AED 4,350</strong></td></tr><tr><td>For comparison: 4% sale fee</td><td>4% × AED 1,800,000</td><td>AED 72,000</td></tr><tr><td>Still owed to the developer</td><td>AED 1,800,000 − AED 720,000</td><td>AED 1,080,000</td></tr></tbody></table>",
+          "We have left out the small knowledge and innovation fees, any valuation, title deed or map charge, document attestation and the developer’s own costs. The saving on the DLD fee is large, but the last row is the bigger number. Before the daughter accepts, the family needs to know who will pay the AED 1,080,000, and from which account."
+        ]
+      },
+      {
+        id: "steps",
+        heading: "6. How to register the gift",
+        paragraphs: [
+          "The <a href=\"https://dubailand.gov.ae/en/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s gift page</a> sends applicants to a Real Estate Registration Trustee centre. It allows about 20 minutes for the appointment. Allow much longer for the paperwork.",
+          "<ol><li><strong>Get the developer’s position in writing,</strong> and the bank’s if there is a loan.</li><li><strong>Prepare proof of the relationship.</strong> Spouses need their marriage certificate, and children their birth certificate. If it was issued abroad, have it translated, then stamped by that country’s foreign ministry and the UAE embassy there. Your own embassy in the UAE must also confirm the family link for a child.</li><li><strong>Bring identification.</strong> Residents show an Emirates ID. Non-residents need a copy of a current passport.</li><li><strong>Arrange a power of attorney</strong> if someone will sign for either of you.</li><li><strong>Pay the fees and collect the document.</strong> For an off-plan unit, expect the statement certificate. Check the names, the unit number and each person’s share before you leave.</li></ol>",
+          "Make sure the developer’s records show the new owner well before completion, when the unit moves to the main register."
+        ]
+      },
+      {
+        id: "think",
+        heading: "7. When a gift may be the wrong tool",
+        paragraphs: [
+          "<ul><li><strong>You are gifting to plan for inheritance.</strong> A gift takes effect now. A will takes effect later, and the DLD treats the two as <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-inheritance-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">separate transactions</a>. Speak to a lawyer who knows your home country’s rules as well as the UAE’s, because a gift can be taxed abroad.</li><li><strong>Your visa rests on this property.</strong> Giving away all or part of it could affect that. Read our guide to the <a href=\"/articles/uae-golden-visa-through-property\">Golden Visa through property</a> and check with the authority before you transfer.</li><li><strong>You may want the money back.</strong> Once it is registered, the unit belongs to someone else, who would have to agree to any later sale.</li><li><strong>You have not bought yet.</strong> If you already know the home is for your spouse or child, ask the developer to put the right names on the SPA from the start.</li></ul>",
+          "If you simply want to leave the payment plan, <a href=\"/articles/selling-off-plan-property-before-handover-dubai\">selling before handover</a> is a different process with different costs."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Gifting off-plan property: common questions",
+        paragraphs: [
+          "Short answers to the questions families ask most often."
+        ],
+        faqs: [
+          {
+            question: "Can I add my wife or husband to my off-plan property?",
+            answer: "Yes, by gifting a share. The <a href=\"https://dubailand.gov.ae/en/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s gift service</a> covers full and partial gifts to a spouse. You need proof of marriage and identification. Ask the developer whether it must agree first and whether it will amend the SPA."
+          },
+          {
+            question: "How much is the DLD gift fee for an off-plan unit?",
+            answer: "The <a href=\"https://dubailand.gov.ae/ar/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s Arabic gift page</a> gives 0.125% of the valuation, and never less than AED 2,000. The trustee centre charges separately: AED 2,000 plus VAT for a property under AED 2 million, and AED 4,000 plus VAT at or above that."
+          },
+          {
+            question: "Can I gift property to my brother or sister?",
+            answer: "The <a href=\"https://dubailand.gov.ae/en/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s gift service</a> lists parents, a spouse, children and companies. Siblings are not included. Ask a trustee centre which route and fee would apply."
+          },
+          {
+            question: "Do I pay the gift fee, or does my relative?",
+            answer: "Your relative, by default. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=33\" target=\"_blank\" rel=\"noopener noreferrer\">Article 3 of the DLD fee resolution</a> puts the fee on whoever receives the rights, but lets you agree something else between you."
+          },
+          {
+            question: "Will my child get a title deed straight away?",
+            answer: "Not while the home is still off-plan. The <a href=\"https://dubailand.gov.ae/ar/eservices/property-gift-registration/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s Arabic gift page</a> refers to a statement certificate for units at the initial-sale stage. The title deed follows once the building is complete and the unit is on the main register."
+          },
+          {
+            question: "Can I gift an off-plan unit that has a mortgage?",
+            answer: "Only with the bank’s consent. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says a mortgaged property cannot be transacted without it, and that responsibility for the payments passes to the person who takes over the property."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you gift an off-plan home",
+        paragraphs: [
+          "<ul><li>Check that the person is on the DLD’s list.</li><li>Get the developer’s answer in writing, including who owes the remaining instalments.</li><li>Get the bank’s consent if there is a loan.</li><li>Start attesting foreign certificates early.</li><li>Ask the trustee centre for a full fee quote for an off-plan gift, not a completed one.</li><li>Take legal advice on inheritance, tax and visas.</li></ul>",
+          "<p>For how an off-plan purchase works from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. If you are choosing a home for a family member, compare launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/emaar-terra-heights\">Emaar Terra Heights</a> and projects by <a href=\"/developers/sobha-realty\">Sobha Realty</a>, or <a href=\"/contact-us\">contact our team</a> and ask about naming the right owners from the start.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-property-residence-visa-dubai': {
+    dateLong: "31 December 2026",
+    lastUpdated: "31 December 2026",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "news",
+        label: "1. What changed in December 2026"
+      },
+      {
+        id: "owner-permit",
+        label: "2. The property-owner permit"
+      },
+      {
+        id: "off-plan",
+        label: "3. Where off-plan buyers stand"
+      },
+      {
+        id: "compare",
+        label: "4. The three permits compared"
+      },
+      {
+        id: "example",
+        label: "5. Worked example"
+      },
+      {
+        id: "cost",
+        label: "6. What it costs"
+      },
+      {
+        id: "keep",
+        label: "7. Applying and renewing"
+      },
+      {
+        id: "faqs",
+        label: "Off-plan and residency: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you buy for a visa"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "Plan on getting a property residence permit after handover, not when you sign. Dubai’s residency authority, the GDRFA, says a home must be <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">fully constructed, habitable and fully owned by the applicant</a> before its owner can apply for the ordinary property-owner permit. It also asks for an ownership certificate and proof of income.",
+          "The 10-year Golden Visa is a separate route for owners of property worth <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">at least AED 2 million</a>. If residency is part of your reason for buying off-plan, get the visa position in writing before you pay a deposit."
+        ]
+      },
+      {
+        id: "news",
+        heading: "1. What changed in December 2026",
+        paragraphs: [
+          "On 29 December 2026, Dubai announced that property investors can apply for residency online through a service called Taskeen. It connects the GDRFA with the Dubai Land Department (DLD), so ownership can be checked electronically. The announcement, as reported by Khaleej Times, Gulf News and Emirates 24|7, describes three permits: two years for property investors, five years for retired investors and 10 years for Golden Visa holders.",
+          "Many headlines mention five minutes. That is the time to send the application, not to receive a visa. Khaleej Times reports that approval still depends on eligibility checks, a medical test and Emirates ID steps.",
+          "A quicker form does not change what you must own. For an off-plan buyer, that is the part to understand first."
+        ]
+      },
+      {
+        id: "owner-permit",
+        heading: "2. What the property-owner permit asks for",
+        paragraphs: [
+          "This is the permit most people mean by the “two-year property visa”. The <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA’s service page</a> does not state its length, but it does list the conditions:",
+          "<ul><li><strong>The building is finished.</strong> Owners of undeveloped plots are excluded too.</li><li><strong>The home is fit to live in.</strong></li><li><strong>You have an ownership certificate</strong> from the property registration authority.</li><li><strong>The home is fully owned by you,</strong> the applicant.</li><li><strong>You have an income</strong> of at least <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">AED 10,000 a month</a>, or can show you are financially solvent for the whole stay.</li></ul>",
+          "You also need a passport copy, a recent photo on a white background, a salary certificate or employment contract, and six months of bank statements.",
+          "<strong>Is there a minimum property value?</strong> The <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA page</a> does not state one. News reports say sole owners no longer face a minimum, while each co-owner’s share must reach a set amount. We could not find those terms on a live official page when we checked on 31 December 2026, so we are not quoting a figure. Ask for the current one in writing, especially if you are buying with someone else."
+        ]
+      },
+      {
+        id: "off-plan",
+        heading: "3. Where that leaves an off-plan buyer",
+        paragraphs: [
+          "Official pages do not agree. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s FAQ</a> says you can apply on a property under construction and receive a residency that is “annual”. The same section still lists older permit types that differ from the three announced in December. The <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA page</a> says the property must be fully constructed.",
+          "We would plan around the stricter rule. In April 2026 the two authorities agreed to move property residency services into the GDRFA’s system, so its conditions are the ones your application is likely to meet. If anyone tells you a unit under construction is enough, ask them to show you the current rule and the name of the permit.",
+          "There is a practical reason too. While you are paying instalments, your purchase is on the DLD’s interim register, not the main one. Our guide to <a href=\"/articles/oqood-registration-dubai-off-plan\">Oqood registration</a> explains the difference. The title deed comes after completion, so a late building also means a late visa application. Read <a href=\"/articles/off-plan-handover-delay-dubai\">what to do if handover slips</a> before you fix a moving date.",
+          "<img src=\"/images/articles/property-investor-visa-keys-passport.jpg\" alt=\"A plain navy booklet, two brass keys, a white scale model of an apartment block and a cream folder on a pale oak desk\" loading=\"lazy\" />"
+        ]
+      },
+      {
+        id: "compare",
+        heading: "4. The three property permits compared",
+        paragraphs: [
+          "<table><thead><tr><th>Permit</th><th>Property condition</th><th>Other main conditions</th></tr></thead><tbody><tr><td>Property owner</td><td>Finished, habitable and fully owned by the applicant</td><td>Income of AED 10,000 a month, or proof of solvency</td></tr><tr><td>Retired owner, 5 years</td><td>Property worth at least AED 1 million, together with a deposit of at least AED 1 million</td><td>Aged 55 or over with 15 years’ work. A fixed income of AED 240,000 a year is an alternative to the property and deposit</td></tr><tr><td>Golden Visa, 10 years</td><td>One or more properties worth at least AED 2 million in total</td><td>The DLD certifies the value, and a lien is placed on the property</td></tr></tbody></table>",
+          "<p>Source: GDRFA service pages for <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">property owners</a>, <a href=\"https://gdrfad.gov.ae/en/services/8ea80db0-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">retired residents</a> and <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">Golden Visa investors</a>, checked on 31 December 2026. Each page has further conditions.</p>",
+          "Two Golden Visa conditions deserve attention from investors:",
+          "<ul><li><strong>You cannot sell freely.</strong> The <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA page</a> says the property may not be disposed of during the 10-year residency. If your plan is to resell at handover, that conflicts with using the same unit for this visa.</li><li><strong>Shares are counted separately.</strong> If you own jointly, <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">your own share</a> must be worth at least AED 2 million.</li></ul>",
+          "The same page accepts mortgaged homes and “all types” of property, but it does not mention unfinished ones. Ask that question directly. Our guide to the <a href=\"/articles/uae-golden-visa-through-property\">Golden Visa through property</a> covers the wider process."
+        ]
+      },
+      {
+        id: "example",
+        heading: "5. Worked example: two buyers and one payment plan",
+        paragraphs: [
+          "These figures are illustrative. Maya buys an off-plan apartment alone for AED 1,400,000 on a 60/40 plan, with handover due in two years. She earns AED 18,000 a month.",
+          "<table><thead><tr><th>Stage</th><th>Paid to the developer</th><th>Property-owner permit</th></tr></thead><tbody><tr><td>Contract signed, 20% paid</td><td>AED 280,000</td><td>Building not finished: do not plan on it</td></tr><tr><td>Just before handover, 60% paid</td><td>AED 840,000</td><td>Still not finished: do not plan on it</td></tr><tr><td>Handover, final 40% paid</td><td>AED 1,400,000</td><td>Can prepare to apply once she has her ownership certificate</td></tr></tbody></table>",
+          "Her income is above the <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">AED 10,000 a month</a> on the GDRFA page. At AED 1,400,000, the apartment is AED 600,000 short of the <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">Golden Visa’s AED 2 million</a>.",
+          "Now take a couple who own a finished home worth AED 3,000,000. Split 50/50, each share is AED 1,500,000, so neither reaches <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">AED 2 million</a> on that home alone. Split 70/30, one share is AED 2,100,000 and the other AED 900,000, so one of them does. Do not choose your shares for a visa alone: they also decide who owns the money when you sell."
+        ]
+      },
+      {
+        id: "cost",
+        heading: "6. What it costs, and what is not on the list",
+        paragraphs: [
+          "For the property-owner permit, the <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA page</a> lists AED 200 for the permit, AED 500 for applying inside the country, AED 10 each for the knowledge and innovation fees, and AED 20 for delivery. That is AED 740. The permit fee rises by AED 100 a year when the residency is longer than two years.",
+          "Do not budget on AED 740 alone. It is only what that page lists. Allow for a medical test, an Emirates ID, health insurance and the service centre’s own charges, and expect the full amount to be higher. Ask an approved centre for one itemised quote, with family members priced separately.",
+          "None of this replaces the cost of buying. See our guide to <a href=\"/articles/dubai-property-buying-costs\">Dubai property buying costs</a> for registration and other fees."
+        ]
+      },
+      {
+        id: "keep",
+        heading: "7. Applying, and keeping the permit",
+        paragraphs: [
+          "The December reports say you can apply on the GDRFA website under “Taskeen – Real Estate Investor Residency”, or at an Amer centre. For now, the <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA’s property-owner page</a> names five centres approved for property applications: Al Tarash, Gulf Vision, Golden Cube, Al Yalayis and AGSH. It gives an expected completion time of 48 hours for that service.",
+          "<ul><li><strong>Renewal can ask for more.</strong> The <a href=\"https://gdrfad.gov.ae/en/services/dff87d82-b81d-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">renewal page</a> lists an income of AED 15,000 a month, or proof of solvency. That is higher than on the first application page.</li><li><strong>Selling matters.</strong> Renewal again needs an ownership certificate. If you sell the home, you lose the basis for the permit.</li><li><strong>You have time to leave.</strong> The <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">grace period</a> after a permit expires or is cancelled is 60 days.</li><li><strong>Long absences.</strong> <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">Golden Visa holders are exempt</a> from the 180-day rule on time outside the country. The property-owner page offers no such exemption, so ask before a long trip.</li></ul>"
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Off-plan property and residency: common questions",
+        paragraphs: [
+          "Short answers to the questions buyers ask before they reserve."
+        ],
+        faqs: [
+          {
+            question: "Can I get a Dubai residence visa with an off-plan property?",
+            answer: "Do not rely on it before completion. The <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA’s property-owner page</a> requires a fully constructed, habitable home. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s FAQ</a> still mentions an annual residency for property under construction, so ask an approved centre which rule applies to you."
+          },
+          {
+            question: "Does an Oqood certificate count as proof of ownership?",
+            answer: "Oqood records an off-plan purchase on the interim register. The <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA page</a> asks for an ownership certificate and a finished building, so expect to need the title deed for the property-owner permit."
+          },
+          {
+            question: "Will I get a visa in five minutes?",
+            answer: "No. Five minutes is the reported time to submit the online application. Checks, a medical test and Emirates ID steps can still follow. Do not book a move or resign from a job on the strength of that figure."
+          },
+          {
+            question: "Can I use a mortgaged home?",
+            answer: "For the Golden Visa, the <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">GDRFA page</a> says a mortgaged property is acceptable. For the property-owner permit, it says the home must be <a href=\"https://gdrfad.gov.ae/en/services/f52024e6-b812-11ed-5210-4cd98f768936\" target=\"_blank\" rel=\"noopener noreferrer\">fully owned by the applicant</a> and does not explain how a loan is treated. Ask before you apply, and speak to your bank."
+          },
+          {
+            question: "Can my family join me?",
+            answer: "The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s FAQ</a> says family members can be sponsored, and the December reports say sponsorship is open under all three permits. Ask for the documents and fees for everyone at once, before you apply."
+          },
+          {
+            question: "Can I resell my unit and keep the visa?",
+            answer: "Not on the same property. The <a href=\"https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8\" target=\"_blank\" rel=\"noopener noreferrer\">Golden Visa page</a> bars disposal during the residency, and the property-owner permit depends on you owning the home. If you may sell early, treat the visa as a bonus."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you buy off-plan for a visa",
+        paragraphs: [
+          "<ul><li>Ask the GDRFA or an approved centre which permit fits you, and keep the reply.</li><li>Ask whether an unfinished home counts today, and what changes at handover.</li><li>If you are buying together, check each person’s share against the current rule.</li><li>Make sure you can show the income at renewal as well as at the start.</li><li>Have another legal way to live in the UAE until handover, with time to spare for delays.</li><li>Never accept “visa included” from a sales agent without the permit’s name in writing.</li></ul>",
+          "<p>Choose the home first and treat residency as an extra. Our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a> covers the purchase from reservation to keys. If you need to apply soon, look at <a href=\"/for-sale\">homes for sale</a> that are already finished. If you can wait, compare launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/sobha-orbis\">Sobha Orbis</a> and projects by <a href=\"/developers/emaar\">Emaar</a>. You can also <a href=\"/contact-us\">contact our team</a> with your timeline.</p>"
         ]
       }
     ]
