@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '31 December 2026',
+    lastUpdated: '1 January 2027',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -170,7 +170,7 @@ const detailsBySlug: Record<
         id: 'more-guides',
         heading: 'More off-plan guides',
         paragraphs: [
-          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li><li><a href="/articles/off-plan-agent-commission-dubai">Agent commission on off-plan property in Dubai: who pays, and when you might</a></li><li><a href="/articles/gift-off-plan-property-dubai">Can you gift an off-plan property in Dubai? Fees, family rules and the payment plan</a></li><li><a href="/articles/off-plan-property-residence-visa-dubai">Can an off-plan home get you a Dubai residence visa? What to expect before and after handover</a></li></ul>',
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li><li><a href="/articles/off-plan-agent-commission-dubai">Agent commission on off-plan property in Dubai: who pays, and when you might</a></li><li><a href="/articles/gift-off-plan-property-dubai">Can you gift an off-plan property in Dubai? Fees, family rules and the payment plan</a></li><li><a href="/articles/off-plan-property-residence-visa-dubai">Can an off-plan home get you a Dubai residence visa? What to expect before and after handover</a></li><li><a href="/articles/off-plan-expression-of-interest-eoi-dubai">Paying an EOI for a Dubai off-plan launch: refunds, escrow and what you are signing</a></li></ul>',
         ],
       },
     ],
@@ -2706,6 +2706,171 @@ const detailsBySlug: Record<
         paragraphs: [
           "<ul><li>Ask the GDRFA or an approved centre which permit fits you, and keep the reply.</li><li>Ask whether an unfinished home counts today, and what changes at handover.</li><li>If you are buying together, check each person’s share against the current rule.</li><li>Make sure you can show the income at renewal as well as at the start.</li><li>Have another legal way to live in the UAE until handover, with time to spare for delays.</li><li>Never accept “visa included” from a sales agent without the permit’s name in writing.</li></ul>",
           "<p>Choose the home first and treat residency as an extra. Our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a> covers the purchase from reservation to keys. If you need to apply soon, look at <a href=\"/for-sale\">homes for sale</a> that are already finished. If you can wait, compare launches in our <a href=\"/offplan\">off-plan catalogue</a>, including <a href=\"/offplan/sobha-orbis\">Sobha Orbis</a> and projects by <a href=\"/developers/emaar\">Emaar</a>. You can also <a href=\"/contact-us\">contact our team</a> with your timeline.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-expression-of-interest-eoi-dubai': {
+    dateLong: "1 January 2027",
+    lastUpdated: "1 January 2027",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "what",
+        label: "1. What an EOI does"
+      },
+      {
+        id: "papers",
+        label: "2. EOI, reservation form and SPA"
+      },
+      {
+        id: "money",
+        label: "3. Where the money may go"
+      },
+      {
+        id: "refund",
+        label: "4. Refund terms to get in writing"
+      },
+      {
+        id: "example",
+        label: "5. Worked example"
+      },
+      {
+        id: "dispute",
+        label: "6. If a refund is refused"
+      },
+      {
+        id: "worth",
+        label: "7. Is an EOI worth it?"
+      },
+      {
+        id: "faqs",
+        label: "Off-plan EOIs: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you pay an EOI"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "An expression of interest (EOI) tells a developer you want to buy in a launch before you have been given a unit. It often comes with a payment. It is not a purchase, and it does not fix a unit or a price unless the form says so. Whether you get the money back depends on the form you sign. We found no Dubai Land Department (DLD) page that sets a standard EOI amount or refund period.",
+          "Before you ask “is it refundable?”, ask “where is it going?”. In <a href=\"https://dubailand.gov.ae/media/ekpflxkw/compliance-with-law-no-8-of-2007-regarding-the-marketing-of-real-estate-projects.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">a March 2025 circular</a>, Dubai’s Real Estate Regulatory Agency (RERA) told developers not to market a project until it is registered and permitted, and not to collect any project payment outside its escrow account."
+        ]
+      },
+      {
+        id: "what",
+        heading: "1. What an EOI does, and what it does not",
+        paragraphs: [
+          "Developers use EOIs to gauge demand and decide who is offered a unit first. You usually give your name, identification, budget and the type of home you want. Some forms also ask for money.",
+          "<ul><li><strong>It can put you in the queue.</strong> Ask how the order is decided.</li><li><strong>It does not put your name on a unit.</strong> The DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">initial sale registration</a> needs a copy of the signed sale contract. An EOI is not one, so do not expect it to appear on the register.</li><li><strong>It may still bind you.</strong> A form headed “expression of interest” can contain a deadline, a deduction or a promise to buy. Read the terms, not the title.</li></ul>",
+          "Reserving early is not improper in itself. The <a href=\"https://dubailand.gov.ae/en/eservices/request-a-real-estate-permit\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s permit rules</a> for property exhibitions, for example, allow preliminary reservations but not sales. Dubai off-plan projects shown there must be registered with its Escrow Account Department."
+        ]
+      },
+      {
+        id: "papers",
+        heading: "2. EOI, reservation form and SPA compared",
+        paragraphs: [
+          "Names vary between developers. Go by what the document does.",
+          "<table><thead><tr><th>Document</th><th>What it normally covers</th><th>What to settle before signing</th></tr></thead><tbody><tr><td>Expression of interest</td><td>Your interest in a launch, with no unit named</td><td>Who holds the money, how units are offered, how you withdraw</td></tr><tr><td>Reservation or booking form</td><td>One named unit at a stated price</td><td>What you lose if you pull out, and the deadline to sign the SPA</td></tr><tr><td>Sale and purchase agreement (SPA)</td><td>The sale itself: price, instalments, handover, default</td><td>Everything, ideally with a lawyer. This is the contract that gets registered</td></tr></tbody></table>",
+          "The middle step is the one to watch. An EOI may be refundable while the reservation form that follows it is not. Treat each signature as a new decision. The DLD has a standard reservation form of its own, mentioned in its <a href=\"https://dubailand.gov.ae/media/wlzmuycr/know_your_rights.pdf#page=29\" target=\"_blank\" rel=\"noopener noreferrer\">2017 guide for investors</a>, so ask whether the form you are given is that one or the developer’s.",
+          "Once you sign the SPA, the <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s terms</a> say it must be registered within 90 days. Here is <a href=\"/articles/oqood-registration-dubai-off-plan\">how to check that it was</a>."
+        ]
+      },
+      {
+        id: "money",
+        heading: "3. Where your EOI money may go",
+        paragraphs: [
+          "Two short RERA circulars matter here:",
+          "<ul><li><strong>To developers, 19 March 2025.</strong> <a href=\"https://dubailand.gov.ae/media/ekpflxkw/compliance-with-law-no-8-of-2007-regarding-the-marketing-of-real-estate-projects.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Circular 02-2025</a> says marketing a project before it is registered and has an escrow account breaches Law No. 8 of 2007. In English it “strictly prohibits” collecting payments related to projects outside the designated escrow account. The Arabic text warns developers against it.</li><li><strong>To brokers, 5 January 2026.</strong> <a href=\"https://dubailand.gov.ae/media/ctohbmn1/compliance_with_the_provisions_of_law_no_8_of_2007_concerning_real_estate_development_escrow_acc.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Circular 01-2026</a> says brokers may not promote an off-plan project unless it is registered with the DLD, has an approved escrow account and has a RERA permit.</li></ul>",
+          "Neither circular mentions EOIs by name. Our reading is that a payment towards a place in a named project is a payment related to that project, so the cautious approach is to pay only into its escrow account. If a developer handles its EOIs differently, ask why in writing.",
+          "Under <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=50\" target=\"_blank\" rel=\"noopener noreferrer\">Article 11 of the bylaw to Law No. 13 of 2008</a>, which we read in the DLD’s 2014 English edition, an off-plan sale made before the project is approved and registered is void.",
+          "<ul><li><strong>Check registration.</strong> The DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> is free and immediate. Search by project name, project number or land number.</li><li><strong>Match the payee.</strong> The account should be in the project’s name. A broker’s account, a personal account or a general company account is a reason to stop.</li><li><strong>Scan the advert.</strong> RERA says property adverts must carry a <a href=\"https://dubailand.gov.ae/media/ekpflxkw/compliance-with-law-no-8-of-2007-regarding-the-marketing-of-real-estate-projects.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">QR code linked to the project’s marketing permit</a>.</li><li><strong>If you are asked for a cheque,</strong> check the payee name, and ask when it will be banked and how you get it back.</li></ul>",
+          "For how the account works, see <a href=\"/articles/dubai-off-plan-escrow-law\">Dubai’s escrow law</a>."
+        ]
+      },
+      {
+        id: "refund",
+        heading: "4. The refund terms to get in writing",
+        paragraphs: [
+          "“Fully refundable” means little until you know which event triggers the refund. Ask for an answer to each of these in the form itself, or in an email from the developer:",
+          "<ul><li><strong>No unit is offered.</strong> Is the full amount returned, by what date, and to which account?</li><li><strong>You are offered a unit you do not want.</strong> Does saying no count as “no unit offered”, or as you withdrawing? Write your budget, size and floor limits on the form so that an unsuitable offer is easy to show.</li><li><strong>You change your mind before any offer.</strong> Is there a notice period or an administration charge?</li><li><strong>The launch is postponed, or the price list changes.</strong> Can you take the money out, or does it roll forward?</li><li><strong>You miss the deadline to respond.</strong> Find out what silence costs you.</li><li><strong>You accept.</strong> Is the EOI credited in full against the first instalment? Ask to see it on the payment schedule.</li></ul>",
+          "<img src=\"/images/articles/off-plan-eoi-envelope-hourglass.jpg\" alt=\"A sealed cream envelope, a navy pen, a brass hourglass and a small white model of an apartment block on a pale stone desk in soft daylight\" loading=\"lazy\" />",
+          "If an agent says it is refundable but the developer’s form does not, ask for the form to be corrected before you pay."
+        ]
+      },
+      {
+        id: "example",
+        heading: "5. Worked example: AED 30,000 and four outcomes",
+        paragraphs: [
+          "These figures are illustrative, not market norms. A buyer pays an EOI of AED 30,000 for a one-bedroom home. The unit later offered costs AED 1,500,000, with 10% (AED 150,000) due at booking. This developer’s form allows an AED 5,000 administration charge if the buyer withdraws.",
+          "<table><thead><tr><th>What happens</th><th>What the form says</th><th>Buyer’s position</th></tr></thead><tbody><tr><td>No unit is offered</td><td>Full refund</td><td>AED 30,000 back</td></tr><tr><td>A unit is offered and the buyer declines</td><td>Counts as withdrawal, AED 5,000 deducted</td><td>AED 25,000 back</td></tr><tr><td>The buyer accepts</td><td>EOI credited to the booking payment</td><td>AED 120,000 more to pay at booking</td></tr><tr><td>The buyer books, then pulls out before the SPA</td><td>Reservation form keeps the booking payment</td><td>Up to AED 150,000 at risk</td></tr></tbody></table>",
+          "The amount at risk grows from AED 5,000 to AED 150,000 between the second row and the last. What separates them is one more form and one more payment.",
+          "Then add the registration fee. The <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-the-initial-sale/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD lists it</a> as 2% from the seller and 2% from the purchaser. Here that is AED 30,000 each, or AED 60,000 if your contract puts both halves on you. Paying both halves as well as the booking payment takes the total to AED 210,000, of which the EOI covered AED 30,000. Ask when the fee falls due. Our <a href=\"/articles/dubai-property-buying-costs\">buying costs guide</a> lists the rest."
+        ]
+      },
+      {
+        id: "dispute",
+        heading: "6. If the developer will not refund you",
+        paragraphs: [
+          "Do not count on the regulator to get the money back. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD FAQ</a> says it does not consider complaints about cancelled reservations, refunds or compensation, and closes contractual complaints because it has no jurisdiction over them.",
+          "<ul><li><strong>Write to the developer,</strong> not only the agent. Quote the refund clause, and attach the form and proof of payment.</li><li><strong>Ask for a breakdown</strong> of any deduction and the clause that allows it.</li><li><strong>Do not sign a release or a new form</strong> until you understand what you are giving up.</li><li><strong>Take legal advice</strong> if the amount justifies it. A contract claim is for the courts.</li></ul>",
+          "Breaking the rules is a different matter. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD does take complaints</a> about violations by real estate companies licensed in Dubai. It asks for evidence such as the advert and the payment receipt, so keep both."
+        ]
+      },
+      {
+        id: "worth",
+        heading: "7. Is an EOI worth paying?",
+        paragraphs: [
+          "It can be, if you have settled on the area, the developer and your top price, and want a layout that is likely to go quickly. It is a poor idea if you are still comparing projects, or would feel pushed to accept whatever you are offered.",
+          "Ask the agent how many units are in the release and how many EOIs have been taken. Ask too who is paying them, as our guide to <a href=\"/articles/off-plan-agent-commission-dubai\">off-plan agent commission</a> explains. We are a brokerage, so ask us too."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Off-plan EOIs in Dubai: common questions",
+        paragraphs: [
+          "Short answers to common questions."
+        ],
+        faqs: [
+          {
+            question: "Is an EOI refundable in Dubai?",
+            answer: "It depends on the form you sign. We found no DLD page that sets a standard refund rule for EOIs. Ask what happens if no unit is offered, if you decline one and if you withdraw, and get the answers from the developer in writing."
+          },
+          {
+            question: "How much is an EOI for an off-plan property?",
+            answer: "The developer decides, and it can differ between launches and unit types. We found no official amount. Ask for the figure, the payee and the refund terms together."
+          },
+          {
+            question: "Does an EOI guarantee me a unit or a price?",
+            answer: "Not unless the form says so. Most only register your interest. A named unit at a stated price normally appears in the reservation form, and the sale itself is set out in the SPA."
+          },
+          {
+            question: "Should I pay an EOI to the agent?",
+            answer: "No. Pay into the project’s own escrow account. <a href=\"https://dubailand.gov.ae/media/ekpflxkw/compliance-with-law-no-8-of-2007-regarding-the-marketing-of-real-estate-projects.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">RERA’s March 2025 circular</a> bars collecting project payments outside it, and <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=50\" target=\"_blank\" rel=\"noopener noreferrer\">Article 12 of the bylaw to Law No. 13 of 2008</a> says brokers may not put sale proceeds in their own account."
+          },
+          {
+            question: "Can a developer take EOIs before the project is registered?",
+            answer: "RERA’s <a href=\"https://dubailand.gov.ae/media/ekpflxkw/compliance-with-law-no-8-of-2007-regarding-the-marketing-of-real-estate-projects.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">circular to developers</a> says projects must not be marketed or promoted until they are registered and permitted. It does not mention EOIs by name. If the DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/real-estate-project-status-enquiry/\" target=\"_blank\" rel=\"noopener noreferrer\">Project Status Enquiry</a> shows nothing, we suggest keeping your money until it does."
+          },
+          {
+            question: "Can I submit an EOI from abroad?",
+            answer: "Ask the developer, because each sets its own process. The same checks apply. Confirm the bank details by calling a number you found yourself, and ask whether a refund can go to an overseas account and who pays the transfer charges."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you pay an EOI",
+        paragraphs: [
+          "<ul><li>Find the project on the DLD’s Project Status Enquiry.</li><li>Confirm that the payee is the project’s escrow account.</li><li>Read the form for deadlines, deductions and any promise to buy.</li><li>Write your budget and must-haves on it.</li><li>Get the refund terms for every outcome in writing.</li><li>Have the booking payment and registration fee ready before launch day.</li></ul>",
+          "<p>For the full route from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>, and run our <a href=\"/articles/check-off-plan-project-dubai\">five project checks</a> before any deposit. You can compare projects in our <a href=\"/offplan\">off-plan catalogue</a>, read our <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/nakheel\">Nakheel</a> profiles, or <a href=\"/contact-us\">contact our team</a> with questions about a launch.</p>"
         ]
       }
     ]

@@ -19,6 +19,16 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "off-plan-expression-of-interest-eoi-dubai",
+    slug: 'off-plan-expression-of-interest-eoi-dubai',
+    title: "Paying an EOI for a Dubai off-plan launch: refunds, escrow and what you are signing",
+    dateLabel: "1 Jan 2027",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-eoi-form-couple.jpg",
+    alt: "A woman and a man sit at a pale wood table in a quiet lounge reading a cream form, his pen held above it, with a white model of an apartment block in front of them",
+    excerpt: "An expression of interest puts you in the queue for a launch, not on the title. This guide covers where the money should go, which refund terms to get in writing and what happens if you change your mind, with a worked AED example."
+  },
+  {
     id: "off-plan-property-residence-visa-dubai",
     slug: 'off-plan-property-residence-visa-dubai',
     title: "Can an off-plan home get you a Dubai residence visa? What to expect before and after handover",
