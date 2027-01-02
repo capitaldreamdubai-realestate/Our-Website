@@ -103,7 +103,7 @@ const detailsBySlug: Record<
   },
   'dubai-off-plan-buying-guide': {
     dateLong: '2 November 2026',
-    lastUpdated: '1 January 2027',
+    lastUpdated: '2 January 2027',
     toc: [
       { id: 'how-it-works', label: 'How off-plan works in Dubai' },
       { id: 'escrow', label: 'Where your money goes: escrow' },
@@ -170,7 +170,7 @@ const detailsBySlug: Record<
         id: 'more-guides',
         heading: 'More off-plan guides',
         paragraphs: [
-          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li><li><a href="/articles/off-plan-agent-commission-dubai">Agent commission on off-plan property in Dubai: who pays, and when you might</a></li><li><a href="/articles/gift-off-plan-property-dubai">Can you gift an off-plan property in Dubai? Fees, family rules and the payment plan</a></li><li><a href="/articles/off-plan-property-residence-visa-dubai">Can an off-plan home get you a Dubai residence visa? What to expect before and after handover</a></li><li><a href="/articles/off-plan-expression-of-interest-eoi-dubai">Paying an EOI for a Dubai off-plan launch: refunds, escrow and what you are signing</a></li></ul>',
+          '<ul><li><a href="/articles/off-plan-vs-ready-property-dubai">Off-plan vs ready property in Dubai: cash, finance, income and risk compared</a></li><li><a href="/articles/off-plan-mortgage-dubai">Off-plan mortgages in Dubai: the 50% limit, handover finance and what banks check</a></li><li><a href="/articles/off-plan-rental-yield-dubai">Rental yield on Dubai off-plan property: how to work out gross and net</a></li><li><a href="/articles/check-off-plan-project-dubai">How to check an off-plan project in Dubai before you pay a deposit</a></li><li><a href="/articles/off-plan-handover-snagging-dubai">Off-plan handover in Dubai: snagging, defects and the warranty clock</a></li><li><a href="/articles/off-plan-handover-delay-dubai">Off-plan handover delayed in Dubai: your rights, refunds and next steps</a></li><li><a href="/articles/can-foreigners-buy-property-dubai-freehold">Can foreigners buy property in Dubai? Freehold areas, leases and off-plan rules</a></li><li><a href="/articles/oqood-registration-dubai-off-plan">Oqood registration in Dubai: what it is, what it costs and how to check yours</a></li><li><a href="/articles/dubai-service-charges-new-buildings">Service charges on new buildings in Dubai: who sets them, when they start and what to budget</a></li><li><a href="/articles/dubai-first-time-home-buyer-programme">Dubai’s First-Time Home Buyer Programme: who qualifies and what it really saves</a></li><li><a href="/articles/dubai-off-plan-escrow-law">Dubai’s off-plan escrow law: where your money goes and when the developer gets it</a></li><li><a href="/articles/off-plan-agent-commission-dubai">Agent commission on off-plan property in Dubai: who pays, and when you might</a></li><li><a href="/articles/gift-off-plan-property-dubai">Can you gift an off-plan property in Dubai? Fees, family rules and the payment plan</a></li><li><a href="/articles/off-plan-property-residence-visa-dubai">Can an off-plan home get you a Dubai residence visa? What to expect before and after handover</a></li><li><a href="/articles/off-plan-expression-of-interest-eoi-dubai">Paying an EOI for a Dubai off-plan launch: refunds, escrow and what you are signing</a></li><li><a href="/articles/off-plan-unit-smaller-than-contract-dubai">Off-plan home smaller than the contract in Dubai: the 5% rule and what to do</a></li></ul>',
         ],
       },
     ],
@@ -2871,6 +2871,169 @@ const detailsBySlug: Record<
         paragraphs: [
           "<ul><li>Find the project on the DLD’s Project Status Enquiry.</li><li>Confirm that the payee is the project’s escrow account.</li><li>Read the form for deadlines, deductions and any promise to buy.</li><li>Write your budget and must-haves on it.</li><li>Get the refund terms for every outcome in writing.</li><li>Have the booking payment and registration fee ready before launch day.</li></ul>",
           "<p>For the full route from reservation to keys, read our <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>, and run our <a href=\"/articles/check-off-plan-project-dubai\">five project checks</a> before any deposit. You can compare projects in our <a href=\"/offplan\">off-plan catalogue</a>, read our <a href=\"/developers/emaar\">Emaar</a> and <a href=\"/developers/nakheel\">Nakheel</a> profiles, or <a href=\"/contact-us\">contact our team</a> with questions about a launch.</p>"
+        ]
+      }
+    ]
+  },
+  'off-plan-unit-smaller-than-contract-dubai': {
+    dateLong: "2 January 2027",
+    lastUpdated: "2 January 2027",
+    toc: [
+      {
+        id: "short-answer",
+        label: "The short answer"
+      },
+      {
+        id: "rule",
+        label: "1. What the law says"
+      },
+      {
+        id: "net",
+        label: "2. Which figure counts"
+      },
+      {
+        id: "example",
+        label: "3. Worked example"
+      },
+      {
+        id: "check",
+        label: "4. Getting it measured"
+      },
+      {
+        id: "claim",
+        label: "5. Raising it"
+      },
+      {
+        id: "cancel",
+        label: "6. Cancelling or paying more"
+      },
+      {
+        id: "spa",
+        label: "7. What to settle in the SPA"
+      },
+      {
+        id: "faqs",
+        label: "Unit size: common questions"
+      },
+      {
+        id: "next",
+        label: "Before you accept the unit"
+      }
+    ],
+    sections: [
+      {
+        id: "short-answer",
+        heading: "The short answer",
+        paragraphs: [
+          "If your finished off-plan home in Dubai is smaller than the size in your sale and purchase agreement (SPA), the developer must compensate you once the shortfall is more than 5% of the net area. That rule is in <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13 of the bylaw to Law No. 13 of 2008</a>. A gap of 5% or less does not trigger it.",
+          "The comparison is between two net areas: the one in your signed SPA and its plan, and the one delivered. A brochure figure, or a tape measure run between the walls, is not the same thing. Find out what each number measures, do the sum, then write to the developer before you sign anything that accepts the unit."
+        ]
+      },
+      {
+        id: "rule",
+        heading: "1. What the law says about size",
+        paragraphs: [
+          "Two texts matter. We read both in the Dubai Land Department’s (DLD) 2014 English edition and could not open the government’s legislation portal to check for later changes, so ask a lawyer to confirm the current wording before you rely on it.",
+          "<table><thead><tr><th>Situation</th><th>What the text says</th><th>Where</th></tr></thead><tbody><tr><td>Smaller by more than 5%</td><td>The developer must indemnify the buyer, based on the price in the contract</td><td>Bylaw, Art. 13</td></tr><tr><td>Smaller by 5% or less</td><td>No indemnity under this article</td><td>Bylaw, Art. 13</td></tr><tr><td>Larger than agreed</td><td>The developer may not claim the value of the extra area, “unless otherwise agreed”</td><td>Bylaw, Art. 13</td></tr><tr><td>Grows after delivery</td><td>The developer may not raise the price</td><td>Law 13/2008, Art. 12</td></tr><tr><td>Any decrease in area</td><td>The developer must compensate, unless the decrease is inconsequential</td><td>Law 13/2008, Art. 12</td></tr></tbody></table>",
+          "Source: <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13 of Executive Council Resolution No. 6 of 2010</a> (the bylaw) and <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=79\" target=\"_blank\" rel=\"noopener noreferrer\">Article 12 of Law No. 13 of 2008</a>."
+        ]
+      },
+      {
+        id: "net",
+        heading: "2. Which size figure counts",
+        paragraphs: [
+          "One flat can have several sizes on paper. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13</a> says net area is used for registration and is calculated as the DLD determines. It takes the net area in the sale agreement and the unit’s plan as the starting point.",
+          "<ul><li><strong>Brochure or listing.</strong> A record of what you were shown, not the baseline.</li><li><strong>SPA and attached plan.</strong> This is the baseline. Find the unit number, the area and the label beside it. If you later signed an addendum with a new plan, keep both.</li><li><strong>Developer’s final area statement.</strong> Ask for the plan behind it, not only the total.</li><li><strong>Title deed.</strong> This shows the registered area.</li><li><strong>Your own measurements.</strong> Good for spotting a problem, but not proof of net area.</li></ul>",
+          "<img src=\"/images/articles/off-plan-unit-size-floor-plan.jpg\" alt=\"A hand-drawn floor plan of a one-bedroom apartment on an oak desk beside brass dividers, a plain wooden ruler and a small white model of the same kind of home\" loading=\"lazy\" />",
+          "Balconies, terraces, walls and storage cause most of the confusion, because one document may fold them into a total that another splits out. We found no DLD page that explains to buyers how each is treated, so ask the developer for a breakdown of both figures. If the SPA gives only a “total” or “saleable” area, ask which part of it is net area."
+        ]
+      },
+      {
+        id: "example",
+        heading: "3. Worked example: an 800 sq ft apartment",
+        paragraphs: [
+          "These figures are illustrative. A buyer signs an SPA for 800 sq ft of net area at AED 1,440,000, which is AED 1,800 per sq ft. Here are three possible outcomes at handover, all measured on the same basis.",
+          "<table><thead><tr><th>Delivered net area</th><th>Shortfall</th><th>Over the 5% line?</th><th>Value at the contract price</th></tr></thead><tbody><tr><td>768 sq ft</td><td>32 sq ft (4%)</td><td>No</td><td>AED 57,600, but no indemnity under Article 13</td></tr><tr><td>760 sq ft</td><td>40 sq ft (exactly 5%)</td><td>No, it must be more than 5%</td><td>AED 72,000, but no indemnity under Article 13</td></tr><tr><td>744 sq ft</td><td>56 sq ft (7%)</td><td>Yes</td><td>AED 100,800 for the whole gap, or AED 28,800 for the part above 5%</td></tr></tbody></table>",
+          "<strong>The last row has two answers for a reason.</strong> <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13</a> says the indemnity is based on the contract price. It does not spell out whether you are paid for the whole shortfall or only the part beyond 5%. Some lawyers report that Dubai’s courts have taken the narrower view. We have not read those judgments, so we would budget on the lower figure and ask a lawyer about the higher one.",
+          "Two traps in the sum:",
+          "<ul><li><strong>Divide by the contract area, not the delivered one.</strong> In the second row, 40 ÷ 800 is 5%. Dividing by 760 gives 5.26% and the wrong answer.</li><li><strong>Do not round first.</strong> Near the line, half a square foot matters. Use the decimals on the plans.</li></ul>"
+        ]
+      },
+      {
+        id: "check",
+        heading: "4. How to get the unit measured",
+        paragraphs: [
+          "If the developer’s explanation does not settle it, the DLD offers a <strong>real estate survey</strong>. Its <a href=\"https://dubailand.gov.ae/en/eservices/request-for-real-estate-survey/\" target=\"_blank\" rel=\"noopener noreferrer\">service page</a> says the survey shows the actual area of a property. Someone visits, takes measurements and issues a report.",
+          "<ul><li><strong>Cost:</strong> <a href=\"https://dubailand.gov.ae/en/eservices/request-for-real-estate-survey/\" target=\"_blank\" rel=\"noopener noreferrer\">AED 600 for a villa or unit</a>, plus AED 10 knowledge and AED 10 innovation fees.</li><li><strong>Time:</strong> three business days is the DLD’s stated estimate. You must give access to the home.</li><li><strong>Who applies:</strong> the page describes an application by the owner. If the title deed is not yet in your name, ask the DLD whether you can apply or the developer must.</li></ul>",
+          "If the home is the right size but the record is wrong, that is a different service. The DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/request-to-amend-property-data/\" target=\"_blank\" rel=\"noopener noreferrer\">amendment of real estate details</a> covers a property’s area. For a unit it lists AED 250 for the title deed, plus AED 10 knowledge and AED 10 innovation fees for each drawing. You need a plan approved by the planning authorities and a no objection letter from the developer.",
+          "Developers have their own route for changing unit data. The DLD’s <a href=\"https://dubailand.gov.ae/en/eservices/request-to-register-amend-real-estate-project-data/\" target=\"_blank\" rel=\"noopener noreferrer\">terms for it</a> say that if the property has been sold, the developer must obtain the owner’s approval and attach it. If you are asked to approve a change, check what it does to your area before you agree."
+        ]
+      },
+      {
+        id: "claim",
+        heading: "5. How to raise a shortfall with the developer",
+        paragraphs: [
+          "<ul><li><strong>Write before you accept.</strong> Handover papers can include wording that you accept the unit as it is. Raise the size first, or write it on the form.</li><li><strong>Keep it factual.</strong> Give the unit number, the SPA area and page, the delivered area and its source, and the percentage. Ask whether both are net area.</li><li><strong>Ask for the sum.</strong> If the developer agrees there is a shortfall above 5%, ask how the payment was worked out under <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13</a>, and whether it will be paid or taken off the final instalment.</li><li><strong>Do not simply hold back money.</strong> Missing an instalment can put you in breach. Get legal advice first.</li><li><strong>Read any settlement closely.</strong> “Full and final” means you may be giving up the rest of the claim.</li></ul>",
+          "If you cannot agree, <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 14</a> says the DLD may attempt conciliation. A written settlement binds both sides once the DLD confirms it. The <a href=\"https://dubailand.gov.ae/en/frequently-asked-questions/\" target=\"_blank\" rel=\"noopener noreferrer\">DLD’s FAQ</a> describes its role in disputes over ending a contract as limited to reconciling the two sides, and sends the buyer to the real estate court for a decision."
+        ]
+      },
+      {
+        id: "cancel",
+        heading: "6. Can you cancel, or be charged for extra space?",
+        paragraphs: [
+          "<strong>Cancelling.</strong> Article 13 offers compensation, not a way out. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=53\" target=\"_blank\" rel=\"noopener noreferrer\">Article 20</a> lists when a buyer may ask a court to end the contract. Material changes to the agreed specifications are on the list, and so is a unit unfit for use because of material construction defects. A size shortfall is not named. Ask a lawyer whether a serious one could count.",
+          "<strong>Paying for extra space.</strong> The starting point favours the buyer, but the words “unless otherwise agreed” in <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13</a> matter. If the area-variation clause in your SPA says you pay for additional area, expect an invoice, and ask for the plan and the calculation. If it says nothing, ask which clause the charge relies on.",
+          "Size also affects your running costs. Under <a href=\"https://dubailand.gov.ae/media/x0bf21ii/book.pdf#page=13\" target=\"_blank\" rel=\"noopener noreferrer\">Article 25 of Law No. 6 of 2019</a>, your share of service charges is based on the ratio of your unit’s area to the total. An overstated area could mean you overpay every year. See our <a href=\"/articles/dubai-service-charges-new-buildings\">service charges guide</a>."
+        ]
+      },
+      {
+        id: "spa",
+        heading: "7. What to settle before you sign the SPA",
+        paragraphs: [
+          "Ask for:",
+          "<ul><li><strong>A labelled net area</strong> on the unit page, with balcony and terrace shown separately.</li><li><strong>A dimensioned plan</strong> of your own unit, attached and initialled, rather than a typical layout.</li><li><strong>The area-variation clause explained.</strong> What happens if the unit is smaller, and if it is larger? Is there a cap on what you could be charged?</li><li><strong>A deadline for payment</strong> if compensation is due.</li></ul>",
+          "When you compare projects on price per sq ft, check that each uses the same kind of area."
+        ]
+      },
+      {
+        id: "faqs",
+        heading: "Off-plan unit size in Dubai: common questions",
+        paragraphs: [
+          "Short answers to common questions."
+        ],
+        faqs: [
+          {
+            question: "How much smaller can an off-plan apartment be in Dubai?",
+            answer: "Up to 5% of the net area without triggering compensation under <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13 of the bylaw</a>. Above that, the developer must indemnify you, based on the price in your contract."
+          },
+          {
+            question: "Is the 5% measured on the whole unit or on each room?",
+            answer: "On the unit. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13</a> refers to the net area of the real property unit, not to single rooms. If one bedroom is smaller but the total is unchanged, treat it as a question about the agreed plan and specifications instead."
+          },
+          {
+            question: "Does the net area include the balcony?",
+            answer: "We found no DLD page that answers this for buyers. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">The bylaw</a> says net area is calculated as the DLD determines. Ask the developer for a breakdown, and make sure the two figures you compare treat the balcony in the same way."
+          },
+          {
+            question: "Can the developer charge me if the unit is bigger?",
+            answer: "Not by default. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13</a> says the developer may not claim the value of extra area unless otherwise agreed. Your SPA may contain that agreement, so read its area-variation clause."
+          },
+          {
+            question: "Is compensation based on today’s market price?",
+            answer: "No. <a href=\"https://dubailand.gov.ae/media/zrrd4qw4/en-legislation.pdf#page=51\" target=\"_blank\" rel=\"noopener noreferrer\">Article 13</a> bases it on the price agreed in the contract between you and the developer, even if prices have since risen or fallen."
+          },
+          {
+            question: "Does this apply if I bought the unit from another investor?",
+            answer: "Ask a lawyer. The bylaw speaks of the developer and the purchaser, and your position depends on what was transferred to you. Before you buy a resale, get the original SPA, its plan and any letters about the unit’s size."
+          }
+        ]
+      },
+      {
+        id: "next",
+        heading: "Before you accept the unit",
+        paragraphs: [
+          "<ul><li>Find the net area in your SPA and on its attached plan.</li><li>Get the final area and plan from the developer.</li><li>Check that both measure the same thing.</li><li>Divide the gap by the SPA area, without rounding.</li><li>Raise any shortfall in writing before you sign.</li><li>Check the area again when the title deed arrives.</li></ul>",
+          "<p>Size is one check among several, so take our <a href=\"/articles/off-plan-handover-snagging-dubai\">handover and snagging guide</a> with you on the day. For the full route from reservation to keys, read the <a href=\"/articles/dubai-off-plan-buying-guide\">Dubai off-plan buying guide</a>. You can compare projects in our <a href=\"/offplan\">off-plan catalogue</a>, read our <a href=\"/developers/sobha-realty\">Sobha Realty</a> and <a href=\"/developers/emaar\">Emaar</a> profiles, or <a href=\"/contact-us\">contact our team</a> before you sign an SPA.</p>"
         ]
       }
     ]

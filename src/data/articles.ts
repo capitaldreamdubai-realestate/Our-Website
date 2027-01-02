@@ -19,6 +19,16 @@ export type Article = {
  */
 export const articles: Article[] = [
   {
+    id: "off-plan-unit-smaller-than-contract-dubai",
+    slug: 'off-plan-unit-smaller-than-contract-dubai',
+    title: "Off-plan home smaller than the contract in Dubai: the 5% rule and what to do",
+    dateLabel: "2 Jan 2027",
+    author: "Capital Dreams",
+    image: "/images/articles/off-plan-unit-size-measuring.jpg",
+    alt: "A woman holds a small laser measuring device against the wall of an empty, newly plastered apartment while a man beside her holds a sheet of paper, with a hazy skyline through the window",
+    excerpt: "If your new Dubai home is delivered smaller than your SPA says, compensation depends on one figure: 5% of the net area. This guide shows which sizes to compare, how to do the sum and how to raise it, with a worked AED example."
+  },
+  {
     id: "off-plan-expression-of-interest-eoi-dubai",
     slug: 'off-plan-expression-of-interest-eoi-dubai',
     title: "Paying an EOI for a Dubai off-plan launch: refunds, escrow and what you are signing",

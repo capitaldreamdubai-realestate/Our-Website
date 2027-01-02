@@ -88,5 +88,11 @@
   "targetQuery": "expression of interest off plan dubai",
   "cluster": "Buying off-plan: guides",
   "publishedOn": "2027-01-01"
+ },
+ {
+  "slug": "off-plan-unit-smaller-than-contract-dubai",
+  "targetQuery": "off plan apartment smaller than contract dubai",
+  "cluster": "Handover & snagging",
+  "publishedOn": "2027-01-02"
  }
 ]
